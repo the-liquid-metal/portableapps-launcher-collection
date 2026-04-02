@@ -1,0 +1,134 @@
+﻿END USER LICENSE AND SUBSCRIBER AGREEMENT
+COMODO CLEANING ESSENTIALS
+IMPORTANT ¨C PLEASE READ THESE TERMS CAREFULLY BEFORE DOWNLOADING, INSTALLING, OR USING COMODO¡¯S CLEANING ESSENTIALS (¡°PRODUCTS¡±).  BY DOWNLOADING, INSTALLING, OR USING THE PRODUCTS, OR BY CLICKING ON ¡°I ACCEPT¡± BELOW, YOU ACKNOWLEDGE THAT YOU HAVE READ THIS AGREEMENT, THAT YOU UNDERSTAND IT, AND THAT YOU AGREE TO BE BOUND BY ITS TERMS. IF YOU DO NOT AGREE TO THE TERMS HEREIN, DO NOT DOWNLOAD OR USE THE SOFTWARE, SUBSCRIBE TO OR USE THE SERVICES, OR CLICK ON ¡°I ACCEPT¡±.  
+This end user license and subscriber agreement is between you (¡°you¡± or ¡°Subscriber¡±), as either an individual or as a business entity, and either:
+a. if you are not located in China, Comodo Security Solutions, Inc., which has its principal place of business at 525 Washington Blvd., Suite 1400, Jersey City, New Jersey 07310, or 
+b.  if you are located in China, Beijing Comodo Software Development Co. Ltd., which has its principal place of business at 401 Tower B., Fenglan International Plaza, 32 Beidajie Xizhimen, Haidian District, Beijing, China. 
+ In exchange for your use of the Products, you agree as follows:
+1. License
+1.1. Grant of License.  Comodo grants you a limited, non-exclusive, non-transferable, and revocable license to download, install, back-up, and use the Software and Services (collectively, the ¡°Products¡±) you have paid for, including any documentation and files accompanying the Products.  You shall not resell, lease, sell, modify, reverse engineer, decompile, or create derivative works of the Software.  All rights not expressly granted herein are reserved to Comodo.  
+1.2. Restrictions. The licenses granted herein are only valid if: 
+(i) the Products are NOT modified in any manner; 
+(ii) the Products are only installed and used in accordance with your network security policies, 
+(iii) you posses the necessary authority and power to install and use the Products, 
+(iv) you promptly pay all license fees when due, and
+(v) this agreement is accepted without modification and has not been breached. 
+1.3. Registration.  When registering Products, you must provide accurate information and must update the registration information if it changes.  Comodo may limit your ability to use the Products if you fail to complete a required registration process.  You may also be required to select a username and password.  Maintaining the confidentiality of this password and username is your responsibility.  You must notify Comodo immediately of any unauthorized use of your account.
+1.4. Limited License.  The licenses granted herein are only for the number of computers for which you paid for the Products.  You can secure additional computers by obtaining a separate license for each computer, which might require an additional fee.  You must have a license for each computer that accesses or use the Products prior to installing or using the Products.  
+1.5. Updates.  Comodo is not obligated to provide updates to the Products.  If an update is provided and the update is not accompanied by an additional agreement, this agreement applies to your use and installation of the update.  Some Products update automatically without notice.  
+1.6. Trial, Evaluation, and Beta.  If this agreement pertains to a trial, beta, or evaluation version, the licenses granted herein terminate at the end of the trial or evaluation period or when Comodo disables access to the Products.  All trial, evaluation, and beta licenses are limited to one per customer.  Generally, credit card information is required to access a free trial.  However, Comodo shall not charge your credit card until the trial period has ended.  At the end of the trial period, Comodo may bill the credit card for the Products without further notice.  Participants in a free trial are not entitled to a 30 day refund period as described in section 8.4.  Your termination of this agreement prior to the end of the free trial is required to avoid fees for the Products.  Annual subscriptions expire one year from the end of the trial period.  Comodo may deny or revoke a free trial for any reason.  
+2. Specific Licenses
+2.1. Comodo Security Software.  Comodo Cleaning Essentials (CCE)  may be used royalty-free for both commercial and personal use.  CCE includes the Comodo Cleaning Essentials and Kill Switch products.  Installation of CCE may include installation of additional Products.  Use of these Products may be disabled until you pay for the Products.
+2.2. GNU and Other Third Party Licenses.  The Products may include some software programs that are licensed (or sublicensed) to the user under the GNU General Public License (GPL) or other similar open source software licenses (¡°Open Source Software¡±) which, among other rights, permit the user to copy, modify and redistribute certain programs, or portions thereof, and have access to the source code.  If such licenses require for any software  which is distributed in an executable binary format, that the source code also be made available, then the source code will be included together with the binary code in a text file.  The rights granted under any such Open Source Software licenses shall only apply to the source code or binary code distributed thereunder.
+3. Ownership
+3.1. No Ownership Rights.  The Products are being licensed, not sold.  Comodo retains all ownership rights in and to all Products, including any intellectual property rights therein.  
+3.2. Copyright.  The Products contains material that is protected by United States and foreign intellectual property laws, including copyright, trade secret, and patent law.  All rights not granted to you herein are expressly reserved by Comodo. You may not remove any copyright or other proprietary notice of Comodo from the Products. 
+3.3. Content.  Content, including files, links, images, and text, made available or accessible through the Products is the sole responsibility of the person or entity from whom it originated and is the property of the applicable owner.  This agreement does not give any rights to such content.  Comodo does not endorse any such content.  You accept all responsibility for security risks and any damage resulting from any content viewed or accessed through the Products, and Comodo is not responsible for any damage or loss caused by your use or reliance on any of the content, goods or services, or information available through third party sources regardless of how presented. 
+3.4. Submissions.  Any communications sent to Comodo are the property of Comodo or its affiliates.  Unless stated otherwise herein, submissions are not considered confidential, and Comodo is not liable for any use or disclosure of a submission.  Except as noted herein, Comodo is entitled to unrestricted use of any submissions for any purpose whatsoever without compensation to the provider of the submission. 
+4. Payment
+4.1. Fees.  Certain Products may be used without payment to Comodo.  For other Products, you must pay the fee listed on Comodo¡¯s website prior to using or accessing the Products.  Free and paid for Products are listed on www.comodo.com.  Comodo may modify fees for paid products in its sole discretion.  Your failure to terminate this agreement after a fee change is posted to Comodo¡¯s website constitutes your acceptance of amended prices, which will apply upon your renewal of the Products.  
+4.2. Method of Payment.  All fees must be paid in advance.  Comodo may automatically charge the credit card provided for renewing subscriptions to the Products.  However, you remain solely responsible for any renewal payment.  If renewal payments are not made before a subscription expires, Comodo may, without notice, restrict or remove your access to the Products.  
+4.3. Rejected Charges.  If any charges are rejected by your credit card issuer then Comodo may deactivate your account until payment is successfully received.  Comodo may deactivate any account that has a disputed charge until Comodo, in its sole discretion, determines the dispute resolved.
+4.4. Billing Issues.  You shall provide Comodo notice of any billing problems or disputes within 60 days after the charge first appears on a statement you receive from your bank, credit card company, or other billing company.  Failure to notify Comodo of the problem within the 60 day period is your acceptance of the charges.  Comodo is not obligated to provide a refund for any unused Products.
+5. Restrictions
+5.1. Lawful Use.  The Products are solely for lawful purposes and use.  You are responsible for ensuring that your use of the Products is in accordance with this agreement and any applicable laws, statutes, ordinances, regulations, rules and other government authority.  
+5.2. Compliance.  You shall (1) not interfere or disrupt networks connected to Comodo¡¯s services; (2) comply with all regulations, policies and procedures of networks connected to the services; (3) not use the Products to infringe the privacy or intellectual property rights of a third party; (4) not use the Products to distribute or transmit any file that contains malware, (5) not attempt to gain unauthorized access to other computer systems; and (6) not use the Products to transmit any unlawful, harassing, libelous, defamatory, raCCEt, indecent, abusive, violent, threatening, intimidating, harmful, vulgar, obscene, offensive or otherwise objectionable material of any kind or nature. 
+5.3. Export.  You represent that you are not located in and will not modify, export or re-export, either directly or indirectly, the Products to any country or entity under United States restrictions or to any country or entity subject to applicable trade sanctions. The United States restricted country and persons list is subject to change without notice from Comodo, and you must comply with the list as it exists in fact.  COMODO SHALL NOT BE LIABLE FOR YOUR VIOLATION OF ANY SUCH EXPORT OR IMPORT LAWS, WHETHER UNDER UNITED STATES LAW OR FOREIGN LAW.
+6. Termination.
+6.1. Term.  This agreement is effective until terminated by you or by Comodo.  You may only use paid Products during the period for which you have paid the subscription fee.  The subscription may be renewed by paying an additional license fee as set forth on the Comodo website.  
+6.2. Termination by You.  For free software, you may terminate this agreement at any time by removing all copies of the software in your possession or under your control.  All paid Products may be terminated by removing all copies of any related software and notifying Comodo of your intent to terminate this agreement.  Notification of termination must be sent by email to support@comodo.com.  Your termination will be effective upon Comodo¡¯s receipt and processing of the email.  Processing may take up to 24 hours.  
+6.3. Termination by Comodo.  Comodo may terminate this agreement at any time by posting notice of the termination on its website or sending an email to the address provided during your registration for the Products.  Comodo may monitor its systems for excessive consumption of network resources and may take technical or other remedies deemed necessary to prevent or eliminate any excessive consumption.  If Comodo deems your use to be excessive, Comodo may, with email notice, terminate your account or adjust the price of the Products.  
+6.4. Refunds. After purchasing the Products, you may cancel your subscription at any time.  Unless you have participated in a promotion under section 1.6, you may be entitled to a refund.? If you cancel your subscription within the first 30 days after making payment and are eligible for a refund, Comodo shall refund to you the full amount paid by you.? If you cancel after the first 30 days and your account is listed as an ESM or livePCsupport business account, Comodo shall provide you with a pro-rata refund for each month left on you subscription less any discounts given for pre-payment of fees.   To request a refund, you must email refunds@comodo.com within 30 days of the purchase date.  
+6.5. Events Upon Termination.  Upon termination, you must immediately cease using the Products and delete all copies of any related software found on your computer and any backup copies made.  Upon termination, Comodo may disable further use of the Products without further notice and may delete, remove, and erase any account information,  any backup data stored by Comodo, and any other information stored or collected by Comodo.  Such deletions are in Comodo¡¯s sole discretion and may occur without notice to you.  No refunds shall be given for any reason.
+7. Indemnification.
+7.1. Indemnification.  You shall indemnify (i) Comodo, (ii) Comodo¡¯s affiliates, and (iii) Comodo¡¯s and its affiliate¡¯s directors, officers, employees, and agents (each an ¡°Indemnified Person¡±) against all liabilities, losses, expenses, or costs (including reasonable attorney¡¯s fees) (collectively ¡°Losses¡±) that, directly or indirectly, are based on your breach of this agreement, information provided by you, or your infringement on the rights of a third party. 
+7.2. Indemnification Procedure.  Comodo shall notify you promptly of any demand for indemnification.  However, Comodo¡¯s failure to notify will not relieve you from your indemnification obligations except to the extent that the failure to provide timely notice materially prejudices you.  You may assume the defense of any action, suit, or proceeding giving rise to an indemnification obligation unless assuming the defense would result in potential conflicting interests as determined by the Indemnified Person in good faith.  You may not settle any claim, action, suit or proceeding related to this agreement unless the settlement also includes an unconditional release of all Indemnified Persons from liability. 
+7.3. Additional Liability. Your indemnification obligations are not Comodo¡¯s sole remedy for a breach and are in addition to any other remedies Comodo may have against you under this agreement.  Your indemnification obligations survive the termination of this agreement. 
+8. Disclaimers and Limitation of Liability.
+8.1. Internet.  You acknowledge that the Products are subject to the operation and telecommunications infrastructures of the Internet and the operation of your Internet connection services, all of which are beyond Comodo¡¯s control. 
+8.2. Guarantee Disclaimer; Assumption of Risk.  EXCEPT AS SPECIFICALLY STATED OTHERWISE IN THIS AGREEMENT, COMODO EXPRESSLY DISCLAIMS ALL IMPLIED AND EXPRESS WARRANTIES IN THE PRODUCTS.  THIS DISCLAIMER INCLUDES ALL WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT AND IS EFFECTIVE TO THE MAXIMUM EXTENT ALLOWED BY LAW.  COMODO DOES NOT GUARANTEE THAT 1) THE PRODUCTS WILL MEET YOUR REQUIREMENTS OR EXPECTATIONS OR 2) THAT ACCESS TO THE PRODUCTS WILL BE UNINTERRUPTED, TIMELY, SECURE, OR ERROR-FREE.  
+8.3. Damage Limitation.  THE TOTAL LIABILITY OF COMODO AND ITS AFFILIATES, AND EACH OF THEIR OFFICERS, DIRECTORS, PARTNERS, EMPLOYEES, AND CONTRACTORS, RESULTING FROM OR CONNECTED TO THIS AGREEMENT IS LIMITED TO THE AMOUNT PAID BY YOU FOR THE PRODUCTS.  YOU WAIVE ALL LIABILITY FOR SPECIAL, INDIRECT, INCIDENTAL OR CONSEQUENTIAL DAMAGES.  THIS WAIVER INCLUDES ALL DAMAGES FOR LOST PROFITS, REVENUE, USE, OR DATA AND APPLIES EVEN IF COMODO IS AWARE OF THE POSSIBILITY OF SUCH DAMAGES.  These limitations apply to the maximum extent permitted by law regardless of 1) the reason for or nature of the liability, including tort claims, 2) the number of claims, 3) the extent or nature of the damages, and 4) whether any other provisions of this agreement have been breached or proven ineffective.
+8.4. Data Transfer.  ALL MATERIAL AND/OR DATA DOWNLOADED OR OBTAINED THROUGH THE PRODUCTS IS AT YOUR OWN RISK.  YOU ARE SOLELY RESPONSIBLE FOR THE USE OR YOUR POSSESSION OF SUCH DATA OR MATERIAL.  COMODO DOES NOT ACTIVELY MONITOR ANY INFORMATION OR MATERIAL TRANSFERRED THROUGH ITS PRODUCTS AND CANNOT WARRANT THE CONTENT OF SUCH MATERIAL OR DATA. 
+8.5. Exceptions. If any legal right disallows an exclusion of warranties or disallows limiting certain damages, then the disclaimers of guarantee and limitations on liability herein apply to the maximum extent allowed by law.
+8.6. Limitations on Remedy.  Except for actions and claims related to a party¡¯s indemnification obligations, all actions or claims relating to this agreement must be brought within one (1) year from the date when the cause of action occurred.  
+9. Privacy.
+9.1. Privacy Policy.  Comodo shall follow the privacy policy posted on its website at http://www.comodo.com/repository/privacy_agreement.html when collecting and using information from you.  Comodo may amend the privacy policy at any time by posting the amended privacy policy on its website.  
+9.2. Disclosure.  Comodo will disclose information where required by a subpoena, interception order or other lawful process.  Comodo may also disclose information when it believes that such disclosure is necessary to protect the rights or safety of others or to enforce, or protect Comodo¡¯s rights under this Agreement.
+9.3. Opt Out.  You may opt-out of having information used for purposes not directly related to the Products by emailing a clear notice to optout@comodo.com.  By clicking ¡°I AGREE¡±, you affirmatively consent to receiving Comodo¡¯s and its affiliates¡¯ promotional material.
+9.4. The Products may collect information from the computer on which it is installed which may include? files that are identified as potential malware, including information on the actions and behavior of such files. These files may be submitted to Comodo and could contain personally identifiable information.  Any such files collected by Comodo are used only for the purpose of improving the ability of Comodo¡¯s products to detect malware and the behavior of malware files.  Comodo will not correlate these files with any personally identifiable information.
+10. Miscellaneous
+10.1. Notices.  All questions, notices, demands, or requests to Comodo with respect to this Agreement shall be made in English writing to: Comodo Security Solutions, Inc., 525 Washington Blvd., Suite 1400, Jersey City, New Jersey 07310.  All notices to you shall be made by posting the notice on the Comodo website.
+10.2. Entire Agreement.  This agreement and any documents referred to herein, is the entire agreement between the parties with respect to the subject matter, superseding all other agreements that may exist with respect to the subject matter.  Section headings are for reference and convenience only and are not part of the interpretation of the agreement.
+10.3. Modifications.  Comodo may amend or discontinue certain Products offered under this agreement in its sole discretion, including modifying renewal license fees, availability, equipment and software requirements, and limiting or restricting use of Products.   Comodo may amend this agreement to the extent allowed by law.  Comodo will give you notice of these amendments by posting the modified agreement to its website.  You must periodically visit Comodo¡¯s website to be aware of any changes.  Continued use of a Product after an amendment constitutes your acceptance of the change.  
+10.4. Waiver.  A party¡¯s failure to enforce a provision of this agreement does not waive the party¡¯s right to enforce the same provision later or right to enforce any other provision of this agreement.  To be effective, all waivers must be both in writing and signed by the party benefiting form the waived provision.  
+10.5. Force Majeure and Internet Frailties.  Other than for payment obligations by you, neither party will be liable for a delay or failure to perform an obligation to the extent that the delay or failure is caused by an occurrence beyond the party's reasonable control. Each party acknowledges that the operation of the Internet is beyond the other party¡¯s reasonable control, and neither party will be liable for a delay or failure caused by an interruption or failure of telecommunication or digital transmission links, Internet slow-downs or failures, or other such transmission failure.  
+10.6. Governing Law and Venue.  
+(i) If you are not in Asia, then the laws of the state of New Jersey govern the interpretation, construction, and enforcement of this agreement and all proceedings arising out of it, including tort claims, without regard to any conflicts of law principles.  All proceedings or legal action arising from this agreement must be commenced in the state or federal courts of New Jersey.  Both parties agree to the exclusive venue and jurisdiction of these courts.  
+(ii) If you are in Asia, then the laws of the People¡¯s Republic of China govern the interpretation, construction, and enforcement of this agreement and all proceedings arising out of it, including tort claims, without regard to any conflicts of law principles.  All proceedings or legal action arising from this agreement must be commenced in the courts of Beijing, China. 
+10.7. Assignment. You may not assign any of your rights or obligations under this agreement, whether by merger, consolidation, operation of law, or any other manner, without the prior written consent of Comodo.  For purposes of this section only, a change in control is deemed an assignment.  Any transfer without consent is void.  To the extent allowed by law, Comodo may assign its rights and obligations without your consent.
+10.8. Severability.  Any provision held invalid or unenforceable will be reformed to the minimum extent necessary to make the provision valid and enforceable.  If reformation is not possible, the provision is deemed omitted and the balance of the agreement remains valid and enforceable.
+10.9. Survival. All provisions relating to confidentiality, proprietary rights, indemnification, and limitations of liability survive the termination of the agreement.
+10.10. Rights of Third Parties. There are no third party beneficiaries under the agreement.
+ACCEPTANCE
+BY CLICKING ¡°I ACCEPT¡± BELOW, YOU AGREE THAT YOU HAVE READ AND UNDERSTAND THIS AGREEMENT AND THAT YOU WILL BE BOUND BY AND COMPLY WITH ALL OF ITS.  DO NOT CLICK THE ¡°I ACCEPT¡± BUTTON IF YOU DO NOT AGREE TO THE TERMS OF THIS AGREEMENT.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Notices And Licenses
+7zip.dll is derived from 7-zip:  http://www.7-zip.org
+       7 Zip Copyright ? 1999-2010 Igor Pavlov
+7-zip uses the GNU Lesser General Public License (LGPL), version 2.1, a full copy of which can be found at http://www.gnu.org/licenses/lgpl-2.1.html 
+	The relevant sections of the LGPL version 2.1 are included below:
+ 	1. You may copy and distribute verbatim copies of the Library's
+ 	complete source code as you receive it, in any medium, provided that
+        you conspicuously and appropriately publish on each copy an
+        appropriate copyright notice and disclaimer of warranty; keep intact
+        all the notices that refer to this License and to the absence of any
+        warranty; and distribute a copy of this License along with the
+ 	Library.
+
+        4. You may copy and distribute the Library (or a portion or derivative
+        of it, under Section 2) in object code or executable form under the
+        terms of Sections 1 and 2 above provided that you accompany it with
+        the complete corresponding machine-readable source code, which must be
+        distributed under the terms of Sections 1 and 2 above on a medium
+        customarily used for software interchange.
+
+        If distribution of object code is made by offering access to copy from
+        a designated place, then offering equivalent access to copy the source
+        code from the same place satisfies the requirement to distribute the
+        source code, even though third parties are not compelled to copy the
+        source along with the object code.
+
+        8. You may not copy, modify, sublicense, link with, or distribute the
+        Library except as expressly provided under this License. Any attempt
+        otherwise to copy, modify, sublicense, link with, or distribute the
+        Library is void, and will automatically terminate your rights under
+        this License. However, parties who have received copies, or rights,
+        from you under this License will not have their licenses terminated so
+ 	long as such parties remain in full compliance.
+
+        9. You are not required to accept this License, since you have not
+        signed it. However, nothing else grants you permission to modify or
+ 	distribute the Library or its derivative works. These actions are
+        prohibited by law if you do not accept this License. Therefore, by
+ 	modifying or distributing the Library (or any work based on the
+ 	Library), you indicate your acceptance of this License to do so, and
+        all its terms and conditions for copying, distributing or modifying
+        the Library or works based on it.
+
+

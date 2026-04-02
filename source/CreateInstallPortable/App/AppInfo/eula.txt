@@ -1,0 +1,23 @@
+﻿CreateInstall FREE Edition 
+
+SOFTWARE LICENSE AGREEMENT 
+
+CreateInstall Free Edition is freeware. 
+
+You may distribute your setups made with CreateInstall Free as you want. 
+
+You may use CreateInstall Free to make ANY setups for ANY number of products. 
+
+You may not alter this software in any way, including changing help and text files. You may modify only the strings in the .lng files located in the Language folder. 
+
+CreateInstall Free IS DISTRIBUTED "AS IS". NO WARRANTY OF ANY KIND IS EXPRESSED OR IMPLIED. YOU USE IT AT YOUR OWN RISK. NOVOSTRIM, OOO WILL NOT BE LIABLE FOR DATA LOSS, DAMAGES, LOSS OF PROFITS OR ANY OTHER KIND OF LOSS WHILE USING OR MISUSING THIS SOFTWARE. 
+
+You are hereby licensed to make any number of backup copies of this free software and documentation. You can give the copy of the software to anyone or distribute the freeware version of the software providing that no additional fee is charged and the package files are not modified in any way. 
+
+All copyrights to CreateInstall Free are exclusively owned by Novostrim, OOO. 
+
+Installing and using CreateInstall Free means the acceptance of these terms and conditions of the license. If you do not agree with the terms of this license you must remove CreateInstall Free files from your storage devices and cease to use the product. 
+
+Copyright 2006-2017 Novostrim, OOO, All rights reserved. 
+Internet: http://www.createinstall.com 
+Email: info@createinstall.com <mailto:info@createinstall.com> 

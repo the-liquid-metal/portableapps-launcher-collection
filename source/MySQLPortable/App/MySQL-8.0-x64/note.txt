@@ -1,0 +1,5 @@
+download from: https://downloads.mysql.com/archives/get/file/mysql-8.0.13-winx64.zip
+or higher version (PATCH version) if available
+
+DO NOT EDIT ANY SETTING IN THIS FOLDER.
+USE "MySQL-8.0-x64-setting" INSTEAD.

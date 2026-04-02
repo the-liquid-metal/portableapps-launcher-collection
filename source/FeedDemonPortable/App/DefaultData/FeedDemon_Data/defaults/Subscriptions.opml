@@ -1,0 +1,72 @@
+<opml version="1.1">
+  <head>
+    <title>FeedDemon Subscriptions</title>
+    <dateModified>Tue, 17 Apr 2012 13:12:54 GMT</dateModified>
+  </head>
+  <body>
+    <outline text="Bloggers">
+      <outline text="Anil Dash" title="Anil Dash" type="rss" xmlUrl="http://feeds.dashes.com/AnilDash" htmlUrl="http://dashes.com/anil/"/>
+      <outline text="inessential.com" title="inessential.com" type="rss" xmlUrl="http://inessential.com/xml/rss.xml" htmlUrl="http://inessential.com/"/>
+      <outline text="Scripting News" title="Scripting News" type="rss" xmlUrl="http://scripting.com/rss.xml" htmlUrl="http://scripting.com/"/>
+    </outline>
+    <outline text="Comics">
+      <outline text="Dilbert Daily Strip" title="Dilbert Daily Strip" type="rss" xmlUrl="http://feeds.feedburner.com/DilbertDailyStrip" htmlUrl="http://dilbert.com/"/>
+      <outline text="xkcd.com" title="xkcd.com" type="rss" xmlUrl="http://xkcd.com/atom.xml" htmlUrl="http://xkcd.com/"/>
+      <outline text="The Oatmeal" title="The Oatmeal" type="rss" xmlUrl="http://feeds.feedburner.com/oatmealfeed" htmlUrl="http://theoatmeal.com/" />
+    </outline>
+    <outline text="Daily">
+      <outline text="Urban Word of the Day" title="Urban Word of the Day" type="rss" xmlUrl="http://www.urbandictionary.com/daily.rss" htmlUrl="http://www.urbandictionary.com/"/>
+      <outline text="Motivational Quotes of the Day" title="Motivational Quotes of the Day" type="rss" xmlUrl="http://www.quotationspage.com/data/mqotd.rss" htmlUrl="http://www.quotationspage.com/mqotd.html"/>
+      <outline text="Dictionary.com Word of the Day" title="Dictionary.com Word of the Day" type="rss" xmlUrl="http://dictionary.reference.com/wordoftheday/wotd.rss" htmlUrl="http://www.dictionary.com/wordoftheday/"/>
+    </outline>
+    <outline text="Entertainment">
+      <outline text="Roger Ebert's Journal" title="Roger Ebert's Journal" type="rss" xmlUrl="http://blogs.suntimes.com/ebert/atom.xml" htmlUrl="http://blogs.suntimes.com/ebert/"/>
+      <outline text="BuzzSugar" title="BuzzSugar" type="rss" xmlUrl="http://feeds.feedburner.com/buzzsugar" htmlUrl="http://www.buzzsugar.com"/>
+      <outline text="Cinematical" title="Cinematical" type="rss" xmlUrl="http://www.cinematical.com/rss.xml" htmlUrl="http://www.cinematical.com/"/>
+    </outline>
+    <outline text="FeedDemon">
+      <outline text="Nick Bradbury" title="Nick Bradbury" type="rss" xmlUrl="http://feeds.feedburner.com/NickBradbury" htmlUrl="http://nick.typepad.com/"/>
+      <outline text="FeedDemon FAQ" title="FeedDemon FAQ" type="rss" xmlUrl="http://feeds.feedburner.com/fdfaq" htmlUrl="http://nick.typepad.com/feeddemonfaq/"/>
+    </outline>
+    <outline text="Games">
+      <outline text="Xbox Live's Major Nelson" title="Xbox Live's Major Nelson" type="rss" xmlUrl="http://feeds.feedburner.com/MajorNelson" htmlUrl="http://majornelson.com/default.aspx"/>
+      <outline text="Wired: Game|Life" title="Wired: Game|Life" type="rss" xmlUrl="http://feeds.wired.com/Gamelife" htmlUrl="http://www.wired.com/gamelife"/>
+      <outline text="Joystiq" title="Joystiq" type="rss" xmlUrl="http://www.dsfanboy.com/rss.xml" htmlUrl="http://www.joystiq.com"/>
+    </outline>
+    <outline text="Health and Fitness">
+      <outline text="Bodyrock.tv" title="Bodyrock.tv" type="rss" xmlUrl="http://www.bodyrock.tv/feed/" htmlUrl="http://www.bodyrock.tv"/>
+      <outline text="FitSugar" title="FitSugar" type="rss" xmlUrl="http://feeds.feedburner.com/fitsugar" htmlUrl="http://www.fitsugar.com"/>
+    </outline>
+    <outline text="News">
+      <outline text="NYT &gt; Home Page" title="NYT &gt; Home Page" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/HomePage.xml" htmlUrl="http://www.nytimes.com/pages/index.html?partner=rss&amp;emc=rss"/>
+      <outline text="Top Stories - Google News" title="Top Stories - Google News" type="rss" xmlUrl="http://news.google.com/?topic=h&amp;num=3&amp;output=rss" htmlUrl="http://news.google.com/news?pz=1&amp;ned=us&amp;hl=en&amp;topic=h&amp;num=3"/>
+      <outline text="The Guardian World News" title="The Guardian World News" type="rss" xmlUrl="http://www.guardian.co.uk/rssfeed/0,,1,00.xml" htmlUrl="http://www.guardian.co.uk"/>
+      <outline text="The Big Picture" title="The Big Picture" type="rss" xmlUrl="http://www.boston.com/bigpicture/index.xml" htmlUrl="http://www.boston.com/bigpicture/"/>
+    </outline>
+    <outline text="Offbeat">
+      <outline text="Cute Overload" title="Cute Overload" type="rss" xmlUrl="http://cuteoverload.com/feed/" htmlUrl="http://cuteoverload.com"/>
+      <outline text="Boing Boing" title="Boing Boing" type="rss" xmlUrl="http://boingboing.net/rss.xml" htmlUrl="http://www.boingboing.net/"/>
+      <outline text="The Onion" title="The Onion" type="rss" xmlUrl="http://feeds.theonion.com/theonion/daily" htmlUrl="http://www.theonion.com/"/>
+    </outline>
+    <outline text="Podcasts">
+      <outline text="this WEEK in TECH - MP3 Edition" title="this WEEK in TECH - MP3 Edition" type="rss" xmlUrl="http://leoville.tv/podcasts/twit.xml" htmlUrl="http://thisWEEKinTECH.com"/>
+      <outline text="NPR: Science Friday Podcast" title="NPR: Science Friday Podcast" type="rss" xmlUrl="http://www.sciencefriday.com/audio/scifriaudio.xml" htmlUrl="http://www.sciencefriday.com/?ft=2&amp;f=510221"/>
+    </outline>
+    <outline text="Science">
+      <outline text="Wired: Wired Science" title="Wired: Wired Science" type="rss" xmlUrl="http://feeds.wired.com/wiredscience" htmlUrl="http://www.wired.com/wiredscience"/>
+      <outline text="Cosmic Variance" title="Cosmic Variance" type="rss" xmlUrl="http://cosmicvariance.com/feed/" htmlUrl="http://blogs.discovermagazine.com/cosmicvariance"/>
+      <outline text="Scientific American" title="Scientific American" type="rss" xmlUrl="http://www.sciam.com/xml/sciam.xml" htmlUrl="http://www.sciam.com/"/>
+    </outline>
+    <outline text="Sports">
+      <outline text="ESPN.com" title="ESPN.com" type="rss" xmlUrl="http://sports.espn.go.com/espn/rss/news" htmlUrl="http://espn.go.com/"/>
+      <outline text="BBC Sport | Sport Homepage | World Edition" title="BBC Sport | Sport Homepage | World Edition" type="rss" xmlUrl="http://newsrss.bbc.co.uk/rss/sportonline_world_edition/front_page/rss.xml" htmlUrl="http://news.bbc.co.uk/go/rss/-/sport2/hi/default.stm"/>
+    </outline>
+    <outline text="Technology">
+      <outline text="Techdirt" title="Techdirt" type="rss" xmlUrl="http://www.techdirt.com/techdirt_rss.xml" htmlUrl="http://www.techdirt.com/"/>
+      <outline text="Ars Technica" title="Ars Technica" type="rss" xmlUrl="http://arstechnica.com/index.ars/rss" htmlUrl="http://arstechnica.com/index.php"/>
+      <outline text="Digital Inspiration Technology Blog" title="Digital Inspiration Technology Blog" type="rss" xmlUrl="http://feeds.labnol.org/labnol" htmlUrl="http://www.labnol.org"/>
+      <outline text="Glassboard" title="Glassboard" type="rss" xmlUrl="http://glassboard.com/blog/feed/" htmlUrl="http://glassboard.com/"/>
+      <outline text="Lifehacker" title="Lifehacker" type="rss" xmlUrl="http://lifehacker.com/index.xml" htmlUrl="http://lifehacker.com"/>
+    </outline>
+  </body>
+</opml>

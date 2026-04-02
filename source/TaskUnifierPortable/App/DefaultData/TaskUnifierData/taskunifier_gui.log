@@ -1,0 +1,108 @@
+Feb 27, 2012 7:02:47 PM com.leclercb.taskunifier.gui.utils.UserUtils createNewUser
+INFO: User "Default" created
+Feb 27, 2012 7:02:47 PM com.leclercb.taskunifier.gui.main.Main saveSettings
+INFO: Saving settings
+Feb 27, 2012 7:02:47 PM com.leclercb.taskunifier.gui.main.Main saveUserSettings
+INFO: Saving user settings
+Feb 27, 2012 7:02:47 PM com.leclercb.taskunifier.gui.main.Main saveModels
+INFO: Saving contacts (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3\backup\20120227_190247)
+Feb 27, 2012 7:02:47 PM com.leclercb.taskunifier.gui.main.Main saveModels
+INFO: Saving contexts (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3\backup\20120227_190247)
+Feb 27, 2012 7:02:47 PM com.leclercb.taskunifier.gui.main.Main saveModels
+INFO: Saving folders (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3\backup\20120227_190247)
+Feb 27, 2012 7:02:47 PM com.leclercb.taskunifier.gui.main.Main saveModels
+INFO: Saving goals (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3\backup\20120227_190247)
+Feb 27, 2012 7:02:47 PM com.leclercb.taskunifier.gui.main.Main saveModels
+INFO: Saving locations (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3\backup\20120227_190247)
+Feb 27, 2012 7:02:47 PM com.leclercb.taskunifier.gui.main.Main saveModels
+INFO: Saving notes (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3\backup\20120227_190247)
+Feb 27, 2012 7:02:47 PM com.leclercb.taskunifier.gui.main.Main saveModels
+INFO: Saving tasks (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3\backup\20120227_190247)
+Feb 27, 2012 7:02:47 PM com.leclercb.taskunifier.gui.main.Main saveTaskTemplates
+INFO: Saving task templates (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3\backup\20120227_190247)
+Feb 27, 2012 7:02:47 PM com.leclercb.taskunifier.gui.main.Main saveTaskSearchers
+INFO: Saving task searchers (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3\backup\20120227_190247)
+Feb 27, 2012 7:02:47 PM com.leclercb.taskunifier.gui.main.Main saveNoteSearchers
+INFO: Saving note searchers (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3\backup\20120227_190247)
+Feb 27, 2012 7:02:47 PM com.leclercb.taskunifier.gui.utils.BackupUtils createNewBackup
+INFO: Backup created: 20120227_190247
+Feb 27, 2012 7:02:53 PM com.leclercb.taskunifier.gui.threads.communicator.CommunicatorThread run
+INFO: Communicator initialized on port 4576
+Feb 27, 2012 7:02:55 PM com.leclercb.taskunifier.gui.threads.checkversion.CheckVersionRunnable run
+WARNING: An error occured while checking for updates
+Feb 27, 2012 7:02:55 PM com.leclercb.taskunifier.gui.api.plugins.PluginsUtils loadAndUpdatePluginsFromXML
+WARNING: Cannot load plugins from XML
+Feb 27, 2012 7:02:55 PM com.leclercb.taskunifier.gui.threads.checkpluginversion.CheckPluginVersionRunnable showNoNewVersion
+INFO: No new plugin "No Synchronization Plugin" version available
+Feb 27, 2012 7:03:07 PM com.leclercb.taskunifier.gui.main.Main saveModels
+INFO: Saving contacts (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3)
+Feb 27, 2012 7:03:07 PM com.leclercb.taskunifier.gui.main.Main saveModels
+INFO: Saving contexts (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3)
+Feb 27, 2012 7:03:07 PM com.leclercb.taskunifier.gui.main.Main saveModels
+INFO: Saving folders (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3)
+Feb 27, 2012 7:03:07 PM com.leclercb.taskunifier.gui.main.Main saveModels
+INFO: Saving goals (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3)
+Feb 27, 2012 7:03:07 PM com.leclercb.taskunifier.gui.main.Main saveModels
+INFO: Saving locations (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3)
+Feb 27, 2012 7:03:07 PM com.leclercb.taskunifier.gui.main.Main saveModels
+INFO: Saving notes (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3)
+Feb 27, 2012 7:03:07 PM com.leclercb.taskunifier.gui.main.Main saveModels
+INFO: Saving tasks (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3)
+Feb 27, 2012 7:03:07 PM com.leclercb.taskunifier.gui.main.Main saveTaskTemplates
+INFO: Saving task templates (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3)
+Feb 27, 2012 7:03:07 PM com.leclercb.taskunifier.gui.main.Main saveTaskSearchers
+INFO: Saving task searchers (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3)
+Feb 27, 2012 7:03:07 PM com.leclercb.taskunifier.gui.main.Main saveNoteSearchers
+INFO: Saving note searchers (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3)
+Feb 27, 2012 7:03:07 PM com.leclercb.taskunifier.gui.main.Main saveInitSettings
+INFO: Saving init settings
+Feb 27, 2012 7:03:07 PM com.leclercb.taskunifier.gui.main.Main saveSettings
+INFO: Saving settings
+Feb 27, 2012 7:03:07 PM com.leclercb.taskunifier.gui.main.Main saveUserSettings
+INFO: Saving user settings
+Feb 27, 2012 7:03:07 PM com.leclercb.taskunifier.gui.threads.communicator.CommunicatorThread interrupt
+INFO: Communicator closed on port 4576
+Feb 27, 2012 7:03:07 PM com.leclercb.taskunifier.gui.main.Main quit
+INFO: Exiting TaskUnifier
+Feb 27, 2012 7:03:11 PM com.leclercb.taskunifier.gui.main.Main saveSettings
+INFO: Saving settings
+Feb 27, 2012 7:03:11 PM com.leclercb.taskunifier.gui.main.Main saveUserSettings
+INFO: Saving user settings
+Feb 27, 2012 7:03:13 PM com.leclercb.taskunifier.gui.threads.communicator.CommunicatorThread run
+INFO: Communicator initialized on port 4576
+Feb 27, 2012 7:03:13 PM com.leclercb.taskunifier.gui.threads.checkversion.CheckVersionRunnable run
+WARNING: An error occured while checking for updates
+Feb 27, 2012 7:03:13 PM com.leclercb.taskunifier.gui.api.plugins.PluginsUtils loadAndUpdatePluginsFromXML
+WARNING: Cannot load plugins from XML
+Feb 27, 2012 7:03:13 PM com.leclercb.taskunifier.gui.threads.checkpluginversion.CheckPluginVersionRunnable showNoNewVersion
+INFO: No new plugin "No Synchronization Plugin" version available
+Feb 27, 2012 7:03:17 PM com.leclercb.taskunifier.gui.main.Main saveModels
+INFO: Saving contacts (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3)
+Feb 27, 2012 7:03:17 PM com.leclercb.taskunifier.gui.main.Main saveModels
+INFO: Saving contexts (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3)
+Feb 27, 2012 7:03:17 PM com.leclercb.taskunifier.gui.main.Main saveModels
+INFO: Saving folders (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3)
+Feb 27, 2012 7:03:17 PM com.leclercb.taskunifier.gui.main.Main saveModels
+INFO: Saving goals (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3)
+Feb 27, 2012 7:03:17 PM com.leclercb.taskunifier.gui.main.Main saveModels
+INFO: Saving locations (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3)
+Feb 27, 2012 7:03:17 PM com.leclercb.taskunifier.gui.main.Main saveModels
+INFO: Saving notes (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3)
+Feb 27, 2012 7:03:17 PM com.leclercb.taskunifier.gui.main.Main saveModels
+INFO: Saving tasks (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3)
+Feb 27, 2012 7:03:17 PM com.leclercb.taskunifier.gui.main.Main saveTaskTemplates
+INFO: Saving task templates (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3)
+Feb 27, 2012 7:03:17 PM com.leclercb.taskunifier.gui.main.Main saveTaskSearchers
+INFO: Saving task searchers (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3)
+Feb 27, 2012 7:03:17 PM com.leclercb.taskunifier.gui.main.Main saveNoteSearchers
+INFO: Saving note searchers (data\users\bc0773ba-4161-4420-ac6c-25370dde0ef3)
+Feb 27, 2012 7:03:17 PM com.leclercb.taskunifier.gui.main.Main saveInitSettings
+INFO: Saving init settings
+Feb 27, 2012 7:03:17 PM com.leclercb.taskunifier.gui.main.Main saveSettings
+INFO: Saving settings
+Feb 27, 2012 7:03:17 PM com.leclercb.taskunifier.gui.main.Main saveUserSettings
+INFO: Saving user settings
+Feb 27, 2012 7:03:17 PM com.leclercb.taskunifier.gui.threads.communicator.CommunicatorThread interrupt
+INFO: Communicator closed on port 4576
+Feb 27, 2012 7:03:17 PM com.leclercb.taskunifier.gui.main.Main quit
+INFO: Exiting TaskUnifier

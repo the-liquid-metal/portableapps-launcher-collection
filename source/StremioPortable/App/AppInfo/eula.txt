@@ -1,0 +1,309 @@
+﻿General Terms and Conditions
+
+I. Basic concepts
+
+For the purposes of these General Terms and Conditions (“GTC”) the following terms are used with the following meaning:
+
+1.1. Provider - "Smart Code" Ltd., a limited liability company incorporated and existing under the laws of the Republic of Bulgaria, with its registered office in Sofia, 8-mi Dekemvri Str 13, Office 9, registered with the Commercial register of the Registry Agency under the unified identification code 203358507, being the operator of the website under domain name Strem.io .
+
+1.2. "Strem.io" is Provider's software product, which Users may access through the website www.Strem.io, and the use of which implies the installation onto User's device, the registration of a Profile and the continuous and uninterrupted connection to the Internet.
+
+1.2.1. "Discover" is a functionality of Strem.io, allowing Registered Users to search and find information relating to audio-visual content provided by Strem.io, as well as information shared by Registered Users among each other.
+
+1.2.2. "Search" is a functionality of Strem.io, allowing Registered Users to search for information relating to audio-visual content that has previously been added to the Library.
+
+1.2.3. "Library" is a functionality of Strem.io, allowing Registered Users to store and keep information relating to audio-visual content, previously added from the Device and / or information included by Registered Users, following its dissemination by other Registered Users and / or information relating to content provided by Strem.io. The Library consists of the sections: "My series", "My movies", "My channels" and "Calendar". For the avoidance any doubt, the Library maintained by Registered Users in their profile represents their personal catalog of the audio-visual content of their choice.
+
+1.3. "Information about the audio-visual content" or "content information" is the information relating to audio-visual content, representing film, TV series, TV shows and other content, in the form of meta data relating to such audio-visual content. For the avoidance any doubt, the information relating to audio-visual content does not represent the content itself.
+
+1.4. "User" or “You ”means any natural person who is at least 14 years old.
+
+1.5. "Services" means the services provided by the Provider through Strem.io.
+
+1.6. "Registered User" or “You” means any user who has successfully completed the registration procedure for the use of Strem.io, thereby having created a Profile with a unique Username and Password.
+
+1.7. "User Profile" or "Profile" is the profile of every Registered User.
+
+1.8. "User name" is a User specified e-mail address (e-mail).
+
+1.9. "Password" is a unique combination of letters and / or numbers, selected by the Registered Users, which, when used along with the User name, grants access to the Profile. The Password is encrypted and is not publicly available on the website of Strem.io, nor known to the Provider.
+
+1.10. "User Content" is the information relating to the audio-visual content, which is stored in the Library of Registered Users (including movies, series, TV shows and programs, or other multimedia content etc.).
+
+1.11. "Device" is the stationary computing device (computer) connected to the Internet, onto which Strem.io is downloaded and installed and by means of which the Services are accessed and engaged.
+
+1.12. "Website" refers to all websites, in which the domain name Strem.io is included .
+
+1.13. "Commercial communication" means information in any form, intended to advertise or promote, directly or indirectly, goods, services or reputation of any natural or legal person, including that of the Provider, or to advance a cause or an idea. The mere use of information, providing direct access to the activity of the person, its domain name or e-mail does not represent commercial communication.
+
+II. General Provisions
+
+These GTC are binding only in the relationship between You and the Provider. When You complete the registration process, first by ticking the box "I understand and agree with the terms and conditions of Strem.io" and then by clicking onto "Register", You make an explicit electronic statement within the meaning of the Act on the Electronic Document and the Electronic Signature, by which You declare that You are familiar with these GTC, accept them, agree with them and undertake to respect them. Any use of the Services by any Registered User is carried out in strict compliance with and under the implementation of the GTC. With each use of any of the Services, You declare that You are familiar with these GTC, agree with them and undertake to respect them. If You disagree with any of the conditions mentioned here, do not use Strem.io nor any of the Services offered on or through it.
+
+III. Registration
+
+3.1 The Services are available to Registered Users only. Through Your Profile You can, among other things, use, adjust, activate or deactivate various Services, as well as publish and remove User Content from the Library, update and modify data in Your Profile or cancel Your registration for Strem.io.
+
+3.2 In order to register for the Services and create a Profile, You have to download and install Strem.io on Your Device and then fill in the electronic registration form thereof.
+
+3.2.1. In the electronic form You have to fill in the appropriate fields relating to Your User name and the Password and press the button "I understand and agree with the terms and conditions of Strem.io". If You do not agree with these GTC, Your Profile registration process can not be completed successfully.
+
+3.2.2. Upon registration of Your Profile, You can select the option "Import films and content found on this computer", by means of which, following the registration, You will cause Your audio visual content available on Your Device to be added to the Library and appear as User Content.
+
+3.2.3. In order to register for the Services, Users between 14 and 18 years old declare that their parents or guardians consent to these GTC and, unless proven otherwise, Provider assumes and acknowledges that consent for any Registered User in said age is duly granted.
+
+3.3 Your registration for the Services is deemed successful once a) You have received a confirmation email sent by the Provider to the e-mail address, You have used for the registration of Your Profile, and b) You have activated the validation link contained in above email to confirm Your registration for the Services.
+
+3.4 You assure that the data provided in the registration process are true, complete, accurate and not misleading.
+
+3.5 If You change the information submitted during registration, then You are obliged to update Your Profiles within 7 days thereafter.
+
+3.6 Provider, in its own discretion, has the right to refuse a registration, if You fail to provide the personal data required therefor.
+
+3.7 You agree neither to disclose Your registered email and Password to any third parties, nor to use the User name, Password and registered e-mail address of another Registered User. You are solely responsible to protect the confidentiality of Your Password and registered e-mail address. Provider and its employees will assume no responsibility, if Your User name, Password or registered e-mail address is used by another Registered User. 
+
+3.8 Prior to registering a Profile, Provider reserves the right to review, approve or disapprove each registration form. Provider has the right to refuse Your registration without providing You with any corresponding reasoning.
+
+IV. Amendments to the GTC
+
+Provider reserves the right to amend these GTC at any time and to promptly publish such amendments on the Website and / or Strem.io, along with a corresponding message relating to said amendments.
+
+V. Your rights and obligations
+
+5.1 You may access all audio-visual content information provided by Strem.io, thereby including Your User Content in the Library, which access allowed only for the purpose of using the Services on Strem.io. Without provider's or the respective right holder's prior written consent, You may not copy, reproduce, distribute, transmit, broadcast, display, sell, license or otherwise commercially use the content contained on Strem.io, however excluding the User Content that You have personally added to your Library and the rights pertaining to which You own.
+
+5.2 You may add User Content that is stored on Your Device to your Library. You are solely responsible for such User Content, for its legality and the consequences of its publication and use on and through Strem.io.
+
+5.2.1. For the avoidance of any doubt, You represent and warrant to the Provider that You own all intellectual property rights or the rights to use the User Content you add from Your Device to the Library, and that You have obtained all necessary licenses, consents, permits and approvals for its reproduction in Strem.io and its use for the purpose of these GTC, including the right to authorize Provider to make such User Content available to third parties.
+
+5.2.2. You retain Your rights (intellectual property rights or rights to use) to Your User Content upon adding it to the Library.
+
+5.2.3. You agree that Provider has no objective means and hence no obligation to control the way in which You use the User Content of other Registered Users and has no responsibility whatsoever for such use, particularly when access to such User Content is granted by the respective Registered Users through option "Share".
+
+5.2.4. You agree that Provider is not responsible if User Content is updated by other Registered Users having been granted access to such User Content.
+
+5.2.5. If You have deleted Your User Content previously published on Strem.io, Provider assumes no obligation to inform or to suspend the availability of such User Content to other Registered Users who have acquired the right to use it before Your deletion.
+
+5.3. You may access the audio-visual content, the information about which is presented on Strem.io or shared by other Registered Users via the video stream functionality of the Services. For the avoidance of any doubt, You may consume such content for Your personal use only and You are solely and fully responsible for the public display or public broadcasting of such content or for otherwise making it available to third parties.
+
+5.4 When using the Services, You undertake neither to add to the Library, nor to make in any way available to third parties User Content that is contrary to the Bulgarian legislation, the applicable foreign laws, these GTC, the Internet ethics and to any rules of morality and decency. 
+
+5.5 You may, at any time and in Your sole discretion, terminate the use of the Services by canceling Your registration for Strem.io. Your contract with Provider is deemed terminated as of the date of Your registration's cancellation and Provider will terminate Your access to Your Profile. Further, Provider has the right, but not the obligation to terminate Your or other Registered Users' access to Your or other Registered Users' User Content.
+
+5.6 You agree not access the User Content or information for any audio-visual content that is made available on Strem.io or shared on Facebook, Google+, Pinterest, Twitter, email or otherwise, by other Registered Users, by any technology or means other than the technology and means available on Strem.io and/or accessible through the normal functionality of Strem.io. You undertake not to use, copy and distribute the User Content of other Registered Users for purposes other than Your personal use.
+
+5.7 You undertakes not to use Strem.io for:
+
+5.7.1 Monitoring, copying or extracting any information from Strem.io, including its contents, whether done mechanically or by automated means;
+
+5.7.2 any other purpose or in ways that are non-compliant with Bulgarian law, or to the extent the use occurs outside Bulgaria - non-compliant with the relevant local legislation.
+
+5.8 You may, by means of the sharing function relating to the Internet or to other social media networks (such as Facebook, Google+, Pinterest, Twitter, mail, etc.), share content You have previously added to the Library or otherwise consumed within the social networks of Your choice. When using this function, You may not distribute Your User Content or any content otherwise consumed through the Services for any commercial purposes.
+
+5.9 When using Strem.io, You undertake:
+
+5.9.1 not to modify, translate, adapt, decompile, investigate and analyze (reverse engineer) the technological principles of working and the program codes of the programs contained in or used in the work of Strem.io;
+
+5.9.2 to notify Provider, when Your rights or the rights of other Registered Users are infringed upon in connection with the use of Strem.io, and if You find that Strem.io's use by others occurs not in compliance with these GTC or any applicable legislation.
+
+VI. Rights and obligations of the Provider
+
+6.1 Provider shall take due care to enable Your normal use of the Services.
+
+6.2 Provider does not guarantee that:
+
+6.2.1 the access to the Services will anytime be uninterrupted and seamless;
+
+6.2.2 any data or content, including User Content, is complete, accurate, true and without error.
+
+6.3 You agree to take care of any technical equipment and internet connectivity that may be necessary for You to access the Services. Provider shall not be responsible for any technical problems and malfunction, depriving You of the use of the Services, caused by Your operation of the equipment (hardware or software problem, a problem with the Internet connection, etc.).
+
+6.4 Provider has no objective means and hence no obligation to control the way in which You use the Services, nor assumes Provider any responsibility for any content information, User Content, and User activities in connection with the Services. Provider is further under no obligation to monitor the information held by Users or made available by them when using the Services, or to actively seek facts or circumstances, indicating illegal activity carried out by any of the Users through the use of the Services.
+
+6.5 In accordance with the requirements of the Bulgarian legislation, Provider retains the information You have added to the Library, and has the right to submit it to the competent state authorities in cases where it is necessary to preserve the rights, legitimate interests and security of Provider or third party individuals, or when Provider is duly mandated by the relevant government authorities to do so.
+
+6.6 Provider has the right, but not the obligation, in its sole discretion and without sending a warning, to suspend Your access to User Content, where the latter is in a conflict with these GTC.
+
+6.7 Provider has the right, in its sole discretion and without sending a warning, to terminate or to temporarily restrict Your access to the Services as well as other Registered Users' access to Your User Content when Provider, in its sole discretion, determines Your use of the Services to be in violation of the Bulgarian legislation, these GTC, any rules of morality and decency or any other peremptory standards.
+
+6.8 Provider is under no obligation to keep or restore User Content or other information relating to You, which either You, another User or any third party (including Provider), no matter why, have deleted.
+
+6.9 Provider has the right to make certain publications on Strem.io, including in Your Profile, such as hyperlinks, banners and other forms of advertising for products and services offered either by the Provider or by third parties, as well as hyperlinks and banner ads linking to websites outside Provider's control. You agree and acknowledge that Provider is not responsible for the content, accuracy and legality of such websites or resources and services or resources that are made available to Registered Users when using the Services, and the content, accuracy and legality of the information contained in any commercial communications sent to and received by Registered users.
+
+6.10 Provider has the right to undertake unsolicited commercial communication to You to provide You with information and advertisements on products and / or services offered either by Provider or by a third party, to make inquiries on a variety of issues, conduct polls, and more. By consenting to these GTC, You agree to receive unsolicited commercial communication sent by the Provider.
+
+6.11 Provider is not responsible for User Content which You have added to the Library. The content in Your Library represents Your personal choice.
+
+6.12 Provider does not guarantee that all information contained in Strem.io, including the information regarding the User Content or other content available through Strem.io and its components, is accurate and correct. In this regard, Provider shall not be liable in the event that the information contained in Strem.io is not correct or accurate at any given time, and where as a result of such incorrect or inaccurate information third parties have suffered damage, unless proven that Provider or its staff have acted intentionally or with gross negligence.
+
+VII. Intellectual Property
+
+7.1 When adding User Content to the Library, You guarantee that You have the right to use said content, including to make it available to other Registered Users in a manner allowing them access to said content from a place and at a time individually chosen by them. You guarantee that You hold the copyright or have the right to use the User Content in the manner specified in this section, including the right to sublicense its use in that You have acquired that right on a statutory, contractual or other lawful basis, as well as that Your adding of said content to Strem.io and its use in accordance with these GTC does not violate the rights of any third parties. In addition, You guarantee that You have obtained the consent of the copyright holders, if any, to the User Content added by You with respect to its use, distribution and reproduction within Strem.io.
+
+7.2 By adding User Content to the Library, You agree and grant to all other Registered Users, a non-exclusive right to use and access said content in the way provided by Strem.io with regard to the Services, free of charge, and without any territorial restrictions (worldwide). The right granted in the preceding paragraph shall last for the time period during which said content remains located in Your Library, and for a reasonable time after its removal or deletion.
+
+7.3 By using the Services hereunder, You have access to information about various contents which are subject to the copyright of third parties. You acknowledge that Your access to this information serves the sole purpose to use the Services in accordance with these GTC and You are granted no right to copy, store, reproduce, modify, adapt, and to attempt any of those acts to the content accessed and used, except when You share Your activities on Strem.io relating to a particular content on social networks (such as Facebook, Google+, Twitter, mail, etc.).
+
+7.4 You are solely responsible for the lawfulness of the User Content added to the Library, as well as for actions relating to its sharing and the consequences thereof, including for Your use of the Services. 
+
+7.5 Provider is not responsible for the User Content, its compliance with applicable law and whether the User Content and its availability and distribution in Strem.io affects or may affect the rights of any third parties (including intellectual property rights, personal rights or other property rights). Provider assumes no obligation to review, monitor or examine the User Content and the information You have entered into the electronic registration form at Your registration for Strem.io, for their compliance with applicable law and these GTC. Provider is not responsible for any content or information provided to it to be stored, conveyed or published in Strem.io by You, other Registered Users or any third parties. Provider has no obligation to actively seek facts or circumstances, indicating illegal activity carried out by any of the Users through the use of the Services and resulting in any violations of the applicable laws or these GTC. 
+
+7.6 However, Provider supports all policies to protect intellectual property rights which their holders may have, and in this respect agrees, upon receipt of a duly submitted notification concerning the violation of intellectual property rights, to react in the shortest possible timeframe and, in the circumstances, to take down or limit the public access to content on Strem.io, whose appearance and accessibility to the public violates a third party's intellectual property rights. 
+
+7.7 Should You opine that Your intellectual property rights have been violated by another Registered User and should You elect to send a signal for breach of intellectual property rights associated with Your User Content located in Strem.io, You are then expected to send a notification to the following e-mail address: …legal@Strem.io
+
+7.8 Upon receipt of a notification of infringement, Provider has the right to remove or restrict access to that content without examining whether the purported circumstances are true and who is the real owner of the alleged rights. Provider is not liable for damage resulting from the removal or the restriction of the access to such content on Strem.io, to the extent Provider acts in accordance with the above procedure as well as with any other requirements or conditions referred to in these GTC. 
+
+VIII. Limitation of Provider's Liability
+
+8.1 Provider shall take due care to enable Your normal use of the Services, but Provider assumes no obligation and does not guarantee that the Services will meet Your requirements or that they will be uninterrupted, timely or secure. By accepting these GTC, You declare that You will use the Services entirely at Your own risk and responsibility, and You agree that the Provider is not responsible for any damage caused to You or other Registered Users when using the Services, unless proven that such damage is caused by Provider intentionally or with gross negligence. 
+
+8.2 Provider is not responsible for User Content and the activity of Registered Users in connection with the Services. Furthermore, Provider is not responsible for damage caused to You or other Registered Users upon the access to or the use of any content however provided by any Registered User or otherwise made available on Strem.io.
+
+8.3 Provider is not responsible for the quantitative availability and quality of goods and services brought to Your attention by publication in Strem.io of electronic links, banners and messages for the sale of goods and provision of services by third parties and / or by attaching of any of the foregoing to the text of commercial messages sent to Your e-mail, provided by You at registration.
+
+8.4 Provider is not liable for its failure to provide the Services owing to circumstances beyond Provider's control, particularly in cases of force majeure, fortuitous events, problems in the global Internet network, or circumstances arising out of problems due to Your equipment and in case of unauthorized third party access or intervention to the functioning of Strem.io.
+
+8.5 Provider is not be liable to You or any third parties for damage and lost profits incurred due to the termination, suspension, modification or limitation of Services, deletion, modification, loss, inaccuracies or incompleteness of the information used or made available on Strem.io.
+
+8.6 It is agreed and understood between the Parties that Provider is not liable for the failure to provide the Services or for providing them with poor quality due to tests performed to check the equipment, network connectivity, as well as tests designed to improve or optimize the Services.
+
+8.7 Provider is not responsible and does not owe any compensation to a person whose personal data are used by another person to use the Services provided by Strem.io, irrespective of whether the aggrieved person has or has not consented thereto.
+
+IX. Provider's rights and remedies in case of Registered User's default
+
+9.1 Provider may, at any time and without prior notice, suspend any Registered User's access to any User Content added to the Library, should Provider consider that content contrary to the Bulgarian law, these GTC or the rights and legitimate interests of third parties; suspend, restrict or amend the Services provided to Registered Users, and to notify the competent state authorities, if the behavior of Registered Users, in Provider's sole discretion, violates any provisions of the Bulgarian legislation, these GTC or the rights and legitimate interests of third parties.
+
+9.2 Upon receipt of third parties' claims asserting that User Content, available on Strem.io, would violate their intellectual property rights or indications of the violation of such rights, and if a Registered User violates the intellectual property of Provider, the latter shall have the right, in its sole discretion, and without prior notice, to suspend access to such User Content until the dispute so arisen is settled by an act of a competent public authority. Upon receipt of an order, issued by a competent authority concerning User Content, Provider has the right, without prior notice, to suspend the access to such User Content or to the Service or to perform other actions as may be mandated by the order.
+
+9.3 Provider has the right, without prior notice, to disable the access to Your profile in the event that, Provider has a reason to believe that You violate any provisions of the Bulgarian legislation, these GTC or the rights and legitimate interests of third parties. In these cases, Provider shall be entitled to terminate Your registration and to delete its contents. Your contract shall then be automatically terminated as of the date of Your registration's cancellation. 
+
+9.4 Upon receiving information that provides reasonable grounds to assume that Your behaviour and use of the Services likely constitutes a criminal or administrative offence, Provider shall have the right, in its own discretion, to report it to the competent authorities and provide them with reasonable assistance and all the necessary information and materials if duly required, in order to help them identify the perpetrator and prove the perpetration of a crime or of an administrative offence. 
+
+9.5 In the above cases, Provider shall not liable for damages and/or lost profits sustained by Registered Users or any third parties as a consequence of the suspension, modification or limitation of the Services, the termination of the contract or the provision of information to or the execution of orders of the competent state authorities. 
+
+X. Indemnification
+
+10.1 You agree to indemnify Provider and any third parties for any damage and lost profit sustained as a result of claims by and / or compensations paid to third parties in connection with materials that You have made available to third parties or made available through use of the Services in violation of the Bulgarian legislation, applicable foreign laws, these GTC or rules of morality and decency, as well as in connection with any other violations of Your obligations hereunder. 
+
+10.2 The obligations of the obligated parties under this section 10 will continue to have effect after termination of Your contract with Provider.
+
+XI. Data Protection
+
+11.1 Provider shall be entitled to collect, process and use information about Registered Users of Strem.io, thereby ensuring that personal data provided by all Registered Users of the Services are processed according to the Act on Personal Data Protection (APDP).
+
+11.2 The information by which Registered Users can be identified on Strem.io, includes e-mail address and Password, and any other information that Registered Users voluntarily enter, use or provide for the use of the Services. For the avoidance any doubt, the User Content shall not be regarded as personal data and is therefore not subject to the protection provided on the personal data of Registered Users under these GTC and APDP.
+
+11.3 Provider shall take due care for the collection, processing and storage of personal data of Registered Users, in strict compliance with the provisions of the APDP.
+
+11.4 Provider shall take due care and be responsible for the protection of Registered Users' data Provider has obtained knowledge of in connection with the provision of the Services subject to these GTC, except in cases of force majeure, accident or malicious acts of third parties, as well as in the cases where the Registered Users have themselves made this information available to third parties.
+
+11.5 Provider shall neither edit, nor disclose any personal information about Registered Users, or about their use of the Services and shall not provide the information thereby collected to third parties, unless:
+
+11.5.1 these GTC or a statute mandate otherwise or You have given Your express written consent;
+
+11.5.2 that information is required by state authorities or officials who, under the applicable legislation, are entitled to required and collect such information in compliance with the statutory procedures;
+
+11.5.3 that information is provided to Provider's employees or subcontractors for the purpose of administration and maintenance of Strem.io and the use of the Services;
+
+11.5.4 this is mandated by law and statute.
+
+11.6 Provider may collect, process and share non-personal User statistics (such as anonymous usage data to Strem.io) with third parties only in order to further the Services. For the avoidance of any doubt and, except in the cases of the foregoing sentence, Provider shall not be entitled to provide personal data of Users or other information about the Services used by them to third parties. 
+
+11.7 Provider shall have the right, but not the obligation, to retain certain information relating to Your activity and use of the Library.
+
+11.8 You are responsible for all attempts to gain unauthorized access to other Registered Users' Profiles under the Criminal Code (Chapter 9, Computer Crime) and the legislation of the Republic of Bulgaria.
+
+XII. Termination and rescission of the contract
+
+12.1 Unless otherwise provided in these GTC, the contract between the parties shall be terminated upon the occurrence of any of the following circumstances:
+
+12.1.1 Provider's suspension of its activities or Provider's cessation to operate and maintain Strem.io;
+
+12.1.2 parties' mutual consent to terminate the contract;
+
+12.1.3 other cases provided for by law or statute.
+
+12.2 In the event of termination of the contract for any reason, Provider shall be entitled to immediately suspend Your access to Your Profile, terminate Your registration and delete all Your User Content, however subject to the requirements of the applicable legislation. In the event of termination, Provider shall not be liable for any damage or lost profits sustained by Registered Users or third parties as a consequence of the suspension of access to the Profile, the termination of registration, the deletion of all User Content and the provision of information on the execution of orders of the competent state authorities.
+
+XIII. Other conditions
+
+13.1 Provider shall have the right, at any time and in its sole discretion, to unilaterally amend these GTC. When amending the GTC, Provider agrees to communicate the amendment to Your attention, thereby publishing a message on Strem.io and / or the Website within a reasonable time before or after the entry of such amendment into force. Provider may, but is not obligated, to notify Registered Users about upcoming changes in the GTC in other ways, for example by sending e-mail messages. If You do not agree to changes in the GTC, You can send a message to the Provider at the following address legal@Strem.io .. with which to object to GTC so amended. Upon receipt of such notice, Provider shall terminate Your registration. If You fail to send a message of disagreement to Provider within 3 days after the amendment takes effect, Provider shall consider that You agree to the GTC so amended and undertake to respect them.
+
+13.2 If an authority, competent to resolve disputes, declares any provision of the GTC void, invalid or unenforceable, the other provisions of the GTC and the rights and obligations of Registered Users and Provider arising therefrom, shall remain in full force and effect. Any provisions, declared void, contestable or unenforceable will be deemed not to have been part of these GTC and will be replaced by mandatory rules of law or practice and custom.
+
+13.3 Any disputes not solvable under these GTC, shall be solved under the provisions of the current legislation of the Republic of Bulgaria.
+
+13.4 In case of disputes arising under the GTC, including disputes over their existence or non-existence, implementation, validity or termination, the parties will make all reasonable effort to resolve them amicably through negotiations and mutual concessions. Failing to reach agreement within one month of the occurrence of a dispute, the dispute may be referred for resolution to the competent Bulgarian court in Plovdiv.
+
+Message to right holders:
+
+If you opine that a Registered User violates the law and / or these GTC while using Strem.io, please let us know by sending us a message to the following email address legal@Strem.io
+
+
+==============
+
+
+Privacy Policy
+
+I. Basic concepts
+
+For the purposes of this Privacy Policy (“PP”) the following terms are used with the following meaning:
+
+1.1. Provider - "Smart Code" Ltd., a limited liability company incorporated and existing under the laws of the Republic of Bulgaria, with its registered office in Plovdiv, Porto Lagos Str 8, registered with the Commercial register of the Registry Agency under the unified identification code 203358507, being the operator of the website under domain name Strem.io .
+
+1.2. "Strem.io" is Provider's software product, which Users may access through the website www.Strem.io, and the use of which implies the installation onto User's device, the registration of a Profile and the continuous and uninterrupted connection to the Internet.
+
+1.2.1. "Discover" is a functionality of Strem.io, allowing Registered Users to search and find information relating to audio-visual content provided by Strem.io, as well as information shared by Registered Users among each other.
+
+1.2.2. "Search" is a functionality of Strem.io, allowing Registered Users to search for information relating to audio-visual content that has previously been added to the Library.
+
+1.2.3. "Library" is a functionality of Strem.io, allowing Registered Users to store and keep information relating to audio-visual content, previously added from the Device and / or information included by Registered Users, following its dissemination by other Registered Users and / or information relating to content provided by Strem.io. The Library consists of the sections: "My series", "My movies", "My channels" and "Calendar". For the avoidance any doubt, the Library maintained by Registered Users in their profile represents their personal catalog of the audio-visual content of their choice.
+
+1.3. "Information about the audio-visual content" or "content information" is the information relating to audio-visual content, representing film, TV series, TV shows and other content, in the form of meta data relating to such audio-visual content. For the avoidance any doubt, the information relating to audio-visual content does not represent the content itself.
+
+1.4. "User" or “You ”means any natural person who is at least 14 years old.
+
+1.5. "Services" means the services provided by the Provider through Strem.io.
+
+1.6. "Registered User" or “You” means any user who has successfully completed the registration procedure for the use of Strem.io, thereby having created a Profile with a unique Username and Password.
+
+1.7. "User Profile" or "Profile" is the profile of every Registered User.
+
+1.8. "User name" is a User specified e-mail address (e-mail).
+
+1.9. "Password" is a unique combination of letters and / or numbers, selected by the Registered Users, which, when used along with the User name, grants access to the Profile. The Password is encrypted and is not publicly available on the website of Strem.io, nor known to the Provider.
+
+1.10. "User Content" is the information relating to the audio-visual content, which is stored in the Library of Registered Users (including movies, series, TV shows and programs, or other multimedia content etc.).
+
+1.11. "Device" is the stationary computing device (computer) connected to the Internet, onto which Strem.io is downloaded and installed and by means of which the Services are accessed and engaged.
+
+1.12. "Website" refers to all websites, in which the domain name Strem.io is included.
+
+1.13. "Commercial communication" means information in any form, intended to advertise or promote, directly or indirectly, goods, services or reputation of any natural or legal person, including that of the Provider, or to advance a cause or an idea. The mere use of information, providing direct access to the activity of the person, its domain name or e-mail does not represent commercial communication.
+XI. Data Protection
+
+2.1 Provider shall be entitled to collect, process and use information about Registered Users of Strem.io, thereby ensuring that personal data provided by all Registered Users of the Services are processed according to the Act on Personal Data Protection (APDP).
+
+2.2 The information by which Registered Users can be identified on Strem.io, includes e-mail address and Password, and any other information that Registered Users voluntarily enter, use or provide for the use of the Services. For the avoidance any doubt, the User Content shall not be regarded as personal data and is therefore not subject to the protection provided on the personal data of Registered Users under these PP and APDP.
+
+2.3 Provider shall take due care for the collection, processing and storage of personal data of Registered Users, in strict compliance with the provisions of the APDP.
+
+2.4 Provider shall take due care and be responsible for the protection of Registered Users' data Provider has obtained knowledge of in connection with the provision of the Services subject to these PP, except in cases of force majeure, accident or malicious acts of third parties, as well as in the cases where the Registered Users have themselves made this information available to third parties.
+
+2.5 Provider shall neither edit, nor disclose any personal information about Registered Users, or about their use of the Services and shall not provide the information thereby collected to third parties, unless:
+
+2.5.1 these PP or a statute mandate otherwise or You have given Your express written consent;
+
+2.5.2 that information is required by state authorities or officials who, under the applicable legislation, are entitled to required and collect such information in compliance with the statutory procedures;
+
+2.5.3 that information is provided to Provider's employees or subcontractors for the purpose of administration and maintenance of Strem.io and the use of the Services;
+
+2.5.4 this is mandated by law and statute.
+
+2.6 Provider may collect, process and share non-personal User statistics (such as anonymous usage data to Strem.io) with third parties only in order to further the Services. For the avoidance of any doubt and, except in the cases of the foregoing sentence, Provider shall not be entitled to provide personal data of Users or other information about the Services used by them to third parties. 
+
+2.7 Provider shall have the right, but not the obligation, to retain certain information relating to Your activity and use of the Library.
+
+2.8 You are responsible for all attempts to gain unauthorized access to other Registered Users' Profiles under the Criminal Code (Chapter 9, Computer Crime) and the legislation of the Republic of Bulgaria.
+

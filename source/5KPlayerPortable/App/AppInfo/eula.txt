@@ -1,0 +1,26 @@
+﻿5KPlayer
+===========================
+Copyright Notice
+
+5KPlayer is Copyright @2017 Dearmob & Digiarty, Inc. all rights reserved. The product, in whole or in part, accompanying all files, data and documentation from here on referred to as "Software" are protected by copyright laws, international treaties and all other applicable national or international laws. The sole owner of 5KPlayer is DearMob, Inc.
+
+License Agreement
+
+1.	GRANT OF LICENSE. This EULA grants you the following rights:
+The product belongs to Applications Software. You may install, use, access, display, run and interact with ("RUN") only one copy of the SOFTWARE PRODUCT or any prior version for the same operating system on a single computer, workstation, terminal, handheld PC, pager, "smart phone" or other digital electronic devices ("COMPUTER"). The primary user of the COMPUTER on which the SOFTWARE PRODUCT is installed may make a second copy for his or her exclusive use on a portable computer.
+
+2. DESCRIPTION OF OTHER RIGHTS AND LIMITATIONS. 
+5KPlayer  is licensed, Not for Resale Software, to the users by Digairty Software, Inc.. If the SOFTWARE PRODUCT is labeled "Not For Resale" or "NFR", you may not resell the SOFTWARE PRODUCT, transfer for value, and are limited to use the SOFTWARE PRODUCT for demonstration, test, evaluation purposes.
+
+2.	As for any other questions, please read the Help file.
+
+End User Agreement
+
+This software is under fair use only. Do not use it to break the copy protection laws. If you are not sure about something, please contact your lawyer.
+
+Fair use: a limitation and exception to the exclusive right granted by copyright laws to the author of a creative work, is a doctrine in United States copyright law that allows limited use of copyrighted material without acquiring permission from the rights holders. Examples of fair use include commentary, criticism, news reporting, research, teaching, library archiving and scholarship. It provides for the legal, non-licensed citation or incorporation of copyrighted material in another author's work under a four-factor balancing test. The term fair use is originated in the United States. The similar principle and fair dealing exist in some other common law jurisdictions. Civil law jurisdictions have other limitations and exceptions to copyright.
+
+Contact Information
+
+If you have any questions on the terms and conditions of 5KPlayer, please email to contact@5kplayer.com. 
+Website: http://www.5kplayer.com/

@@ -1,0 +1,17 @@
+# Configuration file for Wireshark 2.2.0.
+#
+# This file is regenerated each time preferences are saved within
+# Wireshark. Making manual changes should be safe, however.
+# Preferences that have been commented out have not been
+# changed from their default value.
+
+####### User Interface ########
+
+# Directory to start in when opening File Open dialog.
+# A path to a directory
+gui.fileopen.dir: CHANGEONFIRSTRUN
+
+# Check for updates (Windows only)
+# TRUE or FALSE (case-insensitive)
+gui.update.enabled: FALSE
+

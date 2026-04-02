@@ -1,0 +1,98 @@
+﻿Inmatrix's Zoom Player - End User License Agreement (EULA):
+
+This software is provided "as is" and any expressed or implied
+warranties, including, but not limited to, the implied warranties
+of merchantability and fitness for a particular purpose are
+disclaimed. In no event shall the author or his contributors be
+liable for any direct, indirect, incidental, special, exemplary,
+or consequential damages (including, but not limited to,
+procurement of substitute goods or services; loss of use, data,
+or profits; or business interruption) however caused and on any
+theory of liability, whether in contract, strict liability, or
+tort (including negligence or otherwise) arising in any way out
+of the use of this software or third party bundled components,
+even if advised of the possibility of such damage.
+
+Use of this program commercially without prior consent of the
+author (Inmatrix LTD) or paid license is prohibited, violators
+will be prosecuted to the full extent of the law.
+
+Distribution or Sale of this program on digital media such as
+Floppy Disks, DVD Discs, CD Discs and other transferrable or
+removable media without the Author's consent is prohibited
+unless the distribution is on a Magazine CD-Cover which is
+given at no additional cost.
+
+Use of this software as a third party program without prior
+consent of the author (Inmatrix LTD) is prohibited, even if
+the 3rd party program is free in nature.
+
+Modification of this program or any of its documentation is
+prohibited.
+
+Content providers are using the Microsoft digital rights
+management technology for Windows Media ("WM-DRM") to protect
+the integrity of their content ("Secure Content") so that their
+intellectual property, including copyright, in such content is
+not misappropriated.  Portions of this software and other third
+party applications ("WM-DRM Software") use WM-DRM to transfer or
+play Secure Content.  If the WM-DRM Software's security has been
+compromised, owners of Secure Content ("Secure Content Owners")
+may request that Microsoft revoke the WM-DRM Software's right to
+copy, display, transfer and/or play Secure Content. Revocation
+does not alter the WM-DRM Software's ability to play unprotected
+content.  A list of revoked WM-DRM Software is sent to your
+computer whenever you download a license for Secure Content from
+the Internet.  Microsoft may, in conjunction with such a license,
+also download revocation lists onto your computer on behalf of
+Secure Content Owners.  Secure Content Owners may also require
+you to upgrade some of the WM-DRM components distributed with
+this software ("WM-DRM Upgrades") before accessing their content.
+When you attempt to play such content, WM-DRM Software built by
+Microsoft will notify you that a WM-DRM Upgrade is required and
+then ask for your consent before the WM-DRM Upgrade is
+downloaded.  WM-DRM Software used by third parties may do the
+same.  If you decline the upgrade, you will not be able to access
+content that requires the WM-DRM Upgrade; however, you will still
+be able to access unprotected content and Secure Content that
+does not require the upgrade.
+
+---
+
+OpenCandy End User License Agreement (EULA)
+
+Date of last revision: March 7, 2012
+
+PLEASE READ THESE TERMS BEFORE PROCEEDING WITH THE INSTALLATION OF THE SOFTWARE. BY AGREEING TO THESE TERMS YOU ARE GRANTING US PERMISSION TO PROVIDE RECOMMENDATIONS OF THIRD PARTY SOFTWARE IN ACCORDANCE WITH THE FOLLOWING TERMS AND THE TERMS OF OUR PRIVACY POLICY.
+
+1. What We Do
+
+The developer of the software ("Software") you are installing has chosen to use the OpenCandy Network ("We") to provide recommendations of other third party software. All third party software participating in the OpenCandy Network must adhere to strict policies that ensure only compliant software is recommended. In the event an OpenCandy recommendation is shown, the recommendations will only occur once during the installation of the Software.
+
+2. How Our Recommendations Work
+
+As part of the installation process, a temporary file transmits anonymous, non-personally identifiable information about your computer system in order to help us determine what third party software would be appropriate to recommend. If a recommendation is shown and you choose to install such recommended third party software, then the third party software will be downloaded and installed. If a recommendation is not shown, or you choose not to install such recommended third party software, then no third party software will be downloaded or installed.
+
+Reasonable efforts are made to ensure any temporary files created are automatically removed after the installation process is completed, regardless of whether a recommendation is made, and regardless of whether you choose to install any software. Please note, however, that some files may not be able to remove themselves until the next system restart.
+
+3. Recommended Third Party Software
+
+You are NEVER required to install any recommended third party software, and you will not be required to install any third party software as a condition to install the Software. We will never install any third party software without your express consent. Recommended third party software is also subject to its own separate license agreement(s).
+
+4. How We Use Your Data
+
+We are strong advocates for consumer privacy, and we do NOT collect or store any personally identifiable information. Any information transmitted to our servers is anonymous and may be stored in the aggregate to help us improve our services. All information is collected and used in accordance with our Privacy Policy, available at: http://www.opencandy.com/privacy-policy.
+
+5. DISCLAIMER; LIMITATION OF LIABILITY
+
+WE PROVIDE ALL RECOMMENDATIONS OR THIRD PARTY SOFTWARE "AS IS," "WITH ALL FAULTS," AND WITHOUT ANY WARRANTY WHATSOEVER, AND DISCLAIM ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR ANY PARTICULAR PURPOSE, TITLE OR NON-INFRINGEMENT. WE ARE NOT LIABLE TO YOU OR ANY OTHER PERSON FOR ANY INCIDENTAL, CONSEQUENTIAL, SPECIAL, DIRECT, INDIRECT, PUNITIVE OR EXEMPLARY DAMAGES IN CONNECTION WITH ANY RECOMMENDATION OR THIRD PARTY SOFTWARE.
+
+6. Miscellaneous
+
+These Terms are governed by and interpreted, construed and enforced in accordance with the laws of the State of California, United States of America, without respect to its choice of law provisions. Any action is subject to the exclusive jurisdiction of the state or federal courts in California, and you irrevocably submit to the personal jurisdiction in such courts.
+
+7. Third Party Software Uninstallation
+
+We ensure that all OpenCandy recommended third party software which may be installed allows for simple uninstallation without harming your computer, and without leaving files or applications behind.
+
+If you have any feedback or questions, please email us at: license@opencandy.com.

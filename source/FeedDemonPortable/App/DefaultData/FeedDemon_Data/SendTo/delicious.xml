@@ -1,0 +1,2 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<fdsendto service="del.icio.us" useInternalHttp="false" template="http://www.delicious.com/save?url={url}&amp;title={title}" />

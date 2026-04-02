@@ -1,0 +1,133 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+	
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<title>$LANG_CONST(S_BrowserEmptyTab)$</title>
+	<style type="text/css">
+		body {
+			margin: 30px 76px;
+			font-size: $FONT-SIZE-NEWSPAPER$;
+			font-family: "$FONT-NAME-NEWSPAPER$", "Segoe UI", "Trebuchet MS", Tahoma, Verdana, sans-serif;
+			line-height: 1.6em;
+			background-color: $COLOR-SIDEBAR$;
+			color: $COLOR-SIDEBAR-FONT$;
+			min-width: 400px;		
+		}
+		h1, h2 { font-weight: normal;}
+		h1 {
+			font-size: 175%;
+			padding-bottom: 12px;
+			color: $COLOR-PAGEHEAD-LIGHT$;
+			border-bottom: 1px solid $COLOR-PAGEHEAD-LIGHT$;
+		}		
+		h2 {
+			font-size: 105%;
+			color: $COLOR-PAGEHEAD-LIGHT$;
+		}
+		code { font-size: 100%; }
+		a { 
+			text-decoration: none;
+			color: $COLOR-HYPERLINK$;
+		}
+		a:hover {
+			text-decoration: underline;
+			color: $COLOR-HYPERLINK-HOVER$;
+		}
+		
+		img { border: none; }
+		img#icon-tab { position: absolute; top: 18px; left: 20px; }
+		
+		div#actions { 
+			position: absolute;
+			right: 80px;
+			top: 100px;
+			background-color: $COLOR-SIDEBAR$;
+			z-index: 1;
+			padding-left: 24px;
+		}
+		div#actions img { margin-right: 6px; }
+		div.separator {
+			padding-top: 8px;
+			/*border-top: 1px dotted $COLOR-SIDEBAR-BORDER$;*/
+			margin-top: 8px;
+		}		
+		#watermark { position: fixed; bottom: 40px; right: 70px; z-index: -1; }
+				
+		div.url { 
+			overflow: hidden;
+			text-overflow: ellipsis;
+			white-space: nowrap;
+			padding-left: 30px;
+		}
+		img.favicon { 
+			margin-right: 6px;
+			width: 14px;
+			height: 14px;
+			vertical-align: middle;
+		}
+		.expanded {  }		
+		.collapsed { display: none; }
+		img.button { float: right; vertical-align: middle; }
+		
+		div#urls {
+			margin-top: 20px;
+			border-top: 1px solid $COLOR-PAGEHEAD-LIGHT$;
+		}
+		a.clearurls { 
+			text-decoration: underline;
+			text-transform: lowercase;
+			color: $COLOR-PAGEHEAD-LIGHT$;
+		}
+	</style>
+</head>
+
+<body>
+
+<img id="icon-tab" src="$IMAGEDIR$tab.gif" />
+
+<div id="actions">
+	<div>
+		<a href="fdaction:?action=gotosubscriptions">
+			<img src="$IMAGEDIR$home-subs.gif" align="absmiddle" />$LANG_CONST(S_NewsHintSubscriptionsHome)$
+		</a>
+	</div>
+	<div>
+		<a href="fdaction:?action=browserhome">
+			<img src="$IMAGEDIR$home.gif" align="absmiddle" />$LANG_CONST(S_NewsHintBrowserHome)$
+		</a>
+	</div>
+	<div class="separator">
+		<a href="fdaction:?action=showrecommendations">
+			<img src="$IMAGEDIR$recommendations.png" align="absmiddle" />$LANG_CONST(S_RecommendationsRptTitle)$
+		</a>	
+	</div>
+	<div>
+		<a href="fdaction:?action=showdinosaurs">
+			<img src="$IMAGEDIR$dinosaur.png" align="absmiddle" />$LANG_CONST(S_DinosaurRptTitle)$
+		</a>	
+	</div>
+	<div class="separator">
+		<a href="fdaction:?action=populartopics">
+			<img src="$IMAGEDIR$popular.png" align="absmiddle" />$LANG_CONST(S_MemeRptTitle)$
+		</a>	
+	</div>	
+</div>
+
+<h1>$LANG_CONST(S_AboutTabsTitle)$</h1>
+
+<div id="tips">
+	$LANG_CONST(S_AboutTabsTipsHtml)$
+</div>
+
+<div id="urls">
+	$TOP-URLS$
+	$CLOSED-URLS$
+</div>
+
+<a href="http://www.feeddemon.com/" title="www.feeddemon.com">
+	<img id="watermark" src="$IMAGEDIR$watermark.png" title="www.feeddemon.com" />
+</a>
+
+</body>
+</html>

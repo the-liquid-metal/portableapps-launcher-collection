@@ -1,0 +1,370 @@
+<?xml version="1.0"?>
+
+<xsl:stylesheet version="1.0"
+	xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
+	xmlns:fd="http://www.bradsoft.com/feeddemon/xmlns/1.0/"
+	xmlns:gr="http://www.google.com/schemas/reader/atom/">
+
+<xsl:output method="html"
+	doctype-public="-//W3C//DTD XHTML 1.0 Transitional//EN"
+	doctype-system="http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"/>
+    
+$INCLUDE(commonvar.inc)$
+
+<fd:capabilities showExcerpts="false"
+					  showPlainTextExcerpts="true"	
+					  showFullPosts="false"						
+					  toggleExcerpts="true"
+					  autoExpandExcerpts="true"
+					  autoCollapseExcerpts="true"
+					  itemGrouping="false"
+					  fixedHeader="true"
+					  fixedHeaderHeight="42"/>
+					  
+<xsl:variable name="feed-type" select="newspaper/channel/@feedType"/>
+
+<!-- language strings -->
+<xsl:variable name="lang_hint_open_new" select="'$LANG_CONST(S_NewsHintOpenInNewTab)$'"/>
+<xsl:variable name="lang_hint_enclosure" select="'$LANG_CONST(S_NewsHintEnclosure)$'"/>
+<xsl:variable name="lang_hint_comments" select="'$LANG_CONST(S_NewsHintComments)$'"/>
+<xsl:variable name="lang_hint_toggle_flag" select="'$LANG_CONST(S_NewsHintToggleFlag)$'"/>
+<xsl:variable name="lang_hint_addtonewsbin" select="'$LANG_CONST(S_NewsHintAddToNewsBin)$'"/>
+
+<!-- default class for item detail - defaults to collapsed unless this is a single item newspaper -->
+<xsl:variable name="default-detail-class">
+	<xsl:choose>
+		<xsl:when test="$item-count=1">expanded</xsl:when>
+		<xsl:otherwise>collapsed</xsl:otherwise>
+	</xsl:choose>
+</xsl:variable>
+
+<xsl:template match="newspaper">
+	<html>
+	<head>
+		$INCLUDE(metacontent-ie7.inc)$
+		
+		<title>Newspaper (<xsl:value-of select="title" disable-output-escaping="yes"/>)</title>
+		
+		<style type="text/css">
+			$INCLUDE(commonstyles.css)$
+			
+			body {
+				font-size: $FONT-SIZE-NEWSPAPER$;
+				font-family: "$FONT-NAME-NEWSPAPER$", "Trebuchet MS", Tahoma, sans-serif;
+				margin: 0;
+				color: black;
+				background-color: #fff;
+			}
+			
+			#pagehead { 
+				background-color: $COLOR-PAGEHEAD-LIGHT$;
+				border-bottom: 1px solid $COLOR-PAGEHEAD-DARK$;
+				position: fixed;
+				top: 0;
+				left: 0;
+				z-index: 1;
+				width: 100%;
+				height: 36px;
+			}
+			#newspapertitle {
+				font-weight: bold;
+				font-size: medium;
+				padding-top: 8px;
+				padding-left: 12px;
+				color: $COLOR-PAGEHEAD-FONT$;
+				overflow: hidden;
+				white-space: nowrap;
+				text-overflow: ellipsis;
+			}
+			
+			div#container {
+				padding: 0 6px;
+				position: relative;
+				top: 42px;
+				background-color: white;
+				height: 100%;
+			}
+			
+			a { color: $COLOR-HYPERLINK$; text-decoration: none;	}
+			a:hover { color: $COLOR-HYPERLINK-HOVER$;	text-decoration: underline; }		
+			a.notcached {
+				text-decoration: none ! important;
+				border-bottom: 1px dotted red ! important;
+			}
+			
+			kbd, code { font-size: 100%; }
+			
+			div.titleline, div.newsitemtitle {
+				padding-top: 2px;
+				padding-bottom: 3px;
+			}
+			div.titleline { 
+		 		position: absolute;
+		 		left: 150px;
+		 		right: 146px;
+		 		display: inline-block;
+				overflow: hidden;
+				white-space: nowrap;
+				text-overflow: ellipsis;
+			}	
+			div.newsitemtitle {
+				text-align: left;
+				width: 100%;
+				position: relative;
+				cursor: pointer;
+			}
+		 	span.newsitemtitle {	}		 	
+			span.author, span.excerptintitle {
+				padding-left: 3px;
+				font-weight: normal;
+				color: GrayText;
+				font-size: 92%;
+			}
+			span.author {
+				padding-left: 6px;
+				font-style: italic;
+			}
+		 	
+			span.source { 
+				padding-left: 6px;
+				width: 100px;
+		 		display: inline-block;
+				overflow: hidden;
+				white-space: nowrap;
+				text-overflow: ellipsis;
+			}
+			span.dateline {
+				position: absolute;
+				right: 48px;
+				top: 7px;
+				width: 100px;
+				color: #6A6A6A; 
+		 		display: inline-block;
+				font-size: 10px; 
+				overflow: hidden;
+				white-space: nowrap;
+				text-align: right;
+			}			
+		 
+			div.fdnewsitem { 
+				border: 1px solid transparent;
+			}	
+			#fdfocusedpost { border-color: $COLOR-PAGEHEAD-LIGHT$; }
+			#fdfocusedpost > div.newsitemtitle { background-color: $COLOR-FOCUS-HIGHLIGHT$; }
+
+			div.newsitemsep {	border-bottom: 1px dotted $COLOR-GROUP-HEADER-BORDER$; }
+			#fdfocusedpost div.newsitemsep { border-bottom-color: transparent; }
+			#fdfocusedpost img.icon:hover { background-color: white; }
+			
+			div.newsitemtitle { clear: both; /* prevents images in description from wrapping over title */ }
+			div.description {
+				padding-left: 28px;
+				padding-right: 8px;
+				padding-top: 12px;
+				padding-bottom: 16px;
+				background-color: #fff;
+			}
+			img.newtab { 
+				position: absolute;
+				top: 3px;
+				right: 1px;
+			 }
+			 img.link {
+				position: absolute;
+				top: 4px;
+			 	right: 23px;
+			 }
+			
+			img#headerimg { margin-right: 8px; border: none; margin-top: -4px; }
+			img.flag { margin-left: 2px; }
+			img.button { margin-left: 5px; margin-right: 13px; }
+			img.friendimg { height: 14px; }
+			img.profileimg { height: 22px; float: right; }
+			
+			/* hide flag and mark read icons in postactions.inc */			
+			span.postactions-flag, span.postactions-markread { display: none; }
+			
+			.collapsed { display: none; }
+			.expanded { display: block;  } 
+			
+			div.collapsed + div.postactions { display: none; }
+			div.expanded + div.postactions { display: block;  } 
+			
+			.unread { font-weight: bold; color: $COLOR-UNREAD$ }
+			.normal { font-weight: normal; }
+			.flagged { color: $COLOR-FLAGGED$ !important; }
+			
+			.sep { padding: 0 4px; }
+			
+			div.postactions { 
+				background-color: $COLOR-FOCUS-HIGHLIGHT$;
+				padding-top: 2px;
+				padding-bottom: 2px;
+				padding-left: 24px;
+				clear: both;
+			}
+			div.postactions img { margin-right: 8px; }
+			
+			div#noitems { 
+				color: #474747; 
+				background-color: #ffffe1;
+				margin-left: 4px;
+				margin-top: 10px;
+				padding: 16px 20px;
+				border: 1px solid #e2e300;
+			}
+			div#noitems a { text-decoration: underline; }
+						
+			img.favicon {
+				width: 12px;
+				height: 12px;
+				margin-right: 2px;
+			}
+			
+			/* search form */
+			form#searchform {
+				position: absolute;
+				top: 8px;
+				right: 8px;
+				vertical-align: middle;
+			}
+			input#searchinput {
+				background-image: url("$IMAGEDIR$search-tiny.png");
+				background-position-x: 116px;
+				background-position-y: center;
+				background-repeat: no-repeat;
+				border: 1px solid $COLOR-PAGEHEAD-DARK$;
+				height: 17px;
+				width: 130px;
+				padding-left: 4px;
+			}
+			input#searchinput:hover { border-color: $COLOR-HYPERLINK-HOVER$; }
+			
+			#fdnewitemsreceived { right: 0px !important;	}
+		</style>
+		
+	</head>
+	<body>
+		<xsl:variable name="folderId" select="@folderId"/>
+
+		<div id="fdnewitemsreceived">$LANG_CONST(S_NewItemsRcvdNewHtml)$</div>		
+		
+		<div id="pagehead">
+			<div id="newspapertitle">
+				$INCLUDE(headerimg.inc)$
+				<xsl:value-of select="title" disable-output-escaping="yes"/>
+			</div>
+			<xsl:if test="($item-count&gt;1)">
+				$INCLUDE(searchnewspaper.inc)$
+			</xsl:if>
+		</div>
+		
+		<div id="container">
+			<xsl:if test="$item-count=0">
+				<div id="noitems">
+					<xsl:choose>
+						<xsl:when test="($newspaper-type='search') or ($newspaper-type='newsitemarray')">$LANG_CONST(S_NoItemsInNewspaperSearch)$</xsl:when>
+						<xsl:otherwise>"<xsl:value-of select="title"/>" $NO-ITEMS-IN-FILTER$</xsl:otherwise>
+					</xsl:choose>
+				</div>
+			</xsl:if>
+				
+			<xsl:for-each select="channel/item">
+				<xsl:sort select="@sortIndex" data-type="number"/>
+				<xsl:apply-templates select="."/>
+			</xsl:for-each>
+		</div>
+	</body>
+	</html>
+</xsl:template>
+
+<!-- news item template -->
+<xsl:template match="item">
+	<xsl:variable name="feedId" select="@feedId"/>
+	<xsl:variable name="postId" select="@postId"/>
+	<xsl:variable name="itemlink" select="link"/>
+	
+	<div class="fdnewsitem" name="{$feedId}:{$postId}">
+			<div class="newsitemtitle" id="container_{$postId}">
+				<!-- assign class based on unread/flagged state -->
+				<xsl:variable name="itemclass">
+					<xsl:choose>
+						<xsl:when test="state/@read=0 and state/@flagged!=0">unread flagged</xsl:when>
+						<xsl:when test="state/@read=0">unread</xsl:when>
+						<xsl:when test="state/@flagged!=0">flagged</xsl:when>
+						<xsl:otherwise>normal</xsl:otherwise>
+					</xsl:choose>
+				</xsl:variable>
+				
+				<!-- toggle flag -->
+				<a class="icon" href="fdaction:?action=toggleflag&amp;feedid={$feedId}&amp;postid={$postId}" title="$LANG_CONST(S_NewsHintToggleFlag)$">
+					<xsl:choose>
+						<xsl:when test="state/@flagged!=0">
+							<img id="img_flag_{$postId}" src="$IMAGEDIR$star-on.png" class="icon flag" align="absmiddle" alt="$LANG_CONST(S_NewsHintToggleFlag)$" />
+						</xsl:when>
+						<xsl:otherwise>
+							<img id="img_flag_{$postId}" src="$IMAGEDIR$star-off.png" class="icon flag" align="absmiddle" alt="$LANG_CONST(S_NewsHintToggleFlag)$" />
+						</xsl:otherwise>
+					</xsl:choose>
+				</a>	
+				
+				<span class="source">
+					<xsl:choose>
+						<xsl:when test="@sourceFeedId">
+							$FAVICON(<xsl:value-of select="@sourceFeedId"/>)$
+						</xsl:when>
+						<xsl:otherwise>$FAVICON(<xsl:value-of select="$feedId"/>)$</xsl:otherwise>
+					</xsl:choose>
+					<xsl:if test="source">								
+						<span title="{source}"><xsl:value-of select="source"/></span>
+					</xsl:if>				
+				</span>
+				
+				<div class="titleline">
+					<span class="newsitemtitle {$itemclass}" id="title_{$postId}">
+						<xsl:value-of select="title" disable-output-escaping="yes"/>
+					</span>
+					<xsl:if test="author">
+						<span class="author">
+							<xsl:value-of select="author"/>
+						</span>
+					</xsl:if>
+					<xsl:if test="excerpt">
+						<!-- excerpt is output as plain text -->
+						<span class="excerptintitle">
+							- <xsl:value-of select="excerpt" disable-output-escaping="yes"/>
+						</span>
+					</xsl:if>
+				</div>
+				
+				<span class="dateline" id="displaydate_{$postId}">
+					<xsl:value-of select="dateDisplay"/>
+				</span>
+
+				<!-- open link -->
+				<a href="fdaction:?action=gotopostlink&amp;newtab=0&amp;feedid={$feedId}&amp;postid={$postId}&amp;markpostread=1" class="{$itemclass}" title="{$lang_hint_open_new}">
+					<img src="$IMAGEDIR$link.gif" class="link icon" />
+				</a>					
+				<!-- open link in new tab -->
+				<a href="fdaction:?action=gotopostlink&amp;newtab=1&amp;feedid={$feedId}&amp;postid={$postId}&amp;markpostread=1" class="{$itemclass}" title="{$lang_hint_open_new}">
+					<img src="$IMAGEDIR$linknew.gif" class="newtab icon" />
+				</a>					
+			</div>
+
+			<xsl:choose>
+				<xsl:when test="($item-count&gt;1)">
+					<div class="description collapsed" id="description_{$postId}" />
+				</xsl:when>
+				<xsl:otherwise>
+					<div class="description expanded" id="description_{$postId}">
+						<xsl:value-of select="description" disable-output-escaping="yes"/>
+					</div>
+				</xsl:otherwise>
+			</xsl:choose>
+			$INCLUDE(postactions.inc)$
+		
+			<div class="newsitemsep" />
+	</div>	
+</xsl:template>
+
+</xsl:stylesheet>

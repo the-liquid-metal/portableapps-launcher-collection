@@ -1,0 +1,4 @@
+download from: https://downloads.php.net/~windows/releases/archives/php-7.4.32-Win32-vc15-x86.zip
+
+DO NOT EDIT ANY SETTING IN THIS FOLDER.
+USE "php-7.4-setting" INSTEAD.

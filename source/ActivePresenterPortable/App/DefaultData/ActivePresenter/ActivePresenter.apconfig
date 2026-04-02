@@ -1,0 +1,9 @@
+﻿{
+   "config.version":"7.0.0",
+   "general.checkforupdate":"",
+   "project.location":"INITDATADIR\\Screencasts\\",
+   "template.location":"INITDATADIR\\Templates\\",
+   "updates.auto":"",
+   "updates.lastcheck":"",
+   "log.enable":"true"
+}

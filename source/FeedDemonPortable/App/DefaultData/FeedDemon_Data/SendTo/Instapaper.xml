@@ -1,0 +1,2 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<fdsendto service="Instapaper" useInternalHttp="true" template="https://www.instapaper.com/api/add?username={user}&amp;password={password}&amp;url={url}&amp;title={title}" />

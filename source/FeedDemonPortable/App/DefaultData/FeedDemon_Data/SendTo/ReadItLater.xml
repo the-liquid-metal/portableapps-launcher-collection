@@ -1,0 +1,2 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<fdsendto service="Read it Later" useInternalHttp="true" template="https://readitlaterlist.com/v2/add?username={user}&amp;password={password}&amp;apikey={apikey-readitlater}&amp;url={url}&amp;title={title}" />

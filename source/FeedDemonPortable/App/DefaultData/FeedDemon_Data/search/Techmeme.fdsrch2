@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+  <ShortName>Techmeme</ShortName>
+  <Url type="text/html" template="http://www.techmeme.com/search/query?q={searchTerms}&amp;wm=true"/>
+  <Url type="application/rss+xml" template="http://www.techmeme.com/search/rssquery?q={searchTerms}&amp;wm=true" />
+</OpenSearchDescription>

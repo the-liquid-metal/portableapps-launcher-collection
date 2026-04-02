@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" standalone="yes"?>
+<fdtheme name="orange">
+	<colors>
+		<color name="base" value="#FF9A00" />
+		<color name="background" value="#ffe9cc" />
+		<color name="feedbar" value="#fff8ee" />
+		<color name="pageHeadDark" value="#66513b" />
+		<color name="pageHeadLight" value="#c6a27d" />		
+	</colors>
+</fdtheme>

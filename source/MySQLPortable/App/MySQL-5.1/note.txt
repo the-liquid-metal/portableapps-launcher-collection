@@ -1,0 +1,4 @@
+download from: https://downloads.mysql.com/archives/get/file/mysql-noinstall-5.1.72-win32.zip
+
+DO NOT EDIT ANY SETTING IN THIS FOLDER.
+USE "MySQL-5.1-setting" INSTEAD.

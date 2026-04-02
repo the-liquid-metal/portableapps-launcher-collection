@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" standalone="yes"?>
+<!-- FeedDemon supports any URL shortening service which returns the long URL in the location header after doing a HEAD request. -->
+<!-- Note that this file will be overwritten with each install, so be sure to backup any modifications. -->
+<services>
+	<service host="tinyurl.com"/>
+	<service host="bit.ly"/>
+	<service host="is.gd"/>
+	<service host="0rz.tw"/>
+	<service host="cli.gs"/>
+	<service host="clicky.me"/>
+	<service host="c.oy.ly"/>
+	<service host="fb.me"/>
+	<service host="ff.im"/>
+	<service host="flic.kr"/>
+	<service host="goo.gl"/>
+	<service host="hex.io"/>
+	<service host="idek.net"/>
+	<service host="jdem.cz"/>
+	<service host="j.mp"/>
+	<service host="kuso.cc"/>
+	<service host="migre.me"/>
+	<service host="ow.ly"/>
+	<service host="ping.fm"/>
+	<service host="ppt.cc"/>
+	<service host="rubyurl.com"/>
+	<service host="snurl.com"/>
+	<service host="snipr.com"/>
+	<service host="snipurl.com"/>
+	<service host="t.co"/>
+	<service host="traceurl.com"/>
+	<service host="tr.im"/>
+	<service host="twt.tl"/>
+	<service host="twurl.cc"/>
+	<service host="twurl.nl"/>
+	<service host="url.ie"/>
+	<service host="urlzen.com"/>
+	<service host="wp.me"/>
+	<service host="xrl.in"/>
+	<service host="xrl.us"/>
+	<service host="youtu.be"/>
+</services>

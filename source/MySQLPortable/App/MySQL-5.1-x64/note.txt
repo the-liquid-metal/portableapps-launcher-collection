@@ -1,0 +1,4 @@
+download from: https://downloads.mysql.com/archives/get/file/mysql-noinstall-5.1.72-winx64.zip
+
+DO NOT EDIT ANY SETTING IN THIS FOLDER.
+USE "MySQL-5.1-x64-setting" INSTEAD.

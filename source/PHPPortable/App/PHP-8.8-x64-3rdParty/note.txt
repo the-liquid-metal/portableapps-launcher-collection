@@ -1,0 +1,5 @@
+Download from: https://www.ioncube.com/loaders.php or https://www.sourceguardian.com/loaders.html
+or any other. If you install extention with installer or helper script or any
+process which is not manually extract the zip file, please find the extention in
+"PHP-8.8-x64\ext" then move it into this folder in order to prevent lost of that
+file while you update the main php installation.

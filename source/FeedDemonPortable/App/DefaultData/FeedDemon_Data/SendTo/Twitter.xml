@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<fdsendto service="Twitter" useInternalHttp="false" template="http://twitter.com/intent/tweet?text={title}&url={url-short}" />

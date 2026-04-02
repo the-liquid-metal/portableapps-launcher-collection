@@ -1,0 +1,8 @@
+﻿WebMon homepage: http://www.cmcode.co.uk/webmon/
+Author's email address: mailto:ColinMarkwell@btinternet.com
+_______________________________________________________
+WebMon is freeware, but copyright 2012 Colin Markwell.
+You are granted the right to use this software in both commercial and non-commercial environments without charge.
+You may copy and distribute this software to others as long as you do not charge a fee for doing so.  You may not sell or distribute this software for any commercial purposes without written permission from the author.
+You may not disassemble, decompile, reverse engineer, modify or repackage this software in any way.
+This software is provided "as is" without warranty of any kind, either  expressed or implied, including but not limited to the implied warranties of merchantability and/or fitness for a particular purpose.  The author will in no event be liable for any loss of profits, nor any consequential damages arising from the use of this software.

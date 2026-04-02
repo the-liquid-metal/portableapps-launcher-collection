@@ -1,0 +1,301 @@
+<?xml version="1.0"?>
+
+<xsl:stylesheet version="1.0"
+	xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
+	xmlns:fd="http://www.bradsoft.com/feeddemon/xmlns/1.0/"
+	xmlns:gr="http://www.google.com/schemas/reader/atom/">
+
+<xsl:output method="html"
+	doctype-public="-//W3C//DTD XHTML 1.0 Transitional//EN"
+	doctype-system="http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"/>
+    
+$INCLUDE(commonvar.inc)$
+
+<fd:capabilities showExcerpts="false"
+					  showFullPosts="false"						
+					  toggleExcerpts="false"
+					  autoExpandExcerpts="true"
+					  itemGrouping="false"/>
+					  
+<xsl:variable name="feed-type" select="newspaper/channel/@feedType"/>
+
+<!-- language strings -->
+<xsl:variable name="lang_hint_open_new" select="'$LANG_CONST(S_NewsHintOpenInNewTab)$'"/>
+<xsl:variable name="lang_hint_enclosure" select="'$LANG_CONST(S_NewsHintEnclosure)$'"/>
+<xsl:variable name="lang_hint_comments" select="'$LANG_CONST(S_NewsHintComments)$'"/>
+<xsl:variable name="lang_hint_toggle_flag" select="'$LANG_CONST(S_NewsHintToggleFlag)$'"/>
+<xsl:variable name="lang_hint_addtonewsbin" select="'$LANG_CONST(S_NewsHintAddToNewsBin)$'"/>
+
+<!-- default class for item detail - defaults to collapsed unless this is a single item newspaper -->
+<xsl:variable name="default-detail-class">
+	<xsl:choose>
+		<xsl:when test="$item-count=1">expanded</xsl:when>
+		<xsl:otherwise>collapsed</xsl:otherwise>
+	</xsl:choose>
+</xsl:variable>
+
+<xsl:template match="newspaper">
+	<html>
+	<head>
+		$INCLUDE(metacontent-ie7.inc)$
+		
+		<title>Newspaper (<xsl:value-of select="title" disable-output-escaping="yes"/>)</title>
+		
+		<style type="text/css">
+			$INCLUDE(commonstyles.css)$
+			
+			body {
+				font-size: $FONT-SIZE-NEWSPAPER$;
+				font-family: "$FONT-NAME-NEWSPAPER$", "Trebuchet MS", Tahoma, sans-serif;
+				margin: 14px 18px;
+				color: black;
+				background-color: #fff;
+			}
+			
+			a {
+				color: $COLOR-HYPERLINK$; 
+				text-decoration: none;
+			}
+			a:hover {
+				color: $COLOR-HYPERLINK-HOVER$;
+				text-decoration: underline;
+			}		
+			a.notcached {
+				text-decoration: none ! important;
+				border-bottom: 1px dotted red ! important;
+			}
+			
+			kbd, code { font-size: 100%; }
+			#newspapertitle {
+				position: absolute;
+				left: 20px;
+				right: 170px; /* leave space for search form */
+				top: 12px;
+				overflow: hidden;
+				white-space: nowrap;
+				text-overflow: ellipsis;
+				/*width: 100%;*/
+				font-weight: bold;
+				font-size: medium;
+				text-align: left;
+			}
+			div#container {
+				margin-top: 34px;
+			}
+			div.feedtitle {
+				font-size: larger; 
+				margin-top: 11px; 
+				margin-bottom: 5px;				
+			}
+			div.newsitemtitle {
+				background-color: $COLOR-SIDEBAR$;
+				border-bottom: 1px solid $COLOR-SIDEBAR-BORDER$;
+				border-right: 1px solid $COLOR-SIDEBAR-BORDER$;
+				padding: 2px 6px;
+				padding-right: 0;
+				margin-bottom: 3px;
+				text-align: left;
+				width: 99%;
+				position: relative;
+			}
+ 		 <xsl:if test="$item-count &gt; 1">
+			div.newsitemtitle, img.button { cursor: pointer; }
+		 </xsl:if>
+		 
+		 	span.newsitemtitle {
+		 		display: inline-block;
+		 		max-width: 45%;
+				overflow: hidden;
+				white-space: nowrap;
+				text-overflow: ellipsis;
+			}
+			div.dateline {
+				color: #6A6A6A; 
+				font-size: xx-small; 
+				margin-left: 8px;
+				position: absolute;
+				right: 8px;
+		 		max-width: 45%;
+				overflow: hidden;
+				white-space: nowrap;
+				text-overflow: ellipsis;
+			}			
+		 
+			div.fdnewsitem { }	
+			div.newsitemtitle, div.feedtitle { clear: both; /* prevents images in description from wrapping over title */ }
+			div.description {
+				padding-left: 40px;
+				padding-right: 18px;
+				padding-top: 6px;
+				padding-bottom: 12px;
+			}
+			
+			img#headerimg { margin-right: 8px; border: none; }
+			img.icon { border: none; margin: 0 0px;}
+			img.button { margin-left: 5px; margin-right: 13px; }
+			img.friendimg { height: 14px; }
+			img.profileimg { height: 22px; float: right; }
+			
+			img.favicon {
+				width: 12px;
+				height: 12px;
+				margin-right: 1px;
+			}			
+			
+			.collapsed { display: none; }
+			.expanded { display: block;  } 
+			
+			.unread { font-weight: bold; color: $COLOR-UNREAD$ }
+			.normal { font-weight: normal;  }
+			/*.normal, .unread { color: #392EA4; }*/
+			.flagged { color: $COLOR-FLAGGED$ !important; }
+			
+			.sep { padding: 0 4px; }
+			
+			div.postactions { 
+				display: inline;
+				margin-left: 10px;
+			}
+			
+			div#noitems { 
+				color: #474747; 
+				background-color: #ffffe1;
+				margin-left: 4px;
+				padding: 16px 20px;
+				border: 1px solid #e2e300;
+			}
+			div#noitems a { text-decoration: underline; }
+			
+			#fdfocusedpost > div.newsitemtitle { background-color: #FFFFCC; }
+			
+			/* search form */
+			form#searchform {
+				position: absolute;
+				top: 10px;
+				right: 20px;
+				vertical-align: middle;
+			}
+			input#searchinput {
+				background-image: url("$IMAGEDIR$search-tiny.png");
+				background-position-x: 116px;
+				background-position-y: center;
+				background-repeat: no-repeat;
+				border: 1px solid $COLOR-SIDEBAR-BORDER$;
+				height: 17px;
+				width: 130px;
+				padding-left: 4px;
+			}
+			input#searchinput:hover { border-color: $COLOR-HYPERLINK-HOVER$; }			
+		</style>
+		
+	</head>
+	<body>
+		<xsl:variable name="folderId" select="@folderId"/>
+
+		<div id="fdnewitemsreceived">$LANG_CONST(S_NewItemsRcvdNewHtml)$</div>		
+		
+		<div id="newspapertitle">
+			$INCLUDE(headerimg.inc)$
+			<xsl:value-of select="title" disable-output-escaping="yes"/>
+		</div>
+
+		$INCLUDE(searchnewspaper.inc)$
+				
+		<div id="container">
+			<xsl:if test="$item-count=0">
+				<div id="noitems">
+					<xsl:choose>
+						<xsl:when test="($newspaper-type='search') or ($newspaper-type='newsitemarray')">$LANG_CONST(S_NoItemsInNewspaperSearch)$</xsl:when>
+						<xsl:otherwise>"<xsl:value-of select="title"/>" $NO-ITEMS-IN-FILTER$</xsl:otherwise>
+					</xsl:choose>
+				</div>
+			</xsl:if>
+				
+			<xsl:for-each select="channel">
+				<xsl:sort select="title"/>
+				<xsl:variable name="groupid"><xsl:value-of select="generate-id()"/></xsl:variable>
+			
+				<xsl:if test="$newspaper-type!='channel'">					
+					<div class="feedtitle">
+						<xsl:variable name="chanlink" select="link"/>
+						<a href="{$chanlink}"><xsl:value-of select="title"/></a>
+					</div>
+				</xsl:if>
+			
+				<xsl:for-each select="item">
+					<xsl:sort select="@sortIndex" data-type="number"/>
+					<xsl:apply-templates select="."/>
+				</xsl:for-each>
+
+			</xsl:for-each>
+		</div>
+	</body>
+	</html>
+</xsl:template>
+
+<!-- news item template -->
+<xsl:template match="item">
+	<xsl:variable name="feedId" select="@feedId"/>
+	<xsl:variable name="postId" select="@postId"/>
+	<xsl:variable name="itemlink" select="link"/>
+	
+	<div class="fdnewsitem" name="{$feedId}:{$postId}">
+			<div class="newsitemtitle" id="container_{$postId}">
+				<!-- expand/collapse icon -->
+				<xsl:choose>
+					<xsl:when test="$item-count &gt; 1">
+						<img src="$IMAGEDIR$arrowright.gif" id="img_toggle_excerpt_{$postId}" border="0" align="absmiddle" class="button" />
+					</xsl:when>
+					<xsl:otherwise>
+						<img src="$IMAGEDIR$arrowdown.gif" id="img_toggle_excerpt_{$postId}" border="0" align="absmiddle" class="button" />
+					</xsl:otherwise>
+				</xsl:choose>
+			
+				<!-- assign class based on unread/flagged state -->
+				<xsl:variable name="itemclass">
+					<xsl:choose>
+						<xsl:when test="state/@read=0 and state/@flagged!=0">unread flagged</xsl:when>
+						<xsl:when test="state/@read=0">unread</xsl:when>
+						<xsl:when test="state/@flagged!=0">flagged</xsl:when>
+						<xsl:otherwise>normal</xsl:otherwise>
+					</xsl:choose>
+				</xsl:variable>
+				<span class="newsitemtitle">
+					<a class="{$itemclass}" id="title_{$postId}" href="fdaction:?action=gotopostlink&amp;feedid={$feedId}&amp;postid={$postId}&amp;markpostread=1">
+						<xsl:value-of select="title" disable-output-escaping="yes"/>
+					</a>
+				</span>
+			
+				<!-- open in new tab -->
+				<a href="fdaction:?action=gotopostlink&amp;newtab=1&amp;feedid={$feedId}&amp;postid={$postId}&amp;markpostread=1" class="{$itemclass}" title="{$lang_hint_open_new}">
+					<img src="$IMAGEDIR$linknew.gif" class="icon" align="absmiddle" />
+				</a>			
+			
+				<div class="dateline" id="dateline_{$postId}">
+					<xsl:if test="author">
+						<xsl:value-of select="author" disable-output-escaping="yes"/>
+						<span class="sep">|</span>
+					</xsl:if>
+					<span id="displaydate_{$postId}"><xsl:value-of select="dateDisplay"/></span>
+					<!-- <span class="sep">|</span> -->
+					$INCLUDE(postactions.inc)$
+				</div>
+			</div>
+
+		<!-- showFullPosts=False means description will only exist if this is a single item newspaper - otherwise, FeedDemon will insert the description when the post is expanded -->
+		<xsl:choose>
+			<xsl:when test="description">
+				<div class="description expanded" id="description_{$postId}">
+					<xsl:value-of select="description" disable-output-escaping="yes"/>
+				</div>				
+			</xsl:when>
+			<xsl:otherwise>
+				<div class="description collapsed" id="description_{$postId}" />
+			</xsl:otherwise>
+		</xsl:choose>
+		
+		$INCLUDE(postcategories.inc)$		
+	</div>
+</xsl:template>
+
+</xsl:stylesheet>

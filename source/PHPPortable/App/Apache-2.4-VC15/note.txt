@@ -1,0 +1,5 @@
+download from: https://home.apache.org/~steffenal/VC15/binaries/httpd-2.4.54-win32-VC15.zip
+or higher version (PATCH version) if available
+
+DO NOT EDIT ANY SETTING IN THIS FOLDER.
+USE "php-#.#-setting" OR "php-#.#-x64-setting" INSTEAD.

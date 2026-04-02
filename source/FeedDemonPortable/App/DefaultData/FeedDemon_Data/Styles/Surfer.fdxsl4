@@ -1,0 +1,445 @@
+<?xml version="1.0"?>
+
+<xsl:stylesheet version="1.0"
+	xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
+	xmlns:fd="http://www.bradsoft.com/feeddemon/xmlns/1.0/"
+	xmlns:gr="http://www.google.com/schemas/reader/atom/">
+
+<xsl:output method="html"
+	doctype-public="-//W3C//DTD XHTML 1.0 Transitional//EN"
+	doctype-system="http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"/>
+	
+$INCLUDE(commonvar.inc)$
+
+<fd:capabilities showExcerpts="true"
+					  showFullPosts="true"						
+					  autoExpandExcerpts="true"
+					  toggleExcerpts="true"
+					  chooseContentSize="true" 
+					  itemGrouping="true" 
+					  fixedHeader="true"
+					  fixedHeaderHeight="38"/>
+
+<!-- used when grouping by date or title -->
+<xsl:key name="key-group" match="/newspaper/channel/item" use="groupId" />
+
+<xsl:variable name="feed-type" select="newspaper/channel/@feedType"/>
+<xsl:variable name="nwsp-filter" select="newspaper/@filter"/>	
+<xsl:variable name="show-headlines-only" select="($show-excerpts=2) and ($item-count &gt; 1)"/>
+
+<xsl:template match="newspaper">
+	<html>
+	<head>
+		$INCLUDE(metacontent-ie7.inc)$
+		
+		<title>Newspaper (<xsl:value-of select="title" disable-output-escaping="yes"/>)</title>
+
+		<style type="text/css">
+			$INCLUDE(commonstyles.css)$
+			$INCLUDE(surfer.css)$			
+
+			div#pagehead, div#container { min-width: 600px; }
+
+			/* prevent large images from overlapping subsequent posts (without the side-effects of using the 'overflow' property) */
+			div.fdnewsitem, #fdfocusedpost, div.description { min-height: 100%; }
+
+			div.fdnewsitem {
+				position: relative;
+				padding-top: 10px;
+				padding-bottom: 12px;
+				padding-right: 20px;				
+				border-left: 16px solid transparent;
+				/* make room for toggle icon unless full posts are showing */
+				<xsl:choose>
+			  		<xsl:when test="$show-excerpts=0">
+			  	  		padding-left: 48px;
+			  		</xsl:when>
+			  		<xsl:otherwise>
+				  		padding-left: 64px;
+					</xsl:otherwise>
+				</xsl:choose>
+			}
+			div.newsitemsep {
+				border-bottom: 1px dotted $COLOR-GROUP-HEADER-BORDER$;
+			}
+			
+			#fdfocusedpost, #fdfocusedpost div.postactions { 
+				border-left-color: $COLOR-FOCUS-HIGHLIGHT$ !important;
+			}
+			
+			div.newsitemtitle {
+				max-width: 65%;
+			}
+			
+			span#search-count { margin-left: 8px; color: silver; }
+
+			div.sourceline {
+				font-style: italic;
+				font-size: 86%;
+				color: gray;
+				display: inline;
+			}
+			div.sourceline a { color: $COLOR-HYPERLINK$ }
+			div.sourceline a:hover { color: $COLOR-HYPERLINK-HOVER$ }
+			
+			div.dateline {	
+				font-style: italic;
+				font-size: 86%;
+				color: gray;
+				display: inline;
+		 	 	position: absolute;
+		 	 	right: 6px;
+		 	 	top: 10px;
+		 	 	z-index: 1;
+				background-color: white; padding-left: 6px; /* in case it overlaps title on left */		 	 	
+			}			
+			div.postactions { display: inline; }
+			div.friendlist { margin-right: 6px; }
+
+			/* override surfer.css */			
+			img.fdpostimg, img.profileimg {
+				position: absolute;
+				left: 3px;
+				top: 36px;
+				margin: 0;
+				padding: 2px;
+				border: 1px dotted $COLOR-GROUP-HEADER-BORDER$;
+				height: 36px;
+				max-width: 40px;
+			}
+			img.profileimg { top: 36px; }
+			
+			div.description {
+				padding-top: 2px;
+				min-height: 40px; /* make sure there's room for fdpostimg */
+			}
+				
+			div.noitems { 
+				color: gray; 
+				margin: 20px 28px;
+			}
+			div.noitems a { text-decoration: underline; }
+			
+			/* keep group headers on one line */
+			div.groupheader {
+				min-height: 20px;
+				overflow: hidden;
+				white-space: nowrap;
+				text-overflow: ellipsis;
+			}
+			
+			/* icons in header */
+			div#page-icons { 	
+				float: right;
+				font-size: small;
+				margin-right: 28px;
+			}
+			div#page-icons, div#page-icons a { color: #e3e3e3; }
+			span#content-options { margin-left: 30px; }
+			#headerimg { vertical-align: middle; }
+			
+			img.toggle-excerpt, img.flag, img.markread {
+				position: absolute;
+				padding: 3px;
+			}
+			img.markread { left: 1px; top: 7px; }
+			img.flag { left: 21px; top: 7px; }
+			img.toggle-excerpt { left: 42px; top: 9px; }
+			/* hide flag and mark read icons in postactions.inc */			
+			span.postactions-markread, span.postactions-flag { display: none; }
+			
+			img.newtab { margin-top: -3px; }
+			
+			/* used when "Enable videos and other embedded content" is turned off */
+			div.embed-removed {
+				margin: 4px 0 !important;
+				padding: 0 !important;
+			}			
+			div.embed-removed img {
+				padding: 6px 8px;
+				border: 1px dotted $COLOR-SIDEBAR-BORDER$;
+				background-color: $COLOR-SIDEBAR$
+			}
+			
+			div.translated { font-size: smaller; font-weight: bold; }			
+		
+			a#groupby-menu { text-decoration: underline; }
+				
+			/* content options */
+			a img.contenticon { border: 2px solid transparent; margin-right: 3px; }
+			a:hover img.contenticon { border-color: $COLOR-PAGEHEAD-LIGHT$; }
+		
+			<xsl:choose>
+				<xsl:when test="$show-excerpts=0">img#content-full</xsl:when>
+				<xsl:when test="$show-excerpts=1">img#content-excerpts</xsl:when>
+				<xsl:otherwise>img#content-headlines</xsl:otherwise>
+			</xsl:choose>
+			{ 
+				border: 2px solid $COLOR-PAGEHEAD-LIGHT$;
+			}
+			/* hide toggle icon when showing full posts or only one post is showing */
+			<xsl:if test="($show-excerpts=0 or $item-count=1)">
+				img.toggle-excerpt { display: none; }
+			</xsl:if>
+
+		  	<xsl:if test="$show-headlines-only">
+				div.description.collapsed { display: none; }
+				div.description.expanded { display: block; min-height: 40px; }
+				/*div.newsitemtitle, a.newsitemtitle { 
+					text-overflow: ellipsis;
+					white-space: nowrap;
+					overflow: hidden;
+					max-width: 80%;
+			   }
+			   a.newsitemtitle {
+			   	max-width: 45%;
+			   	display: inline-block;
+			   }*/
+			</xsl:if>
+		</style>
+	</head>
+	<body>
+		<xsl:variable name="folderId" select="@folderId"/>
+		
+		<div id="pagehead">
+			<div id="page-icons">
+				<xsl:if test="($item-count&gt;1)">
+					<!-- group by feed/date/title/none -->
+					<span id="groupby-options">
+						$LANG_CONST(S_NewsLblGroupBy)$ <a id="groupby-menu" href="fdaction:?action=showgroupbymenu">$GROUP-BY-DISPLAY$</a>
+					</span>
+					<!-- full posts/excerpts/headlines -->
+					<span id="content-options">
+						<a href="fdaction:?action=showexcerpts&amp;value=0" title="$LANG_CONST(S_NewsLblShowFullPosts)$"><img class="contenticon" id="content-full" src="$IMAGEDIR$content-full.gif" align="middle" /></a>
+						<a href="fdaction:?action=showexcerpts&amp;value=1" title="$LANG_CONST(S_NewsLblShowExcerpts)$"><img class="contenticon" id="content-excerpts" src="$IMAGEDIR$content-excerpts.gif" align="middle" /></a>
+						<a href="fdaction:?action=showexcerpts&amp;value=2" title="$LANG_CONST(S_NewsLblShowHeadlines)$"><img class="contenticon" id="content-headlines" src="$IMAGEDIR$content-headlines.gif" align="middle" /></a>
+					</span>
+					
+					$INCLUDE(searchnewspaper.inc)$
+				</xsl:if>				
+				
+				<div id="fdnewitemsreceived">
+					$LANG_CONST(S_NewItemsRcvdNewHtml)$
+				</div>				
+			</div>
+			<div id="newspapertitle">
+				$INCLUDE(headerimg.inc)$
+				<xsl:choose>
+					<!-- link to feed's homepage for channel newspaper -->
+					<xsl:when test="(@feedId!='') and ($newspaper-type='channel') and (channel/link)">
+						<a href="fdaction:?action=gotofeedlink&amp;feedId={@feedId}" title="{title}">
+							<xsl:value-of select="title" disable-output-escaping="yes"/>
+						</a>
+					</xsl:when>
+					<xsl:otherwise>
+						<xsl:value-of select="title" disable-output-escaping="yes"/>
+					</xsl:otherwise>
+				</xsl:choose>
+				<!-- # search results -->
+				<xsl:if test="($newspaper-type='search') and ($numTotalPosts!=0)">
+					<span id="search-count">(<xsl:value-of select="$numTotalPosts"/>)</span>
+				</xsl:if>
+			</div>
+		</div> <!-- pagehead -->
+						
+		<div id="container">
+
+			<xsl:choose>
+				<!-- no items -->
+				<xsl:when test="$item-count=0">
+					<div class="noitems">
+						<xsl:choose>
+							<xsl:when test="($newspaper-type='search') or ($newspaper-type='newsitemarray')">$LANG_CONST(S_NoItemsInNewspaperSearch)$</xsl:when>
+							<xsl:otherwise>"<xsl:value-of select="title"/>" $NO-ITEMS-IN-FILTER$</xsl:otherwise>
+						</xsl:choose>
+					</div>
+				</xsl:when>
+				
+				<!-- no grouping -->
+				<xsl:when test="$group-by='none'">
+					<xsl:for-each select="channel/item">
+						<xsl:sort select="@sortIndex" data-type="number"/>
+						<xsl:apply-templates select=".">
+							<xsl:with-param name="row-num" select="@sortIndex"/>
+						</xsl:apply-templates>
+					</xsl:for-each>				
+				</xsl:when>
+				
+				<!-- output items in groups - note that fd:group is set by FeedDemon based on customer's "group by" preference -->
+				<xsl:otherwise>
+					<xsl:for-each select="channel/item[count(. | key('key-group', groupId)[1]) = 1]">
+						<!-- must pre-sort by @sortIndex or else some folders will sort by date incorrectly -->
+						<xsl:sort select="@sortIndex" data-type="number"/>
+						<xsl:variable name="groupid" select="groupId"/>
+						<xsl:variable name="feedId" select="@feedId"/>
+						<xsl:call-template name="groupheader">
+							<xsl:with-param name="group-id" select="$groupid"/>
+							<xsl:with-param name="group-caption" select="groupId/@caption"/>
+							<xsl:with-param name="group-feed-id" select="$feedId"/>
+						</xsl:call-template>
+						<div class="groupitems" id="group_{$groupid}">
+							<xsl:for-each select="key('key-group', groupId)">
+								<!-- now re-sort within each group -->
+								<xsl:sort select="@sortIndex" data-type="number"/>
+								<xsl:apply-templates select=".">
+									<xsl:with-param name="row-num" select="@sortIndex"/>
+								</xsl:apply-templates>
+							</xsl:for-each>
+						</div>
+					</xsl:for-each>
+				</xsl:otherwise>
+			</xsl:choose>
+		</div> <!-- container -->
+	</body>
+	</html>
+</xsl:template>
+
+<!-- news item template -->
+<xsl:template match="item">
+	<xsl:param name="row-num"/>
+	
+	<xsl:variable name="feedId" select="@feedId"/>
+	<xsl:variable name="postId" select="@postId"/>
+	
+	<xsl:variable name="itemclass">
+		<xsl:choose>
+			<xsl:when test="state/@read=0 and state/@flagged!=0">unread flagged</xsl:when>
+			<xsl:when test="state/@read=0">unread</xsl:when>
+			<xsl:when test="state/@flagged!=0">flagged</xsl:when>
+			<xsl:otherwise>normal</xsl:otherwise>
+		</xsl:choose>
+	</xsl:variable>
+	
+	<xsl:variable name="itemlink" select="link"/>
+
+	<xsl:variable name="show-this-excerpt" select="excerpt and ($show-excerpts=1) and ($item-count&gt;1)"/>
+	
+	<!-- must wrap in container so entire post can be hidden if deleted by customer -->
+	<div id="container_{$postId}">
+
+		<!-- important: name attribute must contain feedId:postId -->
+		<div class="fdnewsitem" name="{$feedId}:{$postId}">
+			<!-- toggle flag -->
+			<a class="icon" href="fdaction:?action=toggleflag&amp;feedid={$feedId}&amp;postid={$postId}" title="$LANG_CONST(S_NewsHintToggleFlag)$">
+				<xsl:choose>
+					<xsl:when test="state/@flagged!=0">
+						<img id="img_flag_{$postId}" src="$IMAGEDIR$star-on.png" class="icon flag" align="absmiddle" alt="$LANG_CONST(S_NewsHintToggleFlag)$" />
+					</xsl:when>
+					<xsl:otherwise>
+						<img id="img_flag_{$postId}" src="$IMAGEDIR$star-off.png" class="icon flag" align="absmiddle" alt="$LANG_CONST(S_NewsHintToggleFlag)$" />
+					</xsl:otherwise>
+				</xsl:choose>
+			</a>	
+			<!-- mark read/unread -->
+			<xsl:choose>
+				<xsl:when test="state/@read=0">
+					<a class="icon" href="fdaction:?action=toggleread&amp;feedid={$feedId}&amp;postid={$postId}" title="$LANG_CONST(S_NewsHintToggleRead)$">
+						<img id="img_read_{$postId}" src="$IMAGEDIR$unread.gif" class="icon markread" align="absmiddle" alt="$LANG_CONST(S_NewsHintToggleRead)$" />
+					</a>
+				</xsl:when>
+				<xsl:otherwise>
+					<a class="icon" href="fdaction:?action=toggleread&amp;feedid={$feedId}&amp;postid={$postId}" title="$LANG_CONST(S_NewsHintToggleRead)$">
+						<img id="img_read_{$postId}" src="$IMAGEDIR$read.gif" class="icon markread" align="absmiddle" alt="$LANG_CONST(S_NewsHintToggleRead)$" />
+					</a>
+				</xsl:otherwise>
+			</xsl:choose>				
+			
+		   <div class="newsitemtitle">								
+				<!-- item title -->				
+				<a class="newsitemtitle {$itemclass}" id="title_{$postId}" href="fdaction:?action=gotopostlink&amp;feedid={$feedId}&amp;postid={$postId}&amp;markpostread=1" title="$LANG_CONST(S_NewsHintGotoPost)$">
+					<xsl:choose>
+						<xsl:when test="not($show-headlines-only) and twitterUser and author">
+							<xsl:value-of select="author"/>
+						</xsl:when>				
+						<xsl:otherwise>
+							<xsl:value-of select="title" disable-output-escaping="yes"/>
+						</xsl:otherwise>
+					</xsl:choose>
+				</a>
+				<!-- goto post link in new tab -->
+				<a class="icon" href="fdaction:?action=gotopostlink&amp;newtab=1&amp;feedid={$feedId}&amp;postid={$postId}&amp;markpostread=1" title="$LANG_CONST(S_NewsHintOpenInNewTab)$">
+					<img class="newtab icon" src="$IMAGEDIR$linknew.gif" align="top" alt="$LANG_CONST(S_NewsHintOpenInNewTab)$" />
+				</a>
+				<!-- source -->
+				<div class="sourceline">
+					<xsl:if test="source">								
+						<xsl:choose>
+							<xsl:when test="source/@htmlUrl">
+								<a href="{source/@htmlUrl}" title="{source}"><xsl:value-of select="source"/></a>
+							</xsl:when>
+							<xsl:otherwise>
+								<span title="{source}"><xsl:value-of select="source"/></span>
+							</xsl:otherwise>
+						</xsl:choose>						
+					</xsl:if>						
+					<xsl:if test="not(twitterUser) and author">
+						<xsl:if test="source"><span class="sep">|</span></xsl:if>
+						<xsl:value-of select="author" disable-output-escaping="yes"/>
+					</xsl:if>			
+				</div>						
+			</div>
+			
+			<!-- toggle excerpt -->
+			<xsl:if test="$show-this-excerpt or $show-headlines-only">
+				<a class="icon" title="$LANG_CONST(S_NewsHintExpand)$" href="fdaction:?action=toggleexcerpt&amp;postid={$postId}&amp;feedid={$feedId}">
+					<img class="toggle-excerpt icon" alt="$LANG_CONST(S_NewsHintExpand)$" src="$IMAGEDIR$arrowright2.gif" id="img_toggle_excerpt_{$postId}" align="absmiddle" />
+				</a>
+			</xsl:if>
+						
+			<!-- post image -->
+			<xsl:if test="$show-this-excerpt and postImageUrl">
+				<a id="fdpostimg_{$postId}" href="fdaction:?action=gotopostlink&amp;feedid={$feedId}&amp;postid={$postId}&amp;markpostread=1">
+					<img class="fdpostimg" src="{postImageUrl}" />
+				</a>
+			</xsl:if>
+			
+			<!-- description -->
+			<xsl:variable name="description-class">
+				<xsl:choose>
+					<xsl:when test="$show-this-excerpt or $show-headlines-only">collapsed</xsl:when>
+					<xsl:otherwise>expanded nocollapse</xsl:otherwise>
+				</xsl:choose>
+			</xsl:variable>
+			<div class="description {$description-class}" id="description_{$postId}">
+				<xsl:choose>
+					<xsl:when test="$show-headlines-only" />
+					<xsl:when test="$show-this-excerpt">
+						<xsl:value-of select="excerpt" disable-output-escaping="yes"/>
+					</xsl:when>
+					<xsl:otherwise>
+						<xsl:value-of select="description" disable-output-escaping="yes"/>
+					</xsl:otherwise>
+				</xsl:choose>
+			</div>
+						
+			<!-- dateline and postactions -->				
+			<div class="dateline">
+				<span id="displaydate_{$postId}"><xsl:value-of select="dateDisplay"/></span>
+				<span class="sep">|</span>
+				$INCLUDE(postactions.inc)$
+			</div>			
+		</div> <!-- fdnewsitem -->
+		<div class="newsitemsep" />
+	</div> <!-- container -->
+</xsl:template>
+
+<!-- group header template -->
+<xsl:template name="groupheader">
+	<xsl:param name="group-id"/>
+	<xsl:param name="group-caption"/>
+	<xsl:param name="group-feed-id"/>
+	<xsl:param name="group-enable-mark-read"/>
+	
+	<div class="groupheader collapsible" id="header_{$group-id}">
+		<!-- expand/collapse -->	
+		<a href="fdaction:?action=togglecollapse&amp;id={$group-id}"><img src="$IMAGEDIR$arrowdown.gif" id="img_expand_{$group-id}" border="0" align="right" class="button" /></a>
+		<!-- group caption -->
+		<span class="groupcaption"><a href="fdaction:?action=togglecollapse&amp;id={$group-id}"><xsl:value-of select="$group-caption" disable-output-escaping="yes"/></a></span>
+		<!-- mark group as read -->
+		<xsl:if test="($group-enable-mark-read!=0) and ($newspaper-type!='search')">
+			<a href="fdaction:?action=markgroupread&amp;groupid={$group-id}" title="$LANG_CONST(S_NewsHintMarkGroupRead)$"><img src="$IMAGEDIR$unread.gif" id="img_groupread_{$group-id}" align="absmiddle" /></a>
+		</xsl:if>
+	</div>
+</xsl:template>
+
+</xsl:stylesheet>

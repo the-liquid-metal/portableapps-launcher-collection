@@ -1,0 +1,4 @@
+FileMenu Tools is closed-source software (freeware).
+
+The launchers source code is available from PortableApps.com:
+http://portableapps.com/apps/development/portableapps.com_launcher

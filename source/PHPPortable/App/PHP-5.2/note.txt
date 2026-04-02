@@ -1,0 +1,4 @@
+download from: https://downloads.php.net/~windows/releases/archives/php-5.2.17-Win32-VC6-x86.zip
+
+DO NOT EDIT ANY SETTING IN THIS FOLDER.
+USE "php-5.2-setting" INSTEAD.

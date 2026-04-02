@@ -1,0 +1,2610 @@
+<?xml version="1.0" standalone="yes"?>
+<!-- 
+	***************************************************************
+	This XML language file is split into three sections:
+	***************************************************************
+	
+		I. Forms
+		II. Dialogs
+		III. Constants
+
+	***************************************************************
+	If you translate this file into another language, note that you
+	may need to save it as UTF-8 for accented characters to appear
+	correctly in FeedDemon
+	***************************************************************
+	THIS FILE WILL BE OVERWRITTEN EVERY TIME THE APP IS INSTALLED,
+	SO BE SURE TO BACKUP ANY CHANGES !
+	***************************************************************
+-->
+<!--  translators: make sure to include the version attribute.
+	  note that the FDLANG version isn't necessary exactly the
+	  same as the application version (but it usually is) -->
+<language name="English" version="4.0.0.24">
+<!-- 
+************************
+*** SECTION I: FORMS ***
+************************
+-->
+	<forms>
+		<!-- form: main form -->
+		<form name="fFDMain">
+			<!-- file actions -->
+			<control name="actFileNewFeed" caption="&amp;Subscribe"/>
+			<control name="actFileNewFolder" caption="New &amp;Folder..."/>
+			<control name="actFileNewNewsBin" caption="New &amp;Clippings Folder..."/>
+			<control name="actFileNewWatch" caption="New &amp;Watch..."/>
+			<control name="actFileImportFeeds" caption="&amp;Import Feeds..."/>
+			<control name="actFileExportFeeds" caption="&amp;Export Feeds..."/>
+			<control name="actFileExportTopFeeds" caption="Export &amp;Top Feeds..."/>
+			<control name="actFileExit" caption="E&amp;xit $APP_NAME$"/>
+			<control name="actFileOffline" caption="Work &amp;Offline"/>
+			<control name="actFilePrefetchUnread" caption="&amp;Prefetch Articles for Offline Reading$IFPRO$..."/>
+			<control name="actFileOpenCacheFolder" caption="Open Cache Folder"/>
+			<control name="actFileManageCache" caption="Manage Cac&amp;he"/>
+			<control name="actFileMinimizeToTray" caption="&amp;Minimize to Tray"/>
+			<control name="actFileFindFeeds" caption="Find &amp;New Feeds..."/>
+			<control name="actFileExportEventLog" caption="Export Event Log..."/>
+			<!-- debug - not exposed -->
+			<control name="mnuDebug" caption="Debug"/>
+			<control name="actDebugSyncPosts" caption="Synchronize Post States"/>
+			<control name="actDebugScanForGRSubs" caption="Check for $S_GoogleReader$ Subscription Changes"/>
+			<control name="actDebugEnableNewspaperDebug" caption="Newspaper Debugging (affects performance!)"/>
+			<control name="actDebugReloadLang" caption="Reload Language File"/>
+			<control name="actDebugResize800" caption="Resize to 800x600"/>
+			<control name="actDebugResize1024" caption="Resize to 1024x768"/>
+			<control name="actDebugResize1280" caption="Resize to 1280x1024"/>
+			<control name="actDebugEnableAllDisabledFeeds" caption="Re-enable all disabled feeds"/>
+			<!-- options -->
+			<control name="actOptionsShowOptions" caption="$APP_NAME$ &amp;Options..."/>
+			<control name="actOptionsKeyboardShortcuts" caption="&amp;Keyboard Shortcuts..."/>
+			<control name="actOptionsConfigureBlogThisApps" caption="Configure Blog Publishing Tools..."/>
+			<control name="actOptionsResetToolbars" caption="&amp;Reset Toolbars..."/>
+			<control name="actOptionsDesktopAlert" caption="Options..."/>
+			<control name="actOptionsInternet" caption="&amp;Internet Options..."/>
+			<control name="actOptionsSync" caption="Synchroni&amp;zation Options..."/>
+			<control name="actOptionsConnection" caption="Connection Settings..."/>
+			<control name="actOptionsToggleLowBandwidthForJack" caption="Toggle Low Bandwidth"/>
+			<!-- focus -->
+			<control name="actFocusAddressBar" caption="Focus Address Bar"/>
+			<control name="actFocusBrowser" caption="Focus Browser"/>
+			<control name="actFocusNewsItems" caption="Focus Articles"/>
+			<control name="actFocusSubscriptions" caption="Focus Subscriptions"/>
+			<!-- view actions -->
+			<control name="actViewNextFeed" caption="Next &amp;Feed"/>
+			<control name="actViewNextUnreadFeed" caption="N&amp;ext Unread Feed"/>			
+			<control name="actViewNextNewsItem" caption="&amp;Next Article"/>
+			<control name="actViewNextUnreadNewsItem" caption="Next &amp;Unread Article"/>
+			<control name="actViewPreviousFeed" caption="Previous &amp;Feed"/>
+			<control name="actViewPreviousUnreadFeed" caption="Pr&amp;evious Unread Feed"/>
+			<control name="actViewPrevNewsItem" caption="Previous &amp;Article"/>
+			<control name="actViewPrevUnreadNewsItem" caption="Previous &amp;Unread Article"/>
+			<control name="actViewBrowserRight" caption="Browser on &amp;Right"/>
+			<control name="actViewBrowserBottom" caption="Browser on &amp;Bottom"/>
+			<control name="actViewFeedBar" caption="Show Su&amp;bscriptions"/>
+			<control name="actViewMySubscriptions" caption="$S_HdrSubscriptions$ Home"/>
+			<control name="actViewMemeReport" caption="$S_MemeRptTitle$"/>
+			<control name="actViewDinosaurReport" caption="$S_DinosaurRptTitle$"/>
+			<control name="actViewRecommendationsReport" caption="$S_RecommendationsRptTitle$"/>
+			<control name="actViewAttentionReport" caption="$S_FeedAttentionRptTitle$"/>
+			<control name="actViewHttpErrorReport" caption="$S_HttpErrorRptPageTitle$"/>
+			<control name="actViewFollowedPeopleRpt" caption="Show People I Follow"/>
+			<control name="actViewEventLogReport" caption="$APP_NAME$ Event Log"/>
+			<control name="actViewCollapseFolders" caption="Collapse All Folders"/>
+			<control name="actViewHideReadItems" caption="Hide Read Articles"/>
+			<control name="actViewNextFolder" caption="Next Folder"/>
+			<control name="actViewPreviousFolder" caption="Previous Folder"/>
+			<control name="actViewNextUnreadFolder" caption="Next Unread Folder"/>
+			<control name="actViewNewsItems" caption="Show News &amp;Articles"/>
+			<control name="actViewChangeFeedBarPos" caption="Change Position of Subscriptions"/>
+			<control name="actViewShowMainMenu" caption="Show Main Menu"/>
+			<control name="actViewShowStream" caption="Show Stream$IFPRO$"/>
+			<!-- view styles -->
+			<control name="actViewStyleFolders" caption="F&amp;older View"/>
+			<control name="actViewStyleFeedList" caption="F&amp;eed View"/>
+			<control name="actViewStyleUnreadFeedList" caption="&amp;Unread Feed View"/>
+			<control name="actViewStyleFlaggedFeedList" caption="&amp;Starred Feed View"/>
+			<control name="actViewStyleUnreadFolders" caption="U&amp;nread Folder View"/>
+			<control name="actViewStyleKeyword" caption="&amp;Keyword View..."/>
+			<!-- view sorting -->
+			<control name="actViewSortTitle" caption="Sort by Title"/>
+			<control name="actViewSortLastPost" caption="Sort by Last Post Date"/>
+			<control name="actViewSortAttention" caption="Sort by Attention"/>
+			<!-- tool actions -->
+			<control name="actToolsFeedStation" caption="Open Feed&amp;Station$IFPRO$"/>
+			<control name="actToolsCleanupWizard" caption="Clean&amp;up Wizard..."/>
+			<control name="actToolsCancelUpdate" caption="Cancel Update"/>
+			<control name="actToolsReIndex" caption="Re&amp;index Feeds"/>
+			<control name="actToolsTestConnection" caption="Test Co&amp;nnection..."/>
+			<control name="actToolsPanicBtn" caption="Hit the &amp;Panic Button!..."/>
+			<control name="actToolsManageTags" caption="Manage &amp;Tags..."/>
+			<control name="actToolsUpdateSynchedTags" caption="Update Synchronized Tags"/>
+			<control name="actToolsEnableGReaderSync" caption="Enable Synchronization..."/>
+			<control name="actToolsExportClippings" caption="Export Clippings..."/>
+			<control name="actToolsManageContentFilters" caption="Manage Content Filters$IFPRO$..."/>
+			<control name="actToolsFindPeopleToFollow" caption="$S_FindPeopleRptTitle$..."/>
+			<!-- browser actions -->
+			<control name="actBrowseBack" caption="&amp;Back" hint="Go Back"/>
+			<control name="actBrowseForward" caption="&amp;Forward" hint="Go Forward"/>
+			<control name="actBrowseRefresh" caption="&amp;Refresh" hint="Refresh browser"/>
+			<control name="actBrowseCloseTab" caption="Close Browser &amp;Tab"/>
+			<control name="actBrowseReopenClosedTab" caption="Reopen Closed Tab"/>
+			<control name="actBrowseCloseInactive" caption="&amp;Close Other Tabs"/>
+			<control name="actBrowseNextTab" caption="N&amp;ext Browser Tab"/>
+			<control name="actBrowsePreviousTab" caption="&amp;Previous Browser Tab"/>
+			<control name="actBrowseNewTab" caption="&amp;New Tab"/>
+			<control name="actBrowseExternal" caption="Show in &amp;External Browser"/>
+			<control name="actBrowseStop" caption="&amp;Stop"/>
+			<control name="actBrowseShowFavorites" caption="Show Favorites"/>
+			<control name="actBrowseHome" caption="Browser &amp;Home"/>
+			<control name="actBrowserPrint" caption="&amp;Print..."/>
+			<control name="actBrowseReloadTab" caption="Reload Tab"/>
+			<control name="actBrowseReloadAllTabs" caption="Reload All Tabs"/>
+			<control name="actBrowseZoomIn" caption="$S_ZoomIn$"/>
+			<control name="actBrowseZoomOut" caption="$S_ZoomOut$"/>
+			<control name="actBrowseZoomNormal" caption="Zoom (100%)"/>
+			<!-- folder actions -->
+			<control name="actFolderUpdate" caption="Update F&amp;older"/>
+			<control name="actFolderUpdateAll" caption="Update &amp;All"/>
+			<control name="actFolderRemoveAllMessages" caption="Delete All Articles in Folder"/>
+			<control name="actFolderMarkAllAsRead" caption="Mark F&amp;older Read"/>
+			<control name="actFolderMarkAllFoldersAsRead" caption="Mark &amp;All Feeds Read"/>
+			<control name="actFolderDelete" caption="Delete &amp;Folder"/>
+			<control name="actFolderMarkAllWatchesAsRead" caption="Mark All &amp;Watches Read"/>
+			<control name="actFolderMarkAllNewsBinsAsRead" caption="Mark All &amp;Clippings Folders Read"/>
+			<control name="actFolderMarkAllSharedItemsRead" caption="Mark All Shared Articles Read"/>
+			<control name="actFolderProperties" caption="F&amp;older Properties"/>
+			<!-- feed actions -->
+			<control name="actFeedHome" caption="Feed H&amp;ome"/>
+			<control name="actFeedUpdate" caption="$S_UpdateFeed$"/>
+			<control name="actFeedMove" caption="&amp;Move Feed..."/>
+			<control name="actFeedRemoveAllMessages" caption="Delete &amp;All Articles"/>
+			<control name="actFeedMarkAsRead" caption="&amp;Mark Read"/>
+			<control name="actFeedEnable" caption="Enabled"/>
+			<control name="actFeedRerunWatch" caption="Rerun Watch"/>
+			<control name="actFeedCopyXmlUrl" caption="Copy Feed Address"/>
+			<control name="actFeedCopyHtmlUrl" caption="Copy Feed Home Page"/>
+			<control name="actFeedConvertToNonBloglines" caption="Convert to non-Bloglines feed"/>
+			<!-- these two are set dynamically based on the type of feed - see constants section -->
+			<control name="actFeedRemove" caption="&amp;Unsubscribe"/>
+			<control name="actFeedProperties" caption="&amp;Feed Properties"/>
+			<!-- news item actions -->
+			<control name="actNewsToggleRead" caption="Toggle Read"/>			
+			<control name="actNewsToggleFlag" caption="Toggle &amp;Star"/>
+			<control name="actNewsCopyLinkAddress" caption="Copy &amp;Link"/>
+			<control name="actNewsCopyPostToClipboard" caption="Copy Article to Clipboard"/>
+			<control name="actNewsRemove" caption="Delete &amp;Article"/>
+			<control name="actNewsSendEMail" caption="Share by &amp;Email"/>
+			<control name="actNewsBlogThisDefault" caption="Default Blog Publishing Tool"/>
+			<control name="actNewsShowInExternalBrowser" caption="Show Link in External Browser"/>
+			<control name="actNewsSelectGroup" caption="Select All in Group"/>
+			<control name="actNewsAutoPreview" caption="Show Article descriptions"/>
+			<control name="actNewsSendToGReader" caption="Share on Google Reader"/>
+			<control name="actNewsSendToGReaderUnshare" caption="Unshare on Google Reader"/>
+			<control name="actNewsSendToGReaderAnnotate" caption="Share on Google Reader with Note"/>
+			<!-- newspaper -->
+			<control name="actNewspaperMarkPageRead" caption="Mark Page Read"/>
+			<control name="actNewspaperMarkAllPagesRead" caption="Mark All Pages Read"/>
+			<control name="actNewspaperMarkPageReadAndGotoNext" caption="Next Unread" hint="Mark Page Read &amp; Go to Next Page"/>
+			<control name="actNewspaperPageNext" caption="&amp;Next Page"/>
+			<control name="actNewspaperPagePrev" caption="&amp;Previous Page"/>
+			<control name="actNewspaperReverseSort" caption="Sort in &amp;Reverse"/>
+			<control name="actNewspaperSelectFilter" caption="Select Newspaper Filter"/>
+			<control name="actNewspaperExport" caption="Export Newspaper..."/>
+			<!-- speech actions (unexposed) -->
+			<control name="actSpeechActivePost" caption="Speak active article"/>
+			<control name="actSpeechStop" caption="Stop Speaking"/>
+			<!-- help actions -->
+			<control name="actHelpAbout" caption="&amp;About $APP_NAME$"/>
+			<control name="actHelpOnline" caption="&amp;Help Online"/>
+			<control name="actHelpShowTutorial" caption="Show &amp;Tutorial"/>
+			<control name="actHelpCheckForNewVersion" caption="Check for New &amp;Version"/>			
+			<control name="actHelpWhatsNew" caption="What's New?"/>
+			<control name="actHelpPurchase" caption="Purchase/Enter a Serial Number..."/>
+			<control name="actHelpDeactivateInstance" caption="Deactivate this Copy of $APP_NAME$..."/>
+			<control name="actHelpFAQ" caption="$APP_NAME$ FAQ"/>
+			<control name="actHelpSupport" caption="$APP_NAME$ Support"/>
+			<!-- local search -->
+			<control name="actSearchConvertToNewsBin" caption="Convert to Clippings Folder"/>
+			<control name="actSearchConvertToWatch" caption="Convert to Watch"/>
+			<control name="actSearchClear" caption="Clear"/>
+			<control name="actSearchSubscriptions" caption="Searc&amp;h Subscriptions..."/>
+			<control name="actSearchNewspaper" caption="Search Newspaper..."/>
+			<control name="mnuSearchSubmenu" caption="Search"/>
+			<!-- inline search -->
+			<control name="actInlineSearchHighlight" caption="Highlight All" hint="Highlight all occurrences of keyword"/>
+			<control name="actInlineSearchFindNext" caption="Next" hint="Find Next"/>
+			<control name="actInlineSearchFindPrev" caption="Previous" hint="Find Previous"/>
+			<control name="actInlineSearchOpen" caption="Find in this &amp;Page"/>
+			<control name="actInlineSearchClose" caption="Close Inline Search"/>
+			<control name="actInlineSearchMove" caption="Change position"/>
+			<!-- stream -->
+			<control name="actStreamMarkAllRead" caption="Mark Read$IFPRO$"/>
+			<control name="actStreamOptions" caption="Stream Options$IFPRO$"/>
+			<!-- top-level menus -->
+			<control name="mnuFile" caption="&amp;File"/>
+			<control name="mnuEdit" caption="&amp;Edit"/>
+			<control name="mnuView" caption="&amp;View"/>
+			<control name="mnuBrowse" caption="&amp;Browse"/>
+			<control name="mnuTools" caption="&amp;Tools"/>
+			<control name="mnuHelp" caption="&amp;Help"/>
+			<!-- menu controls (see also actions) -->
+			<control name="mnuFileNew" caption="&amp;New"/>
+			<control name="mnuFileMainMenu" caption="Menus"/>
+			<control name="mnuFileNewFeedDropdown" hint="Subscribe to a feed"/>
+			<control name="mnuBrowseAddressCombo" caption="Web Address or Search Phrase" hint="Enter a web address (URL) or a phrase you wish to search for"/>
+			<control name="mnuNewsAddToNewsBin" caption="Add to &amp;Clippings Folder"/>
+			<control name="mnuNewsBinList" caption="Clippings"/>
+			<control name="mnuViewColumns" caption="Colu&amp;mns" hint="Choose columns"/>
+			<control name="mnuGroupBy" caption="Group By" hint="Group by column"/>
+			<control name="mnuNewsItemFilterCombo" caption="Filter" hint="Filter by a keyword in title or description"/>
+			<control name="mnuBlogThis" caption="&amp;Blog This"/>
+			<control name="mnuBrowseFavorites" caption="F&amp;avorites"/>
+			<control name="mnuBrowseTabbed" caption="&amp;Tabbed Browsing"/>
+			<control name="mnuBrowserZoom" caption="&amp;Zoom" hint="Zoom"/>
+			<control name="mnuViewBrowserPos" caption="Browser &amp;Position"/>
+			<control name="mnuBrowseHistory" caption="Recent Pages" Hint="Recent Pages"/>
+			<control name="mnuViewNext" caption="&amp;Next"/>
+			<control name="mnuViewPrevious" caption="Pre&amp;vious"/>
+			<control name="mnuLanguage" caption="&amp;Language"/>
+			<control name="mnuToolsUpdate" caption="&amp;Update"/>
+			<control name="mnuFileNewChannel" caption="New &amp;Subscription..."/>
+			<control name="mnuNewsSendTo" caption="Send To"/>
+			<control name="mnuBrowseSharePage" caption="Share" hint="Share this Page"/>
+			<control name="mnuViewStyle" caption="&amp;Views" hint="Change subscription view"/>
+			<control name="mnuNewspaper" caption="&amp;Newspaper"/>
+			<control name="mnuNewspaperFiltersCombo" caption="Show" hint="Change newspaper filter"/>
+			<control name="mnuFeedCopy" caption="Copy"/>
+			<control name="mnuViewSortFeeds" caption="Sort Feeds By"/>
+			<control name="mnuSearchOptions" caption="Search Options"/>
+			<control name="mnuSearchRecent" caption="Recent Searches"/>
+			<control name="mnuSearchEngines" caption="Choose Search Provider"/>
+			<control name="mnuReports" caption="&amp;Reports"/>
+			<control name="mnuInlineSearchEdit" caption="Find" hint="Find in this Page"/>
+			<control name="mnuOptionsSubMenu" caption="&amp;Options"/>
+			<control name="mnuImportExport" caption="Import/Export"/>
+			<control name="mnuNewspaperStyleList" caption="Style$IFPRO$" hint="Change newspaper style"/>
+			<control name="mnuPNewsGrp_Date" caption="Group by Date"/>
+			<control name="mnuPNewsGrp_Feed" caption="Group by Feed"/>
+			<control name="mnuPNewsGrp_Title" caption="Group by Title"/>
+			<control name="mnuPNewsGrp_None" caption="None (No Grouping)"/>
+			<!-- tray icon menu items -->
+			<control name="mnuPTray_Restore" caption="Restore"/>
+			<control name="mnuPTray_Minimize" caption="Minimize"/>
+			<!-- IE context menu for fdaction URLs -->
+			<control name="mnuPIE_CopyShortcut" caption="Copy Shortcut"/>
+			<control name="mnuPIE_OpenInNewTab" caption="Open in New Tab"/>
+			<control name="mnuPIE_OpenInNewWindow" caption="Open in New Window"/>
+			<!-- message that appears when all news items have been hidden by a filter -->
+			<control name="htmlFilterNotice">
+			<![CDATA[<P align="center">This feed's articles have been hidden.<BR><a href="clear">Click here</a> to show them.</P>]]>
+			</control>
+			<control name="lblSync" caption="$S_StatusSynchronizing$"/>
+			<control name="btnCancelPrefetch" caption="$S_BtnCancel$"/>
+			<control name="spdHideInfoBar" hint="Stop showing this message"/>
+		</form>
+		<!-- form: move feed -->
+		<form name="fMoveFeedDlg" caption="Move Feed">
+			<control name="btnOK" caption="$S_BtnOK$"/>
+			<control name="btnCancel" caption="$S_BtnCancel$"/>
+			<control name="btnNewFolder" caption="$S_BtnNewFolder$"/>
+			<control name="htmlMove">
+			<![CDATA[<b>Move</b> this feed to the <b>folder</b> selected below]]>
+			</control>
+		</form>
+		<!-- form: Add News Bin -->
+		<form name="fAddNewsBinDlg" caption="Clippings Folder">
+			<control name="btnOK" caption="$S_BtnOK$"/>
+			<control name="btnCancel" caption="$S_BtnCancel$"/>
+			<control name="lblTitle" caption="Clippings Folder"/>
+			<control name="htmlNewsBin">
+				<![CDATA[<b>Clippings folders</b> enable you to collect articles from different feeds.]]>
+			</control>
+			<control name="htmlNewsBinTip">
+				<![CDATA[<b>Tip:</b> You can drag hyperlinks and $APP_NAME$ browser tabs into a clippings folder.]]>
+			</control>
+			<control name="lblNewsBin" caption="Name"/>
+		</form>
+		<!-- form: Add/Edit content filter -->
+		<form name="fAddContentFilterDlg" caption="Content Filter">
+			<control name="btnOK" caption="$S_BtnOK$"/>
+			<control name="btnCancel" caption="$S_BtnCancel$"/>
+			<control name="lblTitle" caption="Content Filter"/>
+			<control name="lblName" caption="Filter Name"/>
+			<control name="btnAddKeyword" caption="$S_BtnAdd$" hint="Add keyword to list"/>
+			<control name="btnRemoveKeyword" caption="$S_BtnRemove$" hint="Remove keyword from list"/>
+			<control name="lblLocation" caption="Search for Keywords"/>
+			<control name="lblKeywords" caption="Keywords"/>
+			<control name="chkLocTitle" caption="In the article title"/>
+			<control name="chkLocDescription" caption="In the article description"/>
+			<control name="chkLocTags" caption="In the article category"/>
+			<control name="chkLocAuthor" caption="In the article author"/>
+			<control name="optTypeInclude" caption="If they contain any of the keywords listed below"/>
+			<control name="optTypeExclude" caption="If they do NOT contain any of the keywords listed below"/>
+			<control name="htmlFilter">
+				<![CDATA[When <B>new articles</B> arrive in feeds which use this filter, automatically <B>mark them as read</B>:]]>
+			</control>
+			<control name="lblOptions" caption="Options"/>
+			<control name="chkOptWholeWords" caption="Match whole words"/>			
+		</form>
+		<!-- form: manage content filters -->
+		<form name="fManageContentFiltersDlg" caption="Content Filters">
+			<control name="btnClose" caption="$S_BtnClose$"/>
+			<control name="btnAdd" caption="&amp;New..."/>
+			<control name="btnEdit" caption="&amp;Edit..."/>
+			<control name="btnDelete" caption="&amp;Delete..."/>
+			<control name="lblHelp" caption="How do I use content filters?"/>
+		</form>
+		<!-- form: Add/Edit watch -->
+		<form name="fAddWatchDlg" caption="Watch">
+			<control name="btnOK" caption="$S_BtnOK$"/>
+			<control name="btnCancel" caption="$S_BtnCancel$"/>
+			<control name="lblTitle" caption="Watch"/>
+			<control name="htmlWatch">
+				<![CDATA[A <b>watch</b> searches incoming articles. When a feed is updated in $APP_NAME$, this watch will collect articles which contain the keywords entered below.]]>
+			</control>
+			<control name="htmlNegMatch">
+				<![CDATA[<b>Tip:</b> Place a minus sign before a keyword to exclude articles which contain it.]]>
+			</control>
+			<control name="lblName" caption="Title"/>
+			<control name="lblKeywords" caption="Watch for articles containing these keywords"/>
+			<control name="btnAddKeyword" caption="$S_BtnAdd$" hint="Add keyword to list"/>
+			<control name="btnRemoveKeyword" caption="$S_BtnRemove$" hint="Remove keyword from list"/>
+			<control name="lblLocation" caption="Search for Keywords"/>
+			<control name="lblOptions" caption="Options"/>
+			<control name="lblStyle" caption="Newspaper style$IFPRO$"/>
+			<control name="chkLocTitle" caption="In the article title"/>
+			<control name="chkLocDescription" caption="In the article description"/>
+			<control name="chkOptWholeWords" caption="Whole words"/>
+			<control name="chkOptMatchCase" caption="Match case"/>
+			<control name="chkOptMatchAllWords" caption="Match all keywords"/>
+			<control name="lblAutoPurge" caption="Archiving"/>
+			<control name="lblAutoPurgeMax" caption="Keep the most recent"/>
+			<control name="lblAutoPurgeItems" caption="articles"/>
+			<control name="chkSelFolders" caption="Limit to selected folders$IFPRO$"/>
+			<control name="btnSelFolders" caption="Select..."/>
+		</form>
+		<!-- form: Feed Properties -->
+		<form name="fFeedPropertiesDlg" caption="Feed Properties">
+			<control name="btnOK" caption="$S_BtnOK$"/>
+			<control name="btnCancel" caption="$S_BtnCancel$"/>
+			<control name="cxTabGeneral" caption="General"/>
+			<control name="cxTabUpdating" caption="Updating"/>
+			<control name="cxTabStats" caption="Statistics"/>
+			<control name="cxTabAdvanced" caption="Advanced"/>
+			<control name="lblName" caption="Title"/>
+			<control name="lblNewsfeed" caption="Feed URL"/>
+			<control name="lblHomepage" caption="Homepage URL"/>
+			<control name="lblAdvanced" caption="Advanced Options"/>
+			<control name="btnResetTitleAndHomePage" hint="Reset feed title and homepage"/>
+			<control name="chkFeedEnabled" caption="Enable this feed (feed will no longer update if disabled)"/>
+			<control name="chkExcludeFromWatches" caption="Exclude this feed from all watches"/>
+			<control name="chkCollectAttention" caption="Collect attention data for this feed"/>
+			<control name="chkShowNewItemAlert" caption="Include in desktop alert when new articles arrive"/>
+			<control name="chkShowInStream" caption="Include in My Stream$IFPRO$"/>
+			<control name="chkAutoDownloadEnclosures" caption="Automatically download enclosures/podcasts$IFPRO$"/>
+			<control name="lblStyle" caption="Newspaper style$IFPRO$"/>
+			<control name="htmlSyncAutoUpdate">
+				<![CDATA[Synchronized feeds are updated when $APP_SYNC_PLATFORM$ discovers that they have new content.]]>
+			</control>
+			<control name="htmlStreamAutoUpdate">
+				<![CDATA[Feeds in your stream are automatically updated every few minutes.]]>
+			</control>
+			<control name="htmlAutoPurge">
+				<![CDATA[<b>Archiving</b>]]>
+			</control>
+			<control name="lblAutoPurgeMaxItems" caption="Keep the most recent"/>
+			<control name="lblAutoPurgeItems" caption="articles"/>
+			<control name="chkAutoPurgeMaxDays" caption="Keep articles for"/>
+			<control name="lblAutoPurgeDays" caption="days"/>
+			<control name="chkAutoUpdate" caption="Check for new articles every"/>
+			<control name="lblAutoUpdateFreq" caption="Update Frequency"/>
+			<control name="btnValidate" caption="Validate..."/>
+			<control name="btnViewSource" caption="View source..."/>
+			<control name="lblStats" caption="Statistics"/>
+			<control name="chkAutoUnsub" caption="Automatically unsubscribe when feed hasn't updated in"/>
+			<control name="lblAutoUnsubDays" caption="days"/>
+			<control name="chkIgnoreDays" caption="Ignore new articles older than"/>
+			<control name="lblIgnoreDays" caption="days"/>
+			<control name="chkPrefetch" caption="Include in prefetch$IFPRO$"/>
+			<control name="lblContentFilter" caption="Content Filter$IFPRO$"/>
+			<control name="btnAddContentFilter" hint="Create content filter"/>
+			<control name="btnEditContentFilter" hint="Edit content filter"/>
+		</form>
+		<!-- form: Options -->
+		<form name="fOptionsDlg" caption="Options">
+			<control name="btnOK" caption="$S_BtnOK$"/>
+			<control name="btnClose" caption="$S_BtnCancel$"/>
+			<control name="cxTabGeneral" caption="General"/>
+			<control name="cxTabAppearance" caption="Appearance"/>
+			<control name="cxTabAlerts" caption="Desktop Alert"/>
+			<control name="cxTabReading" caption="Reading"/>
+			<control name="btnSounds" caption="Sounds..."/>
+			<control name="btnPrefetch" caption="Prefetch$IFPRO$..."/>
+			<control name="btnConnection" caption="Connection..."/>
+			<control name="btnConfirmations" caption="Confirmations..."/>
+			<control name="btnEnclosures" caption="Enclosures/Podcasts$IFPRO$..."/>
+			<control name="btnPasswords" caption="Passwords$IFPRO$..."/>
+			<control name="btnApply" caption="Apply"/>
+			<control name="lblGeneral" caption="General"/>
+			<control name="chkAutoUpdate" caption="Automatically update feeds"/>
+			<control name="chkAutoCollapseFolders" caption="Automatically collapse folders"/>
+			<control name="chkAutoStartWithWindows" caption="Start $APP_NAME$ when Windows starts"/>
+			<control name="chkMarkAllReadOnFeedChange" caption="Mark feed read when feed changes"/>
+			<control name="lblBrowsing" caption="Browsing"/>
+			<control name="lblSystemTray" caption="Show $APP_NAME$ in system tray"/>
+			<control name="lblDesktopAlert" caption="Show desktop alert"/>
+			<control name="lblNewspaper" caption="Newspaper"/>
+			<control name="optSysTrayMinimized" caption="When minimized"/>
+			<control name="optSysTrayAlways" caption="Always"/>
+			<control name="optSysTrayNever" caption="Never"/>
+			<control name="chkMinimizeToTray" caption="Minimize to system tray instead of closing"/>
+			<control name="chkBrowseExternalInDefault" caption="Open external links in default browser instead of $APP_NAME$"/>
+			<control name="chkBrowseSilent" caption="Suppress dialogs displayed by browser"/>
+			<control name="lblBrowseNewTabs" caption="Open new browser tabs"/>
+			<!-- <control name="chkBrowseRetainOpenedTabs" caption="Remember tabs between sessions (external URLs only)"/> -->
+			<control name="lblNewspaperPostsPerPage" caption="# articles to display per page"/>
+			<control name="lblAppTheme" caption="Theme"/>
+			<control name="lblAppearanceColors" caption="Colors"/>
+			<control name="lblFlaggedColor" caption="Starred articles"/>
+			<control name="lblUnreadColor" caption="Unread articles"/>
+			<control name="lblAppearanceFonts" caption="Fonts"/>
+			<control name="lblNewspaperFontName" caption="Newspaper font"/>
+			<control name="lblNewsItemFontName" caption="Article font"/>
+			<control name="btnResetAppearance" caption="Reset to Defaults"/>
+			<control name="chkAlertMinimized" caption="Only show desktop alert when $APP_NAME$ is minimized"/>
+			<control name="optAlertNever" caption="Never"/>
+			<control name="optAlertAuto" caption="As new articles are received"/>
+			<control name="optAlertMinutes" caption="Every"/>
+			<control name="lblAlertMinutes" caption="minutes"/>
+			<control name="btnAlertChooseFeeds" caption="Choose &amp;Feeds..." hint="Choose which feeds to show in the desktop alert"/>
+			<control name="chkNewspaperLargerFont" caption="Increase newspaper font size"/>
+			<control name="chkNewspaperEnableEmbeds" caption="Enable videos and other embedded content"/>
+			<control name="chkNewspaperLowBandwidth" caption="Optimize for slow connections (remove images)"/>
+			<control name="chkNewspaperShowThumbnails" caption="Show thumbnail images for summaries"/>
+			<control name="lblAutoBrowse" caption="Go straight to article link"/>
+		</form>
+		<!-- form: Options | Passwords -->
+		<form name="fOptionsPasswordsDlg" caption="Passwords">
+			<control name="btnClose" caption="$S_BtnClose$"/>
+			<control name="btnEdit" caption="&amp;Edit..."/>
+			<control name="btnDelete" caption="&amp;Delete"/>
+			<control name="btnAdd" caption="&amp;Add..."/>
+			<control name="tabFeeds" caption="Feeds"/>
+			<control name="tabServices" caption="Services"/>
+		</form>
+		<!-- form: Options / Sounds -->
+		<form name="fOptionsSoundsDlg" caption="Sounds">
+			<control name="btnOK" caption="$S_BtnOK$"/>
+			<control name="btnCancel" caption="$S_BtnCancel$"/>
+			<control name="btnEditSound" caption="Edit Sound..."/>
+			<control name="htmlSounds">
+			<![CDATA[<B>Sound settings</B><BR><BR>Place a checkmark next to each event sound you wish to enable.  To change an event's sound, select it then click the "Edit Sound" button.]]></control>
+		</form>
+		<!-- form: Options / Sounds / Edit Sound -->
+		<form name="fEditSoundDlg" caption="Edit Sound">
+			<control name="btnOK" caption="$S_BtnOK$"/>
+			<control name="btnCancel" caption="$S_BtnCancel$"/>
+			<control name="btnFile" hint="Select sound file"/>
+			<control name="btnTest" caption="Test"/>
+		</form>
+		<!-- form: Options / Connection -->
+		<form name="fOptionsConnectionDlg" caption="Connection">
+			<control name="lblConnection" caption="Connection Settings"/>
+			<control name="btnOK" caption="$S_BtnOK$"/>
+			<control name="btnCancel" caption="$S_BtnCancel$"/>
+			<control name="btnTestConnection" caption="&amp;Test Connection..."/>
+			<control name="lblTimeout" caption="Timeout (seconds)"/>
+			<control name="optProxyNone" caption="No proxy server"/>
+			<control name="optProxyAutoDetect" caption="Auto-detect proxy configuration (recommended)"/>
+			<control name="optProxyCustom" caption="Use custom proxy configuration"/>
+			<control name="lblProxyServer" caption="Proxy server"/>
+			<control name="lblProxyPort" caption="Port"/>
+			<control name="lblProxyUser" caption="User name"/>
+			<control name="lblProxyPwd" caption="Password"/>
+			<control name="chkProxyBypassLocal" caption="Bypass proxy server for local addresses"/>
+		</form>
+		<!-- form: Options / Confirmation -->
+		<form name="fOptionsConfirmationsDlg" caption="Confirmations">
+			<control name="btnOK" caption="$S_BtnOK$"/>
+			<control name="btnCancel" caption="$S_BtnCancel$"/>
+			<control name="btnReset" caption="Reset to Defaults"/>
+			<control name="lblTitle" caption="Place a checkmark next to each confirmation you wish to enable."/>
+		</form>
+		<!-- form: Options / Enclosures -->
+		<form name="fOptionsEnclosuresDlg" caption="Enclosures/Podcasts">
+			<control name="btnOK" caption="$S_BtnOK$"/>
+			<control name="btnCancel" caption="$S_BtnCancel$"/>
+			<control name="lblSafeList" caption="Permitted enclosures"/>
+			<control name="optSafeList" caption="Permit access to these enclosure types (recommended)"/>
+			<control name="optNoSafeList" caption="Permit access to all non-executable enclosures"/>
+			<control name="lblEnclosureAction" caption="When an enclosure is clicked"/>
+			<control name="lblHelp" caption="What are enclosures?"/>
+			<control name="btnFeedStation" caption="Open FeedStation..."/>
+			<control name="optAct_AddToQueue" caption="Add it to my FeedStation download queue"/>
+			<control name="optAct_Navigate" caption="Open it immediately"/>
+		</form>
+		<!-- form: Options / Desktop Alert -->
+		<form name="fOptionsDesktopAlertDlg" caption="Customize Desktop Alert">
+			<control name="btnOK" caption="$S_BtnOK$"/>
+			<control name="btnCancel" caption="$S_BtnCancel$"/>
+			<control name="htmlWithAlert">
+				<![CDATA[Feeds to <b>include</b> in desktop alert]]>
+			</control>
+			<control name="htmlWithoutAlert">
+				<![CDATA[Feeds to <b>exclude</b> from desktop alert]]>
+			</control>
+		</form>
+		<!-- form: Options / Newspaper Icons -->
+		<form name="fOptionsNwspIconsDlg" caption="Newspaper Icons">
+			<control name="btnOK" caption="$S_BtnOK$"/>
+			<control name="btnCancel" caption="$S_BtnCancel$"/>
+			<control name="btnReset" caption="Defaults"/>
+			<control name="htmlCaption">
+				<![CDATA[Choose the <b>icons</b> that appear beneath each article's headline in a $APP_NAME$ <b>newspaper</b>.]]>
+			</control>
+		</form>
+		<!-- form: stream options -->
+		<form name="fOptionsStreamDlg" caption="Configure Stream">
+			<control name="btnOK" caption="$S_BtnOK$"/>
+			<control name="btnCancel" caption="$S_BtnCancel$"/>
+			<control name="chkStayOnTop" caption="Keep stream on top of other applications when undocked"/>
+			<control name="lblKeyword" caption="Filter feeds by keyword"/>
+			<control name="lblWatches" caption="Also include these watches in my stream"/>
+			<control name="lblHelp" caption="What is My Stream?"/>
+			<control name="htmlCaption">
+				<![CDATA[Your <b>stream</b> shows all <b>starred</b> articles in these feeds, combined with all <b>unread</b> articles in these feeds from the past <b>24 hours</b>.]]>
+			</control>
+		</form>
+		<!-- form: Cleanup Wizard -->
+		<form name="fCleanupWizardDlg" caption="Cleanup Wizard">
+			<control name="lblTitle" caption="What would you like to cleanup?"/>
+			<control name="btnOK" caption="$S_BtnOK$"/>
+			<control name="btnCancel" caption="$S_BtnCancel$"/>
+			<control name="btnSelFolders" caption="&amp;Select..."/>
+			<control name="chkDate" caption="Remove articles more than"/>
+			<control name="lblDaysOld" caption="days old"/>
+			<control name="chkMax" caption="In each feed, keep only"/>
+			<control name="lblItems" caption="articles"/>
+			<control name="chkExcludeUnread" caption="Don't remove unread articles"/>
+			<control name="chkExcludeFlagged" caption="Don't remove starred articles"/>
+			<control name="chkExcludeTagged" caption="Don't remove tagged articles"/>
+		</form>
+		<!-- form: Keyboard Shortcuts -->
+		<form name="fKeyboardShortcutsDlg" caption="Keyboard Shortcuts">
+			<control name="btnOK" caption="$S_BtnOK$"/>
+			<control name="btnCancel" caption="$S_BtnCancel$"/>
+			<control name="btnAssign" caption="Assign"/>
+			<control name="btnReset" caption="Reset defaults..."/>
+			<control name="tabStandard" caption="Standard"/>
+			<control name="tabNewspaper" caption="Newspaper"/>
+			<control name="lblInvalidShortcut" caption="Invalid shortcut"/>
+			<control name="lblNwspSpacebar" caption="Spacebar ="/>
+			<control name="htmlNwspTitle">
+				<![CDATA[These shortcuts are supported when the <b>newspaper</b> has the focus:<br><ul><li>Ctrl+Down/Up = Next/previous article</li><li>Ctrl+Right/Left = Next/previous page</li><li>Enter = Show or expand article</li></ul>]]>
+			</control>
+			<control name="htmlNwspSubtitle">
+				<![CDATA[These <B>single-key</B> newspaper shortcuts can be customized:]]>
+			</control>
+			<control name="htmlNwspHint" caption="To change a shortcut, select it above then press a key.  To remove a shortcut, select it then press Delete."/>
+			<control name="htmlNwspInvalid" caption="Sorry, only alphanumeric keys may be assigned as shortcuts."/>
+		</form>
+		<!-- form: BlogThis Apps -->
+		<form name="fBlogThisAppsDlg" caption="Blog Publishing Tools">
+			<control name="btnOK" caption="$S_BtnOK$"/>
+			<control name="btnCancel" caption="$S_BtnCancel$"/>
+			<control name="btnEdit" caption="$S_BtnEdit$"/>
+			<control name="btnRemove" caption="$S_BtnRemove$"/>
+			<control name="btnAdd" caption="$S_BtnAdd$"/>
+			<control name="btnAutoDetect" caption="Auto Detect..."/>
+		</form>
+		<!-- form:  Add/Edit BlogThis applications -->
+		<form name="fBlogThisAppEditDlg" caption="Edit Blog Publishing Tool">
+			<control name="btnOK" caption="$S_BtnOK$"/>
+			<control name="btnCancel" caption="$S_BtnCancel$"/>
+			<control name="lblName" caption="&amp;Name"/>
+			<control name="lblCmdLine" caption="&amp;Command line or URL"/>
+			<control name="chkDefault" caption="Set as &amp;default"/>
+			<control name="htmlBlogThisTokens">
+				<![CDATA[These tokens may be added to the command line when posting via a URL.  To customize the format when using a desktop blog publishing tool, edit the file <a href="edit:blogthis">BlogThis.dat</a>.  Note: Windows Live Writer uses its own format.]]>
+			</control>
+		</form>
+		<form name="fTutorialDlg" caption="$APP_NAME$ Tutorial">
+			<control name="btnBack" caption="$S_BtnBack$"/>
+			<control name="btnNext" caption="$S_BtnNext$"/>
+			<control name="btnClose" caption="$S_BtnClose$"/>
+			<control name="htmlWelcome">
+				<![CDATA[<b>Welcome to $APP_NAME$ - we hope you enjoy using it as much as we enjoyed creating it!</b><BR><BR>If this is your first time using $APP_NAME$, we recommend viewing the tutorial before getting started.<BR><BR>Click Next to begin the tutorial, or click Skip to skip the tutorial and start using $APP_NAME$.]]>
+			</control>
+			<control name="lblWhatsRss" caption="What is RSS?"/>
+			<control name="htmlWhatsRss">
+				<![CDATA[<B>RSS</B> is a simple format which enables web sites to tell you when they have new content. Instead of visiting your favorite sites to find out if they've been updated, you simply <B>subscribe</B> to them and let them come to you.<BR><BR>Unlike email, it's completely <B>private</B> - the sites you subscribe to know nothing about you, and you can unsubscribe at any time.]]>
+			</control>
+			<control name="lblFeedsAndFolders" caption="Feeds and Folders"/>
+			<control name="htmlFeedsAndFolders">
+			<![CDATA[A <b>feed</b> is a source of articles (articles).  For example, the <B>RSS feed</B> for the New York Times contains articles about the latest stories.  A <b>folder</b> is a group of feeds.  You'll use folders to organize your feeds into categories.<br><br>$APP_NAME$'s <b>feed bar</b> displays all of your feeds and folders.]]>
+			</control>
+			<control name="lblNewspapers" caption="Newspapers"/>
+			<control name="htmlNewspapers">
+			<![CDATA[When you select a feed or folder, $APP_NAME$ displays a filtered view of its articles in a <b>newspaper</b> for easy reading.<BR><BR>The <b>newspaper filter</b> determines which articles are displayed (the default is to show only unread or starred articles).]]>
+			</control>
+			<control name="lblWatches" caption="Watches"/>
+			<control name="htmlWatches">
+			<![CDATA[A <b>watch</b> searches incoming articles for your keywords, alerting you when a topic of interest is mentioned.<br><br>Watches also appear in the feed bar.]]>
+			</control>
+			<control name="lblFinished" caption="Finished"/>
+			<control name="htmlFinished">
+			<![CDATA[There's a lot more to $APP_NAME$ than this tutorial has shown, but we've described the basic concepts.  If you wish to view this tutorial again, you can do so from the Help menu.<br><br>Thanks for using $APP_NAME$!]]>
+			</control>
+			<control name="lblTags" caption="Tagging"/>
+			<control name="htmlTags">
+				<![CDATA[<B>Tagging</B> enables you to assign your own keywords to articles, making it easy to classify and locate them.  To assign a tag to an article, simply click the <IMG src="idx:81"> tag icon under that article's headline in a FeedDemon newspaper.<BR><BR>Clicking a tag in the feed bar displays a newspaper of all articles that have that tag.]]>
+			</control>
+			<control name="lblSync" caption="Synchronization"/>
+			<control name="htmlSync">
+			<![CDATA[<B>Synchronization</B> enables you to read your feeds on multiple computers without duplication.  Articles you read on one computer will stay read on every computer you use.<BR><BR>To enable synchronization for a specific folder, select<B> Edit | Folder Properties</B><BR><BR><b>Tip:</b> $APP_NAME$ updates feeds <b>much</b> faster when they're synchronized, so it's recommended that you enable this feature even if you use a single computer.<BR><BR><a href="url:syncinfo">Tell me more about synchronization</a>]]>
+			</control>
+		</form>
+		<!-- form: startup wizard -->
+		<form name="fStartupWizard" caption="$APP_NAME$">
+			<control name="btnNext" caption="$S_BtnNext$"/>
+			<control name="btnAbort" caption="&amp;Quit"/>
+			<control name="lblHdrChooseSync" caption="$S_GoogleReader$ Synchronization"/>
+			<control name="lblHdrSubs" caption="Subscriptions"/>
+			<control name="lblHdrChooseSyncFolders" caption="Choose Folders to Synchronize"/>
+			<control name="optChooseSyncFolders_All" caption="Synchronize all folders"/>
+			<control name="optChooseSyncFolders_Selected" caption="Synchronize the folders checkmarked below"/>
+			<control name="lblHdrFinished" caption="Finished"/>
+			<control name="lblHdrConvertGR" caption="Convert to $S_GoogleReader$ Sync"/>
+			<control name="lblStatusMayTakeAMinute" caption="(This may take a few minutes)"/>
+			<control name="hoptChooseSync_Google" caption="Yes, enable synchronization"/>
+			<control name="hoptChooseSync_None" caption="No, don't enable synchronization"/>
+			<control name="htmlChooseSyncFolders">
+				<![CDATA[Choose the <B>folders</B> you wish to synchronize with $S_GoogleReader$.]]>
+			</control>
+			<control name="htmlWelcome">
+				<![CDATA[<B>Thanks for trying $APP_NAME$ - we hope you enjoy using it as much as we enjoyed creating it!</B><BR><BR>If you're new to $APP_NAME$, we recommend <a href="tutorial">viewing the tutorial</a> before continuing.  Otherwise, click <B>Next</B> to get started.]]>
+			</control>
+			<control name="htmlChooseSync">
+				<![CDATA[If you have an account with any of Google's services (such as Gmail or iGoogle), you can take advantage of <B>synchronization</B> with <b>$S_GoogleReader$</b>.<BR><BR>Synchronization enables using $APP_NAME$ on multiple computers and keeping everything synched between them.<BR><BR><a href="url:syncinfo">Tell me more about synchronization</a>]]>
+			</control>
+			<control name="htmlChooseSyncNote">
+				<![CDATA[<B>Not sure?</B>  Just choose Yes if you plan to use $APP_NAME$ on more than one computer.  You can always change your mind later.]]>
+			</control>
+			<control name="htmlSubs">
+				<![CDATA[Would you like $APP_NAME$ to add any feeds to your subscriptions?]]>
+			</control>
+			<control name="optSubs_Default">
+				<![CDATA[<B>Yes</B>, provide some default subscriptions to get me started]]>
+			</control>
+			<control name="optSubs_None">
+				<![CDATA[<B>No</B>, don't subscribe me to anything else right now]]>
+			</control>
+			<control name="optSubs_Import">
+				<![CDATA[<B>Import</B> my subscriptions from]]>
+			</control>
+			<control name="lblOpmlFile" caption="OPML filename or URL"/>
+			<control name="htmlFinished">
+				<![CDATA[Okay, we're done!  Click <b>Finish</b> to close this wizard and start using $APP_NAME$.]]>
+			</control>
+			<control name="htmlFinishedChooseSync">
+				<![CDATA[Okay, we're done!  Click <b>Finish</b> to close this wizard and start using $APP_NAME$ with synchronization enabled.]]>
+			</control>
+			<control name="htmlConvertGR">
+				<![CDATA[NewsGator synchronization has been <A href="http://blogs.newsgator.com/daily/2009/07/newsgator-consumer-rss-reader-product-changes-google-sync.html">discontinued</A>.  <BR><BR>If you'd like to continue to benefit from synchronization, you can convert your NewsGator subscriptions to sync with $S_GoogleReader$.]]>
+			</control>
+			<control name="optConvertGR_ConvertNow" caption="Convert to $S_GoogleReader$ sync now"/>
+			<control name="optConvertGR_ConvertPrivate" caption="I don't want to sync with $S_GoogleReader$"/>
+			<control name="optConvertGR_ConvertAlready" caption="I already converted to $S_GoogleReader$ sync"/>
+			<control name="htmlConvertGRHelp">
+				<![CDATA[<IMG src="idx:31"> Not sure what this means? <a href="url:grconvertinfo">Visit our site</a> for more information.]]>
+			</control>
+		</form>
+		<!-- form: HTML message dialog ( "Don't show this again" dialog) "note" is the default caption -->
+		<form name="fHtmlMessageDlg" caption="Note">
+			<control name="btnOK" caption="$S_BtnOK$"/>
+			<control name="btnCancel" caption="$S_BtnCancel$"/>
+			<control name="chkDisable" caption="&amp;Don't show this message again"/>
+		</form>
+		<!-- feed validation error -->
+		<form name="fValidationErrDlg" caption="Feed Contains Errors">
+			<control name="btnOK" caption="$S_BtnOK$"/>
+			<control name="chkShowAgain" caption="Show validation errors before adding a feed"/>
+			<control name="htmlCaption">
+
+			<![CDATA[This feed contains errors.  $APP_NAME$ will attempt to work around these problems, but the feed may need to be fixed by its author for it to display correctly.<BR><BR>If you're the author of this feed, it is recommended that you <a href="validate">check it with the Feed Validator</a> and correct any problems it reports.]]>
+			</control>
+			<!-- note: details button uses S_BtnShowDetails and S_BtnHideDetails constants -->
+		</form>
+		<!-- note that form caption isn't used -->
+		<form name="fDesktopAlert">
+			<control name="lblTitle" caption="$APP_NAME$"/>
+			<control name="mnuPOpt_Options" caption="Desktop Alert &amp;Options..."/>
+			<control name="mnuPOpt_MarkFeedsAsRead" caption="&amp;Mark All Feeds as Read"/>
+		</form>
+		<form name="fManageCacheDlg" caption="Manage Cache Folder">
+			<control name="htmlTitle">
+			<![CDATA[$APP_NAME$'s <b>cache folder</b> contains the database of your feeds and downloaded articles.]]>
+			</control>
+			<control name="htmlNote">
+			<![CDATA[<b>Note:</b> $APP_NAME$ must be restarted if the cache folder is changed.]]>
+			</control>
+			<control name="btnOK" caption="$S_BtnOK$"/>
+			<control name="btnCancel" caption="$S_BtnClose$"/>
+			<control name="btnChange" caption="&amp;Change..."/>
+			<control name="btnExplore" caption="E&amp;xplore"/>
+			<control name="btnReindex" caption="Scan for Errors"/>
+			<control name="btnCompact" caption="Compact"/>
+			<control name="btnBackup" caption="&amp;Backup..."/>
+		</form>
+		<!-- form: GR synchronization options -->
+		<form name="fOptionsGRSyncDlg" caption="Synchronization Options">
+			<control name="lblTitle" caption="$S_GoogleReader$ Synchronization"/>
+			<control name="tabOptions" caption="Options"/>
+			<control name="tabAccount" caption="Account"/>
+			<control name="tabFolders" caption="Folders"/>
+			<control name="lblPollingFreq" caption="Update my feeds every"/>
+			<control name="lblPollingFreqMinutes" caption="minutes"/>
+			<control name="chkRememberLogin" caption="Remember my login (uncheck to be asked at startup)"/>
+			<control name="lblResetSync" caption="Resynchronize"/>
+			<control name="btnResetSync" caption="&amp;Resync Now"/>			
+			<control name="htmlResetSync">
+				<![CDATA[Resynchronize with $S_GoogleReader$ so that $APP_NAME$ shows the same unread counts as $S_GoogleReader$.]]>
+			</control>			
+			<control name="lblRemoveAcct" caption="Remove Account"/>
+			<control name="btnRemoveAcct" caption="&amp;Remove Now..."/>
+			<control name="htmlRemoveAcct">
+				<![CDATA[Remove your $S_GoogleReader$ account from $APP_NAME$ and disable synchronization.]]>
+			</control>			
+			<control name="btnOK" caption="$S_BtnOK$"/>
+			<control name="btnCancel" caption="$S_BtnCancel$"/>
+			<control name="lblChangeAcct" caption="Change Account"/>
+			<control name="btnChangeAcct" caption="Change now..."/>
+			<control name="htmlChangeAcct" caption="Synchronize with a different $S_GoogleReader$ account."/>
+			<control name="htmlSyncFolders">
+				<![CDATA[Folders that are <B>checkmarked</B> are synched with $S_GoogleReader$]]>
+			</control>			
+			<control name="btnFolders_All" caption="All"/>
+			<control name="btnFolders_None" caption="None"/>
+			<control name="btnFolders_Apply" caption="Apply..."/>
+		</form>
+		<form name="fImportFeedsDlg" caption="Import Feeds">
+			<control name="lblStart" caption="Import Feeds"/>
+			<control name="htmlStart">
+			<![CDATA[<b>What would you like to import</b>?]]>
+			</control>
+			<control name="htmlFinish">
+			<![CDATA[<b>Finished</b><BR><BR>Click Finish to import the selected feeds]]>
+			</control>
+			<control name="htmlOpml">
+			<![CDATA[<b>The feeds below don't exist in your subscriptions</b><br><br>Select the ones you wish to import]]>
+			</control>
+			<control name="htmlDestination">
+			<![CDATA[<b>Destination folder</b>]]>
+			</control>
+			<control name="optSrcOpml" caption="Import an OPML file"/>
+			<control name="optSrcRecommended" caption="Import default feeds"/>
+			<control name="optSrcExternal" caption="Import from an external source"/>
+			<control name="optDestSelectedFolder" caption="Import all feeds into the folder selected below"/>
+			<control name="optDestSeparateFolders" caption="Recreate folder structure of imported feeds"/>
+			<control name="btnSelectAll" caption="All"/>
+			<control name="btnUnselectAll" caption="None"/>
+			<control name="btnNewFolder" caption="$S_BtnNewFolder$"/>
+			<control name="btnPreview" caption="Preview"/>
+			<control name="btnBack" caption="$S_BtnBack$"/>
+			<control name="btnCancel" caption="$S_BtnCancel$"/>
+			<control name="chkSyncNewFolders" caption="Synchronize folders created by import"/>
+		</form>
+		<form name="fExportFeedsDlg" caption="Export Subscriptions">
+			<control name="btnOK" caption="$S_BtnOK$"/>
+			<control name="btnCancel" caption="$S_BtnCancel$"/>
+			<control name="btnAll" caption="All"/>
+			<control name="btnNone" caption="None"/>
+			<control name="lblFormat" caption="Export as"/>
+			<control name="lblTitle" caption="Place a checkmark next to the folders you'd like to export"/>
+			<control name="chkExcludeSecure" caption="Don't include secure feeds"/>
+		</form>
+		<form name="fExportTopFeedsDlg" caption="Export Top Feeds">
+			<control name="btnOK" caption="$S_BtnOK$"/>
+			<control name="btnCancel" caption="$S_BtnCancel$"/>
+			<control name="lblTitle" caption="Create an OPML File of the Feeds I Pay the Most Attention To"/>
+			<control name="lblNumToExport" caption="How many feeds do you want to include in the OPML?"/>
+			<control name="chkExcludeSecure" caption="Don't include secure feeds"/>
+		</form>
+		<form name="fAddFeedDlg" caption="Subscribe">
+			<control name="lblStart" caption="Subscribe to a Feed"/>
+			<control name="lblTitle" caption="Title"/>
+			<control name="lblFinish" caption="Finished"/>
+			<control name="lblKeywordSearch" caption="Keyword Search"/>
+			<control name="lblFindFeeds" caption="Find New Feeds"/>
+			<control name="btnBack" caption="$S_BtnBack$"/>
+			<control name="btnNext" caption="$S_BtnNext$"/>
+			<control name="btnCancel" caption="$S_BtnCancel$"/>
+			<control name="btnNewFolder" caption="$S_BtnNewFolder$"/>
+			<control name="btnPreview" caption="Preview"/>
+			<control name="btnPreviewFindFeeds" caption="Preview"/>
+			<control name="chkShowProperties" caption="I want to edit this feed's properties"/>
+			<control name="chkVerifyNewsfeed" caption="Check for problems in this feed before subscribing to it"/>
+			<control name="btnFindFeeds" caption="&amp;Find"/>
+			<control name="txtFindFeedsKeyword" hint="Enter a keyword or phrase, then click the Find button"/>
+			<control name="btnFindFeedsAgain" caption="&amp;Find"/>
+			<control name="mnuPFF_CopyXmlUrl" caption="Copy Feed URL to Clipboard"/>
+			<control name="htmlUrlOrKeyword">
+				<![CDATA[Enter a feed <B>URL</B>, or type a <B>keyword</B> to subscribe to a <B>search feed</B>:]]>
+			</control>
+			<control name="htmlTip">
+				<![CDATA[<b>Tip:</b> Enter the address of a site's home page to <B>auto-discover</B> its feed]]>
+			</control>			
+			<control name="htmlSearchEngine">
+				<![CDATA[Select a search engine to subscribe to a <b>search feed</b> which contains articles from all over the Web that match this keyword]]>
+			</control>			
+			<control name="htmlFindFeeds">
+				<![CDATA[Or click <B>Find</B> to find <b>new feeds</b> which match your keyword]]>
+			</control>
+			<control name="htmlFindFeedsResults">
+				<![CDATA[<B>Checkmark</B> the feeds you wish to <B>subscribe</B> to, then click Next.]]>
+			</control>
+			<control name="htmlTitle">
+			<![CDATA[Enter the <b>title</b> for this feed]]>
+			</control>
+			<control name="htmlDestFolder">
+			<![CDATA[Select the destination <b>folder</b>]]>
+			</control>
+			<control name="htmlFinish">
+			<![CDATA[Click <b>Finish</b> to update your subscriptions.]]>
+			</control>
+		</form>
+	<form name="fAddFolderDlg" caption="New Folder">
+		<control name="btnOK" caption="$S_BtnOK$"/>
+		<control name="btnCancel" caption="$S_BtnCancel$"/>
+	 	<control name="lblFolderName" caption="Folder name"/>
+	 	<control name="chkSynchronize" caption="Synchronize this folder with $APP_SYNC_PLATFORM$"/>
+	</form>
+	<!-- form: folder properties -->
+	<form name="fFolderPropertiesDlg" caption="Folder Properties">
+		<control name="lblGeneral" caption="General"/>
+	 	<control name="lblFolderName" caption="Folder Name"/>
+		<control name="btnOK" caption="$S_BtnOK$"/>
+		<control name="btnCancel" caption="$S_BtnCancel$"/>
+		<control name="chkShowNewItemAlert" caption="Include in desktop alert when new articles arrive"/>
+		<control name="chkFolderEnabled" caption="Enable this folder (feeds will no longer update if disabled)"/>
+		<control name="chkExcludeFromWatches" caption="Exclude this folder from all watches"/>
+		<control name="chkCollectAttention" caption="Collect attention data for this folder"/>
+		<control name="tabSettings" caption="General"/>
+		<control name="tabUpdating" caption="Updating"/>
+		<control name="tabAdvanced" caption="Advanced"/>
+		<control name="tabStats" caption="Statistics"/>
+		<control name="htmlAutoPurge">
+			<![CDATA[<b>Archiving</b>]]>
+		</control>
+		<control name="lblAutoPurgeMaxItems" caption="Keep the most recent"/>
+		<control name="lblAutoPurgeItems" caption="articles in each feed"/>
+		<control name="chkAutoPurgeMaxDays" caption="Keep articles for"/>
+		<control name="lblAutoPurgeDays" caption="days"/>		
+		<control name="chkAutoUpdate" caption="Check for new articles every"/>
+		<control name="lblAutoUpdateFreq" caption="Update Frequency"/>
+		<control name="lblStyle" caption="Newspaper Style$IFPRO$"/>
+		<control name="htmlSyncAutoUpdate">
+			<![CDATA[Synchronized feeds are updated when $APP_SYNC_PLATFORM$ discovers that they have new content.]]>
+		</control>		
+	 	<control name="chkSynchronize" caption="Synchronize this folder with $APP_SYNC_PLATFORM$"/>
+  		<control name="lblAdvanced" caption="Advanced Options"/>
+		<control name="chkAutoDownloadEnclosures" caption="Automatically download enclosures/podcasts$IFPRO$"/>
+		<control name="lblStats" caption="Statistics"/>
+		<control name="chkPrefetch" caption="Include in prefetch$IFPRO$"/>
+		<control name="chkIgnoreDays" caption="Ignore new articles older than"/>
+		<control name="lblIgnoreDays" caption="days"/>
+	</form>
+	<!-- form: root folder properties -->
+	<form name="fRootFolderPropertiesDlg" caption="Root Folder">
+		<control name="btnApplyToRoot" caption="Apply only to feeds in root folder"/>
+		<control name="btnApplyToAll" caption="Apply to ALL feeds in ALL folders"/>
+		<control name="htmlInfo">
+			<![CDATA[This is your <b>root</b> folder.  Would you like to apply these changes only to feeds in your root folder, or to ALL feeds in ALL folders?]]>
+		</control>
+	</form>
+	<!-- form: failed to add feeds to synched folder - see also S_FailedFeedsCaption -->
+	<form name="fFailedFeedsDlg" caption="Error Adding Feeds">
+		<control name="htmlInfo">
+			<![CDATA[<B>Error Adding Feeds</B><BR><BR>$APP_NAME$ was unable to add these feeds to your $APP_SYNC_PLATFORM$ subscriptions.  This may be caused by errors in the feeds, or the feeds may not be accessible to external servers.]]>
+		</control>
+		<control name="btnOK" caption="$S_BtnOK$"/>		
+		<control name="lblOption" caption="What would you like to do?"/>
+		<control name="optRevertToPrivate" caption="Don't synchronize this folder"/>
+		<control name="optDeleteFeeds" caption="Remove these feeds, then synchronize this folder"/>
+	</form>
+	<!-- form: feeds that failed to be imported -->
+	<form name="fFailedImportDlg" caption="Import Feeds">
+		<control name="htmlInfo">
+			<![CDATA[<B>Error Importing Feeds</B><BR><BR>$APP_NAME$ was unable to import the following feeds:]]>
+		</control>
+		<control name="btnOK" caption="$S_BtnOK$"/>
+	</form>
+	<!-- form: feeds that no longer exist in GR -->
+	<form name="fDeletedFeedsDlg" caption="Subscriptions Changed">
+		<control name="btnOK" caption="$S_BtnOK$"/>
+		<control name="htmlCaption">
+			<![CDATA[These feeds no longer exist in your $S_GoogleReader$ subscriptions and will be <B>removed</B> from $APP_NAME$.  Place a <B>checkmark</B> next to any you wish to keep.]]>
+		</control>	
+	</form>
+	<!-- form: generic status dialog -->
+	<form name="fStatusDlg" caption="$APP_NAME$"/>
+	<!-- form: login dialog -->
+	<form name="fLoginDlg" caption="$APP_NAME$">
+		<control name="btnOK" caption="$S_BtnOK$"/>
+		<control name="btnCancel" caption="$S_BtnCancel$"/>
+		<control name="lblUserName" caption="Name"/>
+		<control name="lblPassword" caption="Password"/>
+		<!-- note that htmlLogin is set dynamically - see const S_SecureFeedLoginMsg, S_EditSecureFeedLoginMsg, S_NewSecureFeedLoginMsg -->
+	</form>
+	<!-- form: change cache folder -->
+	<form name="fChangeCacheDlg" caption="Change Cache Folder">
+		<control name="btnOK" caption="$S_BtnOK$"/>
+		<control name="btnCancel" caption="$S_BtnCancel$"/>
+		<control name="lblChangeCache" caption="Change Cache"/>
+		<control name="optMove" caption="Move cache to new location, then delete existing cache"/>
+		<control name="optCopy" caption="Copy cache to new location, but leave existing cache intact"/>
+		<control name="optChange" caption="Change location of cache, but don't copy or move anything"/>
+		<control name="htmlNote">
+			<![CDATA[<B><FONT color="#FF0000">IMPORTANT</FONT></B>: Choose <B>change</B> only if you plan to copy your cache from another computer to this new location before using $APP_NAME$ again.]]>
+		</control>
+	</form>
+	<!-- form: connection error - error text defined in const section -->
+	<form name="fConnectionErrDlg" caption="Connection Failure">
+		<control name="btnClose" caption="$S_BtnClose$"/>
+		<control name="btnTestConnection" caption="&amp;Test Connection..."/>
+		<control name="chkDontShowAgain" caption="Hide connection errors until the next time I run $APP_NAME$"/>
+	</form>
+	<!-- form: feed preview -->
+	<form name="fFeedPreviewDlg" caption="Preview">
+		<control name="btnClose" caption="$S_BtnClose$"/>
+	</form>
+	<!-- form: web search engine selection -->
+	<form name="fChooseSearchEngineDlg" caption="Select a Search Provider">
+		<control name="btnOK" caption="$S_BtnOK$"/>
+		<control name="btnCancel" caption="$S_BtnCancel$"/>	
+	</form>
+	<!-- form: connection test -->
+	<form name="fConnectionTestDlg" caption="Connection Test">
+		<control name="btnStart" caption="&amp;Start"/>
+		<control name="btnClose" caption="$S_BtnClose$"/>
+		<control name="lblConnectionTest" caption="$APP_NAME$ Connection Test"/>			
+		<control name="htmlConnectionErr" caption=""/>
+		<control name="htmlTestConnection">
+			<![CDATA[<p>Before starting this test, please verify that you have an <B>active connection</B> to the Internet by <a href="showexternalsite">clicking this link</a> to open your web browser.<br><br>If your browser displays a message similar to one below, then there's a problem with your connection that is unrelated to $APP_NAME$.</p><ul><li>Page cannot be displayed</li><li>Navigation cancelled</li><li>Could not connect to remote server</li></ul>]]>
+		</control>
+	</form>
+	<!-- form: confirmation dialog (message text set at runtime) -->
+	<form name="fAppConfirmationDlg" caption="$S_Confirmation$">
+	 	<control name="btnYes" caption="$S_BtnYes$"/>
+	 	<control name="btnNo" caption="$S_BtnNo$"/>
+		<control name="chkDontAskAgain" caption="Don't &amp;ask me this again"/>	
+	</form>
+	<!-- form: find people to follow -->
+	<form name="fFindPeopleDlg" caption="Find People">
+		<control name="btnOK" caption="$S_BtnOK$"/>
+		<control name="btnCancel" caption="$S_BtnCancel$"/>	
+		<control name="lblTitle" caption="Find People"/>
+		<control name="htmlFind">
+			<![CDATA[Find <B>people to follow</B> by typing a name, location, company name, occupation or hobby below.]]>
+		</control>		
+	</form>
+	<!-- form: search newspaper -->
+	<form name="fSearchNewspaperDlg" caption="Search Newspaper">
+		<control name="btnOK" caption="$S_BtnOK$"/>
+		<control name="btnCancel" caption="$S_BtnCancel$"/>	
+		<control name="lblTitle" caption="Search Newspaper"/>
+		<control name="chkNewTab" caption="Open results in a new tab"/>
+		<control name="htmlCaption">
+			<![CDATA[Search all articles in this <b>newspaper</b> for the <b>keyword</b> below]]>
+		</control>		
+	</form>
+	<!-- form: search subscriptions -->
+	<form name="fSearchSubsDlg" caption="Search Subscriptions">
+		<control name="btnOK" caption="$S_BtnOK$"/>
+		<control name="btnCancel" caption="$S_BtnCancel$"/>	
+		<control name="lblTitle" caption="Search Subscriptions"/>
+		<control name="lblSearchWhere" caption="Search In"/>
+		<control name="lblSearchFor" caption="Search For"/>
+		<control name="lblSearchWhen" caption="Posted When"/>
+		<control name="lblSearchOptions" caption="Options"/>
+		<control name="chkLocTitle" caption="Search article titles"/>
+		<control name="chkLocDescription" caption="Search article descriptions"/>
+		<control name="chkOptWholeWords" caption="Match whole words only"/>
+		<control name="chkOptUnreadOnly" caption="Search only unread articles"/>
+		<control name="chkOptFlaggedOnly" caption="Search only starred articles"/>
+		<control name="chkNewTab" caption="Open results in a new tab"/>
+	</form>
+	<!-- working offline dialog (prompt to connect) -->
+	<form name="fOfflineDlg" caption="Working Offline">
+	 	<control name="btnYes" caption="$S_BtnYes$"/>
+	 	<control name="btnNo" caption="$S_BtnNo$"/>
+		<control name="chkDontAskAgain" caption="Don't ask again this session"/>
+		<!-- htmlOffline is set from S_DlgOfflinePromptToConnect or S_DlgOfflinePageUnavailable -->
+	</form>
+	<!-- prefetch options -->
+	<form name="fOptionsPrefetchDlg" caption="Prefetch Options">
+		<control name="btnOK" caption="$S_BtnOK$"/>
+		<control name="btnCancel" caption="$S_BtnCancel$"/>
+		<control name="btnOptions" caption="Options..."/>
+		<control name="lblPrefetchHelp" caption="What is prefetching?"/>
+		<control name="lblMaxPosts" caption="Max articles to prefetch"/>
+		<control name="lblMaxKB" caption="Skip anything larger than"/>
+		<control name="lblKB" caption="KB"/>
+		<control name="lblMaxDays" caption="Don't prefetch anything older than"/>
+		<control name="lblDays" caption="days"/>
+		<control name="tabOptions" caption="Settings"/>
+		<control name="tabFeeds" caption="Feeds"/>
+		<control name="lblOptions" caption="Use these options when prefetching articles"/>
+		<control name="lblFeeds" caption="Select feeds to include in prefetch"/>
+		<control name="btnFeedsAll" caption="All"/>
+		<control name="btnFeedsNone" caption="None"/>
+	</form>
+	<!-- displayed before manual prefetch -->
+	<form name="fPrefetchDlg" caption="Prefetch Unread Articles">
+		<control name="btnOK" caption="$S_BtnOK$"/>
+		<control name="btnCancel" caption="$S_BtnCancel$"/>
+		<control name="lblPrefetch" caption="Prefetch Unread Articles"/>
+		<control name="lblPrefetchHelp" caption="What is prefetching?"/>
+		<control name="btnOptions" caption="Options..."/>
+		<control name="chkOffline" caption="Work offline when prefetch completes"/>
+		<control name="chkPrefetchFlagged" caption="Include starred articles in prefetch"/>
+	</form>
+	<!-- custom filters (in progress) -->
+	<form name="fCustomFilterDlg" caption="Custom Filter">
+		<control name="btnOK" caption="$S_BtnOK$"/>
+		<control name="btnCancel" caption="$S_BtnCancel$"/>
+		<control name="lblName" caption="Name"/>
+		<control name="lblMatch" caption="Match"/>
+		<control name="optMatchAll" caption="ALL of the following conditions"/>
+		<control name="optMatchAny" caption="ANY of the following conditions"/>
+	</form>
+	<!-- keyword view dialog -->
+	<form name="fKeywordViewDlg" caption="Keyword View">
+		<control name="btnOK" caption="$S_BtnOK$"/>
+		<control name="btnCancel" caption="$S_BtnCancel$"/>
+
+		<control name="chkWholeWords" caption="Match whole words only"/>
+		<control name="htmlCaption">
+			<![CDATA[Enter a <B>keyword</B> that should appear in each feed's title]]>
+		</control>	
+	</form>
+	<!-- file error dialog -->
+	<form name="fFileErrDlg" caption="File Error">
+		<control name="btnAbort" caption="$S_BtnAbort$"/>
+		<control name="btnIgnore" caption="$S_BtnIgnore$"/>
+		<control name="btnRetry" caption="$S_BtnRetry$"/>
+		<control name="chkHide" caption="Don't show me any more file errors this session"/>
+	</form>
+	<!-- panic button dialog -->
+	<form name="fPanicBtnDlg" caption="Panic Button">
+		<control name="btnOK" caption="&amp;Hit the Panic Button!"/>
+		<control name="btnCancel" caption="$S_BtnCancel$"/>
+		<control name="btnOptions" caption="&amp;Options..."/>
+		<control name="lblMarkRead" caption="Mark as read"/>
+		<control name="htmlPanic">
+			<![CDATA[This isn't email - you don't <B>have</B> to read everything.  Perhaps it's time to <b>hit the panic button</b> and let $APP_NAME$ mark articles as read for you?]]>
+		</control>
+	</form>
+	<!-- panic button dialog (GR version) -->
+	<form name="fPanicBtnDlgGR" caption="You've got a lot to read!">
+		<control name="btnOK" caption="Mark Read Now"/>
+		<control name="btnCancel" caption="No Thanks"/>
+		<control name="lblMarkRead" caption="Mark as read"/>
+		<control name="chkNeverShowAgain" caption="Don't show this to me again"/>
+		<control name="htmlPanic">
+			<![CDATA[Keeping this many unread articles synchronized can really slow things down - and chances are, you're not going to read them all.<BR><BR>Why not let $APP_NAME$ mark older articles as read in $S_GoogleReader$ for you?]]>
+		</control>
+	</form>
+	<!-- panic button options dialog -->
+	<form name="fPanicBtnOptionsDlg" caption="Panic Button Options">
+		<control name="btnOK" caption="$S_BtnOK$"/>
+		<control name="btnCancel" caption="$S_BtnCancel$"/>
+		<control name="chkAutoShow" caption="Show the &quot;Panic Button&quot; warning when I reach"/>
+		<control name="lblAutoShow" caption="unread articles"/>
+		<control name="chkSelFolders" caption="Limit to selected folders"/>
+		<control name="btnSelFolders" caption="&amp;Select..."/>
+	</form>
+	<!-- select default clippings folder -->
+	<form name="fSelectDefaultNewsBinDlg" caption="Select Clippings Folder">
+		<control name="btnOK" caption="$S_BtnOK$"/>
+		<control name="btnCancel" caption="$S_BtnCancel$"/>	
+	</form>
+	<!-- form:password query dialog -->
+	<form name="fPasswordQueryDlg" caption="Password">
+		<control name="btnOK" caption="$S_BtnOK$"/>
+		<control name="btnCancel" caption="$S_BtnCancel$"/>		
+	</form>
+	<!-- form:generic feed list (various uses) -->
+	<form name="fGenericFeedListDlg" caption="$S_Information$">
+		<control name="btnOK" caption="$S_BtnOK$"/>
+		<control name="btnCancel" caption="$S_BtnCancel$"/>	
+	</form>
+	<!-- form:edit tags -->
+	<form name="fEditTagsDlg" caption="Tags">
+		<control name="btnOK" caption="$S_BtnOK$"/>
+		<control name="btnCancel" caption="$S_BtnCancel$"/>
+		<control name="btnManageTags" caption="Manage Tags..."/>
+		<control name="lblTitle" caption="Edit Tags"/>
+		<control name="lblTag" caption="Enter tags separated by commas (ex: tag1,tag2)"/>
+		<control name="lblTagList" caption="Click to add a tag you've already used"/>
+		<control name="lblSuggestedTags" caption="Suggested tags"/>
+		<control name="btnClearTags" hint="Clear tags"/>
+	</form>
+	<!-- form:manage tags -->
+	<form name="fManageTagsDlg" caption="Manage Tags">
+		<control name="btnClose" caption="$S_BtnClose$"/>
+		<control name="btnRename" caption="Rename..."/>
+		<control name="btnDelete" caption="Delete..."/>
+	</form>
+	<!-- form: rename tag -->
+	<form name="fRenameTagDlg" caption="Rename Tag">
+		<control name="btnOK" caption="$S_BtnOK$"/>
+		<control name="btnCancel" caption="$S_BtnCancel$"/>
+		<control name="htmlCaption">
+			<![CDATA[Type a <B>new tag name</B>, or select an <B>existing tag name</B> to move articles from one tag to another.]]>
+		</control>
+	</form>
+	<!-- form: select folders -->
+	<form name="fSelectFoldersDlg" caption="Select Folders">
+		<control name="btnOK" caption="$S_BtnOK$"/>
+		<control name="btnCancel" caption="$S_BtnCancel$"/>
+		<control name="btnAll" caption="All"/>
+		<control name="btnNone" caption="None"/>	
+	</form>
+	<!-- form: Google Account -->
+	<form name="fGoogleAccountDlg" caption="$S_GoogleReader$">
+		<control name="htmlTitle">
+			<![CDATA[<B>Please enter your <a href="url:greader-home">$S_GoogleReader$</a> login.</B><BR><BR>This is the same login you use for Gmail and other Google services.]]>	
+		</control>
+		<control name="lblUserName" caption="&amp;User name"/>
+		<control name="lblPassword" caption="&amp;Password"/>
+		<control name="chkRememberLogin" caption="Remember my login"/>
+		<control name="lblCreateAcct" caption="Create Google Account"/>
+		<control name="btnOK" caption="$S_BtnOK$"/>
+		<control name="btnCancel" caption="$S_BtnCancel$"/>
+	</form>
+	<!-- form: annotate post -->
+	<form name="fAnnotatePostDlg" caption="Share With Note">
+		<control name="btnOK" caption="&amp;Share"/>
+		<control name="btnCancel" caption="$S_BtnCancel$"/>
+	</form>
+	<!-- form: export event log -->
+	<form name="fEventLogExportDlg" caption="Export Event Log">
+		<control name="htmlTitle">
+			<![CDATA[$APP_NAME$'s <B>event log</B> may be requested by our support team to help us resolve a problem you've reported.]]>	
+		</control>
+		<control name="chkErrorsOnly" caption="Export error events only"/>
+		<control name="chkCurrentSession" caption="Export current session only"/>
+		<control name="btnOK" caption="$S_BtnOK$"/>
+		<control name="btnCancel" caption="$S_BtnCancel$"/>		
+	</form>
+	<!-- form: purchase serial number -->
+	<form name="fPurchaseDlg" caption="Go Pro!">
+		<control name="btnClose" caption="$S_BtnClose$"/>
+		<control name="btnValidate" caption="&amp;Validate"/>
+		<control name="lblEnterSerial" caption="If you already have a serial number, enter it here:"/>
+		<control name="htmlLostSerial">
+			<![CDATA[<A href="url:lostserial">Lost your serial number?</A>]]>
+		</control>
+		<control name="htmlPurchase">
+			<![CDATA[FeedDemon comes in two flavors - FeedDemon <B>Pro</B> and FeedDemon <B>Lite</B>.<BR><BR>The Pro version contains more features and doesn't display the ads shown in the free Lite version (<a href="url:gopro">tell me more</a>).]]>
+		</control>
+	</form>
+	<!-- form: certificate error dialog -->
+	<form name="fCertificateErrDlg" caption="Security Certificate Error">
+		<control name="lblTitle" caption="There is a problem with this site's security certificate."/>
+		<control name="btnOK" caption="Continue Anyway"/>
+		<control name="btnCancel" caption="Do Not Continue"/>
+	</form>
+</forms>	
+<!-- 
+***************************
+*** SECTION II: DIALOGS ***
+***************************
+-->
+<dialogs>
+	<dialog name="S_DlgConfirmUnsubscribe">
+		Unsubscribe from "%s?"
+	</dialog>
+	<dialog name="S_DlgConfirmUnsubscribeMulti">
+		Unsubscribe from selected feeds?
+	</dialog>
+	<dialog name="S_DlgConfirmUnsubscribeWithTags">
+		This will remove %s tagged article(s).  Continue?
+	</dialog>
+	<dialog name="S_DlgConfirmUnsubscribeSelected">
+		Unsubscribe from selected feeds?
+	</dialog>
+	<dialog name="S_DlgConfirmRemoveNewsBin">
+		Deleting a clippings folder is permanent.  Are you sure you wish to delete this clippings folder?
+	</dialog>
+	<dialog name="S_DlgConfirmRemoveWatch">
+		Deleting a watch is permanent.  Are you sure you wish to delete this watch?
+	</dialog>
+	<dialog name="S_DlgConfirmMultiFolderDelete">
+		You've chosen to delete these folders:\n\n%s\n\nThis action will unsubcribe you from all feeds in these folders and cannot be undone.\nAre you sure you want to do this?
+	</dialog>
+	<dialog name="S_DlgConfirmRerunWatch">
+		Clear this watch's articles and run it again?
+	</dialog>
+	<dialog name="S_DlgConfirmMarkFolderAsRead">
+		Mark all feeds in folder "%s" as read?
+	</dialog>
+	<dialog name="S_DlgConfirmMarkAllFoldersAsRead">
+		Mark ALL feeds in ALL folders as read?
+	</dialog>
+	<dialog name="S_DlgConfirmMarkAllWatchesAsRead">
+		Mark all watches as read?
+	</dialog>
+	<dialog name="S_DlgConfirmMarkAllNewsBinsAsRead">
+		Mark all clippings folders as read?
+	</dialog>
+	<dialog name="S_DlgConfirmMarkStreamAsRead">
+		Mark all articles in your stream as read?
+	</dialog>
+	<dialog name="S_DlgConfirmClearAllFeeds">
+		Remove all articles from the current folder?
+	</dialog>
+	<dialog name="S_DlgConfirmClearFeed">
+		Remove all articles from the current feed?
+	</dialog>
+	<dialog name="S_DlgConfirmMarkAllPagesRead">
+		Mark all pages read?
+	</dialog>
+	<dialog name="S_DlgConfirmChooseSyncPlatform">
+		You're using $APP_NAME$ without the benefits of synchronization!\n\nSynchronization enables you to access your feeds from any computer, and it also makes $APP_NAME$ much faster.\n\nWould you like to enable synchronization now?
+	</dialog>
+	<dialog name="S_DlgConfirmDeleteTag">
+		Delete tag "%s" from all articles?
+	</dialog>	
+	<dialog name="S_DlgConfirmDeleteAllTags">
+		This will remove ALL tags from ALL of your subscriptions.  Continue?
+	</dialog>	
+	<dialog name="S_DlgConfirmDeleteAllTagsNG">
+		Do you also want to remove ALL tags from $APP_SYNC_PLATFORM$?
+	</dialog>
+	<dialog name="S_DlgErrGRTagRenameFailed">
+		$S_GoogleReader$ failed to rename this tag.\n\n(Status %d)
+	</dialog>
+	<dialog name="S_DlgFeedTitleExists">
+		You are already subscribed to a feed with this title.  Please choose a different title.
+	</dialog>
+	<dialog name="S_DlgFeedTitleExistsInFolder">
+		A feed with this title already exists in the "%s" folder.  Please choose a different title.
+	</dialog>
+	<dialog name="S_DlgFeedUrlExistsInFolder">		
+		The folder "%s" already contains a subscription to this feed.  Do you want to subscribe to it again? 
+	</dialog>
+	<dialog name="S_DlgNewsBinTitleExists">
+		A clippings folder with this name already exists.
+	</dialog>
+	<dialog name="S_DlgNewsBinTitleExistsSynched">
+		A clippings folder with the same name as the selected clippings folder already exists.
+	</dialog>
+	<dialog name="S_DlgConfirmUnsyncSharedNewsBin">
+		Disabling synchronization for this clippings folder will remove its shared RSS feed.  Are you sure you want to do this?
+	</dialog>
+	<dialog name="S_DlgConfirmUnshareNewsBin">
+		Unsharing this clippings folder will affect everyone subscribed to its RSS feed.  Are you sure you want to do this?
+	</dialog>
+	<dialog name="S_DlgWatchTitleExists">
+		A watch with this name already exists.
+	</dialog>
+	<dialog name="S_DlgFeedTitleExistsInSelectedFolder">
+		A feed with this title already exists in the selected folder.
+	</dialog>
+	<dialog name="S_DlgUniqueFeedName">
+		<![CDATA[Feed titles must be <b>unique</b>.  Since you've chosen not to copy the existing feed, you'll need to provide a unique title for this feed.]]>
+	</dialog>
+	<dialog name="S_DlgFolderExists">
+		A folder with this name already exists.
+	</dialog>
+	<dialog name="S_DlgConfirmDeleteNewsItems">
+		Delete selected articles?
+	</dialog>
+	<dialog name="S_DlgWatchLocationRequired">
+		Please choose the location this watch should search for keywords.
+	</dialog>
+	<dialog name="S_DlgWatchNoKeywords">
+		Please enter one or more keywords for this watch.
+	</dialog>
+	<dialog name="S_DlgErrUnknownFeedFormat">
+		Unknown feed format: %s
+	</dialog>
+	<dialog name="S_DlgErrCacheDirNotFound">
+		$APP_NAME$'s cache folder - which is used to store your subscriptions - could not be found.\n\n+ Click OK to choose a different cache folder\n+ Click Cancel to exit $APP_NAME$
+	</dialog>
+	<!-- ex: Invalid watch file version (2.0)\n\n[MyWatch.rssw] -->
+	<dialog name="S_DlgErrInvalidDataFileVersion">
+		Invalid %s file version (%s).\n\n[%s]
+	</dialog>
+	<dialog name="S_DlgErrUnableToAutoDiscoverNewsfeed">
+		$APP_NAME$ was unable to locate a valid feed for this site.
+	</dialog>
+	<dialog name="S_DlgConfirmSubscribeToCookieAuthFeed">
+   	This feed uses "cookie-based authentication," which means it can only be retrieved if you're logged into the feed's site in your browser, and you won't be able to add it to a folder that's synchronized with $APP_SYNC_PLATFORM$.\n\nDo you still wish to subscribe to this feed?	
+	</dialog>
+	<dialog name="S_DlgErrDownloadFailed">
+		$APP_NAME$ was unable to download %s.  Please make sure the URL is correct, and that your firewall permits access to this location.
+	</dialog>
+	<dialog name="S_DlgLocationInfoHtml">
+		<![CDATA[A <b>location</b> represents a single computer or device where you access your feeds.<BR><BR>Each computer running $APP_NAME$ should use a unique location name.  For example, your home computer should use a different location than your work computer.]]>
+	</dialog>
+	<dialog name="S_DlgSubscriptionListDownloadFailed">
+		$APP_NAME$ was unable to download your subscription list.  Please make sure your login is correct.
+	</dialog>
+	<dialog name="S_DlgErrInvalidOpml">
+		This file is either not a valid OPML file, or it's an OPML file that doesn't contain a list of feeds.
+	</dialog>
+	<dialog name="S_DlgErrNoNewsfeedsInValidOpml">
+		No feeds are listed in this OPML file.  It may be empty, or it may not be the type of OPML file which contains feeds.
+	</dialog>
+	<dialog name="S_DlgErrImportCommonFeedList">
+		$APP_NAME$ was unable to import your common feed list.  The most likely cause of this is that you're not subscribed to any feeds.
+	</dialog>
+	<dialog name="S_DlgErrImportServiceOpml">
+		$APP_NAME$ was unable to import your %s subscriptions.
+	</dialog>
+	<dialog name="S_DlgErrImportOpmlLogin">
+		$APP_NAME$ was unable to import your %s subscriptions.  You may need to logon to %s in Internet Explorer before $APP_NAME$ can access your subscriptions.\n\nWould you like to navigate to the %s home page so you can logon now?
+	</dialog>
+	<dialog name="S_DlgImportOpmlAfterLogin">		
+		After you've logged into %s, return to $APP_NAME$ and try importing again.\n\nImportant: Be sure to checkmark "%s" before logging in.
+	</dialog>
+	<dialog name="S_DlgErrImportRssBanditOpml">
+		$APP_NAME$ was unable to import your RSS Bandit subscriptions.  You may need to re-install RSS Bandit to correct this problem.
+	</dialog>
+	<dialog name="S_DlgErrImportGoogleReaderOpml">
+		$APP_NAME$ was unable to import your $S_GoogleReader$ subscriptions.
+	</dialog>
+	<dialog name="S_DlgErrImportEmptyServiceOPML">
+		Your %s subscriptions are empty, so there's nothing to import.	
+	</dialog>
+	<dialog name="S_DlgErrRestoreSubscriptionList">
+	 	Your subscription list is either empty or has been corrupted.  Would you like to restore the latest backup of your subscriptions?
+	</dialog>
+	<dialog name="S_DlgErrUnknownFeedType">
+		Unknown feed type.
+	</dialog>
+	<dialog name="S_DlgErrRssNoChannelNode">
+		RSS file doesn't contain a &lt;channel&gt;.
+	</dialog>
+	<dialog name="S_DlgCleanupComplete">
+		The cleanup wizard removed %s articles.
+	</dialog>
+	<dialog name="S_DlgReassignShortcut">
+		This shortcut is already assigned to "%s".  Do you wish to reassign it?
+	</dialog>
+	<dialog name="S_DlgResetShortcuts">
+		Reset all shortcuts to their defaults?
+	</dialog>
+	<dialog name="S_DlgNoDefaultBlogThis">
+		No default blog publishing tool has been set.  Would you like to set one now?
+	</dialog>
+	<dialog name="S_DlgConfirmBlogThisAutoDetect">
+		This will replace the current list of publishing tools with ones that $APP_NAME$ can automatically detect.  Continue?
+	</dialog>
+	<dialog name="S_DlgErrLiveWriter">
+		$APP_NAME$ was unable to start Windows Live Writer.  You may need to re-install Windows Live Writer to correct this problem.
+	</dialog>
+	<dialog name="S_DlgWelcomeCancel">
+		It's strongly recommended that you step through this wizard, even if you've used $APP_NAME$ before.  Are you sure you want to close it?
+	</dialog>
+	<dialog name="S_DlgWelcomeNoFeedsSelected">
+		You haven't selected any feeds.  Continue anyway?
+	</dialog>
+	<dialog name="S_DlgErrSaveFile">
+		Unable to save file "%s".
+	</dialog>
+	<dialog name="S_DlgErrFeedStationNotFound">
+		FeedStation could not be found on your computer.
+	</dialog>	
+	<dialog name="S_DlgConfirmDownloadDataFile">
+		Download the "%s" %s?
+	</dialog>
+	<dialog name="S_DlgConfirmDownloadDataReplace">
+		This %s already exists.  Replace it?
+	</dialog>
+	<dialog name="S_DlgConfirmApplyDownloadLang">
+		Would you like to switch to this language now?
+	</dialog>
+	<dialog name="S_DlgDownloadDataFileCompleted">
+		Download completed.
+	</dialog>	
+	<dialog name="S_DlgFileExists">
+		The file "%s" aready exists.  Overwrite it?
+	</dialog>
+	<dialog name="S_DlgFileNotFound">
+		File not found.
+	</dialog>
+	<dialog name="S_DlgErrInvalidXmlFile">
+		The file "%s" is not valid XML and could not be read by $APP_NAME$.  In order to continue, $APP_NAME$ must remove this file.\n\n[%s]
+	</dialog>
+	<dialog name="S_DlgErrRecoveredInvalidXmlFile">
+		The data file "%s" was corrupted (possibly by a system crash), but $APP_NAME$ was able to partially recover its contents.
+	</dialog>
+	<dialog name="S_DlgInvalidNewspaperStyle">
+		$APP_NAME$ was unable to load the newspaper style "%s".  This style may have been created for an earlier version of $APP_NAME$.
+	</dialog>
+	<dialog name="S_DlgInfoFeedsDisabledInUpdate">
+	 	<![CDATA[While updating your feeds, $APP_NAME$ discovered that one or more of them no longer exist.  You will be able to read previously downloaded articles in these feeds, but they will no longer be updated and will appear disabled (grayed).]]>
+	</dialog>
+	<dialog name="S_DlgInfoTranslateNonSyncPost">
+		This article is in a feed that isn't synchronized with $S_GoogleReader$, so $APP_NAME$ will browse to Google Translate for translation.
+	</dialog>
+	<dialog name="S_DlgConfirmCloseWhenDownloadActive">
+		Closing $APP_NAME$ will cancel any downloads that are in progress.  Continue?	
+	</dialog>
+	<dialog name="S_DlgMakeDefaultAggregator">
+		$APP_NAME$ is not your default feed reader.  Would you like to make it the default?
+	</dialog>
+	<dialog name="S_DlgErrRegistryException">
+		$APP_NAME$ was unable to write to the Windows registry.  You may need to run $APP_NAME$ as an administrator in order to change this setting.
+	</dialog>
+	<dialog name="S_DlgRunNewWatch">
+		Would you like to run this watch on existing articles?
+	</dialog>
+	<dialog name="S_DlgNoSafeList">
+		Even though this option blocks executable enclosures, it could still result in unsafe files being downloaded to your system (for example, infected Microsoft Office documents).\n\nDo you still want to enable this option?	
+	</dialog>
+	<dialog name="S_DlgCacheFolderChanged">
+		The cache folder has been successfully changed, which requires a restart.  Press $S_BtnOK$ to close $APP_NAME$.
+	</dialog>
+	<dialog name="S_DlgCacheFolderCopyFailed">
+		$APP_NAME$ was unable to copy files to the selected folder.  Make sure you have full read/write access to the selected folder.
+	</dialog>
+	<dialog name="S_DlgConfirmResetAllToolbars">
+		Reset all toolbars to their defaults?
+	</dialog>
+	<dialog name="S_DlgNoNewsItemSelected">
+		This feature requires an article to be selected. <!-- in the news item list -->
+	</dialog>
+	<dialog name="S_DlgConfirmResetAttention">
+		Reset attention rank for %s?
+	</dialog>
+	<dialog name="S_DlgConfirmResetAttentionAll">
+		Reset attention rank for all feeds?
+	</dialog>
+	<dialog name="S_DlgConfirmPrefetchBeforeGoingOffline">
+		Would you like to prefetch unread articles before going offline?
+	</dialog>
+	<dialog name="S_DlgConfirmSharePrivatePost">
+		This article appears to be private.  Are you sure you want to share it?
+	</dialog>
+	<dialog name="S_DlgConfirmAddInvalidFeed">
+		Show validation errors before adding a feed.
+	</dialog>
+	<dialog name="S_DlgConfirmReEnableAutoUpdate">
+		Automatic updating of feeds is currently disabled.  Would you like to re-enable it?
+	</dialog>
+	<dialog name="S_DlgBlockedEnclosure">
+		This enclosure type has been blocked by $APP_NAME$.  To customize the allowed enclosure types, click the "Enclosures" button in $APP_NAME$'s options.\n\n(%s).
+	</dialog>
+	<dialog name="S_DlgFeatureRequiresNGAccount">
+		This feature requires a $APP_NG_VERSION$ account.  Would you like to create one now?
+	</dialog>
+	<dialog name="S_DlgNGActivationFailed">
+		We're sorry, but $APP_NAME$ could not be activated.\n\nReason: %s.
+	</dialog>
+	<dialog name="S_DlgNGLoginIncorrect">
+		Your $APP_SYNC_PLATFORM$ login does not appear to be correct.  Please check that you entered the correct user name and password.
+	</dialog>
+	<dialog name="S_DlgNGCreateLocationFailed">
+		$APP_NAME$ was unable to create this location.
+	</dialog>
+	<dialog name="S_DlgNGGetUserInfoFailed">
+		$APP_NAME$ was unable to retrieve this account.\n\nPlease check that you entered the correct user name and password.
+	</dialog>	
+	<dialog name="S_DlgNGChangeUserPasswordFailed">
+		$APP_NAME$ was unable to change your $APP_NG_VERSION$ password.
+	</dialog>
+	<dialog name="S_DlgNGCreateUserAccountFailed">
+		$APP_NAME$ was unable to create this account.
+	</dialog>
+	<dialog name="S_DlgNGCreateUserAccountFailed_UserExists">
+		Sorry - this user name is already taken.  Please choose a different user name.
+	</dialog>
+	<dialog name="S_DlgNGErrAddFeedFailed">
+		$APP_NAME$ was unable to add this feed to your $APP_SYNC_PLATFORM$ subscriptions.  The feed may be invalid, or it may no longer exist.
+	</dialog>
+	<dialog name="S_DlgNGErrAddPrivateFeedFailed">
+		$APP_NAME$ was unable to add this feed to your $APP_SYNC_PLATFORM$ subscriptions.  Feeds that are on your local computer or intranet can't be accessed by $APP_SYNC_PLATFORM$.
+	</dialog>	
+	<dialog name="S_DlgSyncErrAddFolderFailed">
+		$APP_NAME$ was unable to add this folder to your $APP_SYNC_PLATFORM$ subscriptions.
+	</dialog>
+	<dialog name="S_DlgNGErrRenameFolderFailed">
+		$APP_NAME$ was unable to rename this folder in your $APP_SYNC_PLATFORM$ subscriptions.
+	</dialog>
+	<dialog name="S_DlgNGErrDeleteSubFailed">
+		$APP_NAME$ was unable to delete this feed from your $APP_SYNC_PLATFORM$ subscriptions.
+	</dialog>
+	<dialog name="S_DlgNGErrGetSubscriptionListFailed">
+		$APP_NAME$ was unable to retrieve your $APP_SYNC_PLATFORM$ subscriptions.
+	</dialog>
+	<dialog name="S_DlgNGErrGetClipFoldersFailed">
+		$APP_NAME$ was unable to retrieve your $APP_NG_VERSION$ clippings folders.
+	</dialog>
+	<dialog name="S_DlgNGNoClipFoldersExist">
+		You don't have any clippings folders in $APP_NG_VERSION$.
+	</dialog>
+	<dialog name="S_DlgNGEmptySubscriptionList">
+		You don't have any feeds in your $APP_SYNC_PLATFORM$ subscriptions.
+	</dialog>
+	<dialog name="S_DlgHtmlNGConvertToNGFolderSuccess">
+		<![CDATA[Now that this folder is <b>synchronized</b>, feeds you add to this folder will automatically be added to $APP_SYNC_PLATFORM$.<br><br>Likewise, feeds you delete from this folder will also be removed from $APP_SYNC_PLATFORM$.]]>
+	</dialog>
+	<dialog name="S_DlgNGConfirmToPrivateFolder">
+		Turning off synchronization for this folder will remove it from $APP_SYNC_PLATFORM$.  Continue?
+	</dialog>
+	<dialog name="S_DlgFeedSearchUnavailable">
+		We're sorry, but feed search is currently unavailable.  Please try again later.
+	</dialog>
+	<dialog name="S_DlgFeedSearchResultsEmpty">
+		No matching feeds were found.
+	</dialog>	
+	<dialog name="S_DlgFeedKeywordResultsEmpty">
+		No matching feeds were found.
+	</dialog>	
+	<dialog name="S_DlgAutoPurgeHelp">
+		The archiving settings enable you to control how $APP_NAME$ automatically deletes articles from its cache.\n\nTo minimize the disk space used for cached feeds, it's recommended that you keep at most 200 articles per feed, and keep them no longer than 60 days.\n\nNote that starred and/or tagged articles will NOT be automatically deleted.
+	</dialog>	
+	<dialog name="S_DlgErrValueNotInRange">
+		This value must be between %d and %d.
+	</dialog>
+	<dialog name="S_DlgOverwriteFDSubscriptions">
+		The OPML file you've selected is the file which stores your $APP_NAME$ subscriptions.  Trust me, you don't want to overwrite this file.
+	</dialog>
+	<dialog name="S_DlgNGSyncAllFoldersErr">
+		$APP_NAME$ was unable to synchronize feeds in %d of your folders.  This is usually caused by:\n\n* Errors in the actual feeds\n* Password-protected feeds\n* Feeds that can't be accessed outside of your network\n* Synchronizing feeds or folders that already exist in $APP_SYNC_PLATFORM$
+	</dialog>
+	<dialog name="S_DlgSubscribedToAllFeedsInOpml">
+		$APP_NAME$ is already subscribed to every feed in these subscriptions.
+	</dialog>
+	<dialog name="S_DlgConfirmDeleteLogin">
+		Delete selected login?
+	</dialog>
+	<dialog name="S_DlgConfirmFeedAutoUnsub">		
+		Enabling this option will unsubscribe from this feed without warning.  Continue?
+	</dialog>
+	<dialog name="S_DlgNewVersion">
+		Version %s of $APP_NAME$ is available!  Would you like to visit our site for more information?
+	</dialog>
+	<dialog name="S_DlgNoNewVersion">
+		You are using the latest version of $APP_NAME$.
+	</dialog>
+	<dialog name="S_DlgConfirmDisableSync">
+		When synchronization is turned off, it may take $APP_NAME$ much longer to update your feeds.  In addition, articles you read in synchronized folders won't be marked read in $APP_SYNC_PLATFORM$ until synchronization is re-enabled.\n\nDo you still want to turn off synchronization?
+	</dialog>
+	<dialog name="S_DlgActionRequiresSync">
+		This action requires synchronization to be enabled.  Would you like to turn on synchronization?
+	</dialog>
+	<dialog name="S_DlgErrReEnableSyncFailed">
+		Synchronization could not be re-enabled due to a connection problem.  Would you like to run a connection test?
+	</dialog>
+	<dialog name="S_DlgConfirmTestConnection">
+		$APP_NAME$ encountered a problem while connecting to %s.  Would you like to run a connection test?
+	</dialog>
+	<!-- used by fOfflineDlg -->
+	<dialog name="S_DlgOfflinePromptToConnect">
+		$APP_NAME$ is working offline.  Do you wish to go online?
+	</dialog>
+	<dialog name="S_DlgOfflinePageUnavailable">
+		The web page you requested is not available offline.  Do you wish to go online?
+	</dialog>
+	<dialog name="S_DlgNowWorkingOffline">
+		$APP_NAME$ is now working offline.  To go online again, de-select "Work Offline" from the File menu.
+	</dialog>
+	<dialog name="S_DlgErrUnableToClipPost">
+		$APP_NAME$ was unable to clip this article to $APP_SYNC_PLATFORM$.
+	</dialog>
+	<dialog name="S_DlgCantAddToGRSharedItemsOffline">
+		$APP_NAME$ can't add to your shared articles when you're working offline.  Would you like to go online now?
+	</dialog>
+	<dialog name="S_DlgErrUnableToClipPostList">
+		$APP_NAME$ was unable to add these articles to $APP_SYNC_PLATFORM$.
+	</dialog>
+	<dialog name="S_DlgErrUnableToCreateClipFolder">
+		$APP_NAME$ was unable to create this clippings folder on $APP_NG_VERSION$.
+	</dialog>
+	<dialog name="S_DlgErrUnableToRenameClipFolder">
+		$APP_NAME$ was unable to rename this clippings folder on $APP_NG_VERSION$.
+	</dialog>
+	<dialog name="S_DlgErrUnableToDeleteClipFolder">
+		$APP_NAME$ was unable to remove this clippings folder from $APP_NG_VERSION$.
+	</dialog>
+	<dialog name="S_DlgErrUnableToChangeClipFolderPublic">
+		$APP_NAME$ was unable to change this clippings folder's public setting on $APP_NG_VERSION$.
+	</dialog>
+	<dialog name="S_DlgNewsBinRssFeedCreated">
+		<![CDATA[An RSS feed for this clippings folder has been created.<BR><BR><a href="%s">View feed</a> / <a href="copy">Copy feed URL to clipboard</a> / <a href="email">Email feed URL</a>]]>
+	</dialog>
+	<dialog name="S_DlgCustomFilterExists">
+		A custom filter with this name already exists.
+	</dialog>
+	<dialog name="S_DlgAbnormalShutdownRestoreTabs">
+		Your last $APP_NAME$ session closed unexpectedly.  Would you like to restore the browser tabs you had open?\n\nNOTE: Select "No" if you believe the problem was due to a page you were viewing.
+	</dialog>
+	<dialog name="S_DlgPanicNumItemsMarkedRead">
+		%s articles were marked read.
+	</dialog>	
+	<dialog name="S_DlgPanicNoItemsMarkedRead">
+		Sorry, no articles were marked read.
+	</dialog>
+	<dialog name="S_DlgNoDefaultClipFolder">
+		No default clippings folder has been chosen.  Would you like to choose one now?
+	</dialog>
+	<!-- ***** startup wizard / account dialogs ***** -->
+	<dialog name="S_DlgStartupConfirmQuit">
+		You haven't finishing setting up $APP_NAME$.  Are you sure you want to quit?
+	</dialog>
+	<dialog name="S_DlgNGThreadTimeoutWait">
+		It's taking longer to do this than anticipated.  Do you want to keep waiting?
+	</dialog>
+	<dialog name="S_DlgConfirmSyncPrivateFeed">
+		This feed may not be accessible by $APP_SYNC_PLATFORM$.  Do you still want to try to add it to a synchronized folder?
+	</dialog>
+	<dialog name="S_DlgConfirmSyncAuthenticatedFeed">
+		Because this feed requires authentication, it may fail to update if it's added to a folder that's synched with $APP_SYNC_PLATFORM$.  It's recommended that you place it a non-synched folder instead.\n\nDo you still want to add this feed to this synched folder?
+	</dialog>
+	<dialog name="S_DlgConfirmDisableScriptDebugging">
+		Script debugging is enabled in Internet Explorer, which may cause error messages to appear while browsing inside $APP_NAME$.\n\nScript debugging is usually something only developers need.  Do you want to turn it off?
+	</dialog>
+	<dialog name="S_DlgConfirmPrefetchIncCacheSz">
+		$APP_NAME$ uses your browser "cache" to store prefetched articles, and your cache is currently set to %sMB.  This may not be enough space to store all the articles being prefetched.\n\nWould you like FeedDemon to increase the cache size before starting the prefetch?
+	</dialog>
+	<dialog name="S_DlgCantDisableScriptDebugging">
+		Windows prevented $APP_NAME$ from disabling script debugging.\n\nTo disable it manually, select "Internet Options" from Internet Explorer's Tools menu, then switch to the Advanced tab and checkmark "Disable script debugging (Other)."
+	</dialog>
+	<dialog name="S_DlgErrGoogleLoginFailed">
+		$APP_NAME$ was unable to login to your Google account.  Please check that you entered the correct user name and password.\n\n(Status %d)
+	</dialog>
+	<dialog name="S_DlgErrGoogleLoginFailedCantConnect">
+		$APP_NAME$ was unable to make a secure connection to your Google account.  If you have an active Internet connection, verify that your firewall permits $APP_NAME$ to connect.\n\nIf you're connecting through a proxy server, check your proxy configuration in $APP_NAME$'s connection settings (Tools | Options | Connection).
+	</dialog>
+	<dialog name="S_DlgErrSQLiteCorrupt_BackupExists">
+		$APP_NAME$ cannot start because its %s database is corrupt.\n\nSelect OK to restore the last backup.\nSelect CANCEL to end the application.
+	</dialog>
+	<dialog name="S_DlgErrSQLiteCorrupt_BackupDoesNotExist">
+		$APP_NAME$ cannot start because its %s database is corrupt and no backup exists.\n\nSelect OK to reset this database and ERASE ALL DATA.\nSelect CANCEL to end the application.
+	</dialog>
+	<dialog name="S_DlgConfirmConvertNonSyncToGReader">
+   	This will import your $APP_NAME$ subscriptions into $S_GoogleReader$ and then synchronize $APP_NAME$ with $S_GoogleReader$.\n\nContinue?
+	</dialog>	
+	<dialog name="S_DlgConfirmConvertNGToGReader">
+   	This will import your NewsGator subscriptions into $S_GoogleReader$ and then synchronize $APP_NAME$ with $S_GoogleReader$ instead of NewsGator.\n\nThis may take several minutes.  Continue?
+	</dialog>
+	<dialog name="S_DlgConvertToGReaderSuccess">
+		$APP_NAME$ is now synchronized with $S_GoogleReader$.
+	</dialog>
+	<dialog name="S_DlgConvertToGReaderRemoveExistingGRSubs">
+		You have existing subscriptions in $S_GoogleReader$.  Would you like $APP_NAME$ to remove them before the conversion?
+	</dialog>
+	<dialog name="S_DlgConfirmRemoveGReaderAcct">
+		This will completely disable synchronization with $S_GoogleReader$.\n\nYour feeds will be left intact in both $APP_NAME$ and $S_GoogleReader$, but they will not be synchronized.\n\nAre you sure you want to do this?
+	</dialog>
+	<dialog name="S_DlgRemoveGReaderAcctCompleted">
+		$APP_NAME$ is no longer synchronized with $S_GoogleReader$.
+	</dialog>
+	<dialog name="S_DlgConfirmRemoveNGSync">
+		This will disable sync for all of your subscriptions.  This action cannot be undone.  Continue?
+	</dialog>
+	<dialog name="S_DlgConfirmAlreadyConvertedToGRSync">
+		This will REMOVE all feeds that are synched with NewsGator from $APP_NAME$, replacing them with your $S_GoogleReader$ feeds.  Continue?
+	</dialog>
+	<dialog name="S_DlgFeatureRequiresSync">
+		This feature requires that you enable synchronization with $S_GoogleReader$.  Would you like to enable it now?
+	</dialog>	
+	<dialog name="S_DlgConfirmResync">
+		This will re-download unread articles from $S_GoogleReader$ and ensure that only those articles are unread in $APP_NAME$.\n\nContinue?
+	</dialog>	
+	<dialog name="S_DlgConfirmChangeGRAcct">
+		Changing your $S_GoogleReader$ account will REMOVE all feeds in $APP_NAME$ currently synched with $S_GoogleReader$, then replace them with the feeds from the new account.\n\nAre you sure you want to do this?
+	</dialog>
+	<dialog name="S_DlgErrSameGRAcct">
+		You are already synching with this account.
+	</dialog>
+	<dialog name="S_DlgGRAcctChanged">
+		$APP_NAME$ is now synchronized with the "%s" $S_GoogleReader$ account.
+	</dialog>
+	<dialog name="S_DlgErrSQLiteOpenLockedDB">
+		$APP_NAME$ is unable to start because its database file is locked by another application.\n\nThis sometimes happens when anti-virus software temporarily locks files during a scan, in which case you should try starting $APP_NAME$ again in a minute.\n\nThis can also happen when a previous instance of $APP_NAME$ didn't shutdown correctly or is still running. If you're unable to terminate the previous instance, you may need to restart Windows to free the lock.
+	</dialog>
+	<dialog name="S_DlrErrInvalidSerialAtStartup">
+		Sorry to do this, but your serial number doesn't appear to be valid.  $APP_NAME$ must revert to the Lite version.\n\nIf you believe you're seeing this error by mistake, please select Purchase from the Help menu and re-enter your serial number.
+	</dialog>
+	<dialog name="S_DlgErrInvalidSerial">
+		Sorry, this isn't a valid $APP_NAME$ serial number.
+	</dialog>
+	<dialog name="S_DlgErrCantConfirmSerial">
+		Sorry, $APP_NAME$ was unable to validate this serial number.
+	</dialog>
+	<dialog name="S_DlgErrRequestTimeout">
+		Sorry, the request timed out.
+	</dialog>
+	<dialog name="S_DlgErrCouldNotVerifyESellDLLs">
+		$APP_NAME$ was unable to initialize the eSellerate ordering system.  You may need to re-install $APP_NAME$ as an administrator to correct this problem.
+	</dialog>
+	<dialog name="S_DlgConfirmDeactivateInstance">
+		This will deactivate and remove the serial number from this copy of $APP_NAME$, causing it to revert to the ad-supported mode.\n\nIf you're doing this so you can use the serial number on another computer, please note that the same serial number can be used on multiple computers.\n\nDo you still want to deactivate?
+	</dialog>
+	<dialog name="S_DlgDeactivateInstanceSuccess">
+		Your serial number has been deactivated and removed from this copy of $APP_NAME$.  $APP_NAME$ is now running in ad-supported mode.
+	</dialog>
+	<dialog name="S_DlgConfirmChangeSyncFolders">
+		Folders with a checkmark will be ADDED to $S_GoogleReader$ and synchronized in $APP_NAME$.\n\nFolders without a checkmark will be REMOVED from $S_GoogleReader$ and will no longer be synchronized.\n\nContinue?
+	</dialog>
+	<dialog name="S_DlgConfirmDeleteFolder">
+		Deleting this folder will remove all of its feeds from $APP_NAME$.\n\nContinue?
+	</dialog>
+	<dialog name="S_DlgConfirmDeleteSynchedFolder">
+		Deleting this folder will remove all of its feeds from both $APP_NAME$ and $S_GoogleReader$.\n\nContinue?
+	</dialog>
+	<dialog name="S_DlgConfirmAddTagWithSameNameAsFolderGR">
+		You have a folder with the same name as the tag "%s."\n\n$S_GoogleReader$ treats folders as tags, so doing this may cause some confusion.  It's recommended that you choose a different name for this tag.\n\nDo you still want to add this tag?
+	</dialog>
+	<dialog name="S_DlgFilterLocationRequired">
+		You must select at least one location.
+	</dialog>
+	<dialog name="S_DlgFilterNoKeywords">
+		You must enter at least one keyword.
+	</dialog>
+	<dialog name="S_DlgFilterTitleExists">
+		A filter with this name already exists.
+	</dialog>	
+	<dialog name="S_DlgConfirmDeleteFilter">
+		Are you sure you want to delete this filter?
+	</dialog>
+	<dialog name="S_DlgConfirmFilterAddFeeds">
+		Would you like to assign this content filter to any of your feeds?
+	</dialog>
+	<dialog name="S_DlgNotFollowingAnyone">
+		You aren't following anyone.  Would you like to find people to follow?
+	</dialog>
+	<dialog name="S_DlgErrFDUpdater">
+		$APP_NAME$ was unable to download and install the update.  Would you like to visit our download page instead?
+	</dialog>
+</dialogs>
+<!--
+******************************
+*** SECTION III: CONSTANTS ***
+******************************
+-->
+<constants>
+		<!-- *** 
+		If you're localizing $APP_NAME$, S_TranslatorCredit is where you get the credit.  this string will appear on the 'About' screen.
+		ex: "English translation by Nick Bradbury"	
+		*** -->
+		<const name="S_TranslatorCredit" value=""/>
+		<!-- filters for open dialog -->
+		<const name="S_OpmlFileFilter">
+			<![CDATA[OPML files|*.opml|XML files|*.xml|All files|*.*]]>
+		</const>
+		<const name="S_ApmlFileFilter">
+			<![CDATA[APML files|*.apml|XML files|*.xml|All files|*.*]]>
+		</const>
+		<const name="S_RssFileFilter">
+			<![CDATA[RSS files|*.rss|All files|*.*]]>
+		</const>
+		<const name="S_XmlFileFilter">
+			<![CDATA[XML files|*.xml|All files|*.*]]>
+		</const>
+		<const name="S_SoundFileFilter">
+			<![CDATA[WAV Files (*.wav)|*.wav]]>
+		</const>
+		<const name="S_HtmlFileFilter">
+			<![CDATA[HTML files|*.html|All files|*.*]]>
+		</const>
+		<!-- miscellaneous -->
+		<const name="S_True" value="True"/>
+		<const name="S_False" value="False"/>
+		<const name="S_None" value="(none)"/>
+		<const name="S_Empty" value="(empty)"/>
+		<const name="S_Unknown" value="(unknown)"/>
+		<const name="S_EmptyValue" value=""/>
+		<const name="S_Never" value="never"/>
+		<const name="S_And" value="and"/>
+		<const name="S_Me" value="me"/>
+		<const name="S_NoTitle" value="(no title)"/>
+		<const name="S_NotApplicable" value="N/A"/>
+		<const name="S_KeywordSubscriptionTitle" value="%s keyword: %s"/>
+		<const name="S_EmptyNewsItemDescription" value="(no description)"/>
+		<const name="S_NoItemsInNewspaperSearch" value="No matching articles were found."/>
+		<const name="S_NoItemsInNewspaperFilter" value="No articles match the current filter"/>
+		<const name="S_ChangeNewspaperFilter" value="show other articles"/>
+		<const name="S_DaysAgo" value="%d days ago"/>
+		<const name="S_TranslatedByGoogle" value="Translated by Google"/>
+		<const name="S_More" value="More"/>
+		
+		<const name="S_HoursAgo_Plural" value="%s hours ago"/>
+		<const name="S_HoursAgo_Singular" value="1 hour ago"/>
+		<const name="S_MinutesAgo_Plural" value="%s minutes ago"/>
+		<const name="S_MinutesAgo_Singular" value="1 minute ago"/>
+		
+		<const name="S_FeedTitleExistsInFolder" value="A feed with this title already exists in the &quot;%s&quot; folder"/>
+		
+		<const name="S_Like" value="Like"/>
+		<const name="S_Unlike" value="Unlike"/>
+		
+		<const name="S_NwspSpacebarAction_BrowserDefault" value="Use browser default behavior"/>
+		
+		<const name="S_OpenBrowserTab_InForeground" value="in the foreground"/>
+		<const name="S_OpenBrowserTab_InBackground" value="in the background"/>
+		<const name="S_OpenBrowserTab_InBackgroundCtrl" value="in the background when CTRL is held"/>
+		
+		<const name="S_SQLiteLastCompactDate" value="Last compacted: %s (%d%% fragmented)"/>
+		<const name="S_SQLiteDBFileSize" value="Database Size: %s MB"/>
+		<const name="S_SQLiteCheckIntegrityStatus" value="Checking data integrity..."/>
+		<const name="S_SQLiteCheckIntegrityError" value="Errors found in %s"/>
+		<const name="S_SQLiteOrphanPostsRemoved" value="Removed %d stray articles"/>
+		<const name="S_SQLiteOrphanTagsRemoved" value="Removed %d stray tags"/>
+		<const name="S_SQLiteExceptionScanForErrors" value="It is recommended that you check your feed data for problems by selecting File &gt; Manage Cache &gt; Scan for Errors."/>
+		
+		<!-- shown in surfer style when no items match the current newspaper filter -->
+		<const name="S_NoItems_AllPosts" value="has no articles"/>
+		<const name="S_NoItems_Unread" value="has no unread articles"/>
+		<const name="S_NoItems_Flagged" value="has no starred articles"/>
+		<const name="S_NoItems_FlaggedUnread" value="has no unread or starred articles"/>
+		<const name="S_NoItems_Today" value="has no articles dated today"/>
+		<const name="S_NoItems_Yesterday" value="has no articles dated yesterday"/>
+		<const name="S_NoItems_12Hours" value="has no articles within the last 12 hours"/>
+		<const name="S_NoItems_24Hours" value="has no articles within the last 24 hours"/>
+		<const name="S_NoItems_48Hours" value="has no articles within the last 48 hours"/>
+		<const name="S_NoItems_ThisWeek" value="has no articles dated this week"/>
+		<const name="S_NoItems_LastWeek" value="has no articles dated last week"/>
+		
+		<!-- user data file types (used when downloading) -->
+		<const name="S_UserData_Lang" value="language file"/>
+		<const name="S_UserData_Style" value="newspaper style"/>
+		<const name="S_UserData_Search" value="search definition"/>
+		
+		<const name="S_SelectFeed_Caption" value="Select a Feed"/>
+		<const name="S_SelectMultiFeeds_Caption" value="Select Feeds"/>
+		<const name="S_SelectFeed_AddPwdCaption" value="Choose the feed you'd like to assign a login."/>
+		<const name="S_SelectFeed_AddPwdMessage" value="Note that synched feeds do not appear below since they use your $S_GoogleReader$ login."/>
+		
+		<const name="S_SearchResults" value="Search Results"/>
+		<const name="S_SearchAgain" value="Search Again"/>
+		<const name="S_All" value="All"/>
+		<const name="S_ShowAll" value="Show All"/>
+		<const name="S_Untitled" value="Untitled"/>
+		<const name="S_Folder" value="Folder"/>
+		<const name="S_Report" value="Report"/>
+		<const name="S_SharedItems" value="Shared Articles"/>
+		<const name="S_NGRootFolder" value="[My Feeds]"/>
+		<const name="S_RootClipFolderNameNG" value="My Clippings"/>
+		<const name="S_MySharedItems" value="Shared by Me"/>
+		<const name="S_MyFriendsSharedItems" value="Shared by People I Follow"/>
+		
+		<const name="S_HintCantEditSynchedFeedUrl" value="The URL for synched feeds can't be changed"/>
+		
+		<const name="S_FeedburnerStatsHtml">
+			<![CDATA[<b>Circulation:</b> %d / <b>Hits:</b> %d]]>
+		</const>
+		<const name="S_FeedBurnerErr" value="Unable to retrieve FeedBurner statistics"/>
+		<const name="S_NewsGatorTOSLinkHtml">
+			<![CDATA[By creating an account, you agree to $APP_NG_VERSION$'s <a href="tos">Terms of Service</a>]]>
+		</const>
+		<const name="S_EmptyNewsItemHeader" value="(no feed selected)"/>
+		<const name="S_FailedFeedsCaption" value="Error Adding Feeds (Folder %s)"/>
+		<const name="S_HttpStatus" value="HTTP status: %d"/>
+		<const name="S_AllSubscriptions" value="All Subscriptions"/>
+		<const name="S_SyncDisabled" value="Synchronization is turned off"/>
+		<const name="S_SyncDisabledTipText" value="Click this icon to turn on synchronization."/>
+		<const name="S_SyncEnabled" value="Synchronization is enabled"/>
+		<const name="S_SyncEnabledTipText" value="Synchronization service is now available."/>
+		<const name="S_IncomingLinksEveryone" value="Links to this article in everyone&apos;s subscriptions"/>
+		<const name="S_IncomingLinksJustMe" value="Links to this article in your subscriptions"/>
+		<const name="S_NoIncomingLinks" value="No links to this article"/>
+		<const name="S_SentFrom" value="Sent from"/>
+		<const name="S_ChooseColorHint" value="Choose color"/>
+		<const name="S_WhatIsThis" value="What is this?"/>		
+		<const name="S_ExportDlgTitle" value="Choose Export File"/>
+		<const name="S_ValidRangeHint" value="Valid values are between %d and %d"/>
+		<const name="S_TrayIconTipUnread" value="%s\n%s unread articles"/>
+		<const name="S_TrayIconTipNoUnread" value="%s\nno unread articles"/>
+		<const name="S_MenuEditPostTags" value="Edit Tags for this Article..."/>
+		<const name="S_Options" value="Options"/>
+
+		<const name="S_TopVideoHint" value="%s (%s)"/>
+
+		<const name="S_Action_Search" value="Search Subscriptions"/>
+		<const name="S_Action_Cleanup" value="Run Cleanup Wizard"/>
+		<const name="S_Action_WorkOffline" value="Work Offline"/>
+		<const name="S_Action_WorkOnline" value="Work Online"/>
+		<const name="S_Action_ShowDinosaurs" value="Show Dinosaurs"/>
+		<const name="S_Action_ShowHttpErrors" value="Feeds with Errors"/>
+		<const name="S_Action_ChooseSyncPlatform" value="Enable synchronization..."/>
+		<const name="S_Action_ShowFAQ" value="Frequently Asked Questions"/>
+		<const name="S_Action_ShowRecommendations" value="Recommendations for Me"/>
+		<const name="S_Action_ManageContentFilters" value="Manage Content Filters..."/>
+		<const name="S_Action_GoPro" value="Go Pro!"/>
+		
+		<const name="S_PrefetchStatus_Started" value="Prefetching unread articles..."/>
+		<const name="S_PrefetchStatus_Completed" value="Prefetch completed"/>
+		<const name="S_PrefetchStatus_Cancelled" value="Prefetch cancelled"/>
+		<const name="S_PrefetchStatus_Progress" value="Prefetching...%d%% complete"/>
+		
+		<const name="S_PrefetchErr_NoItems" value="There are no articles to prefetch"/>
+		<const name="S_PrefetchErr_AlreadyActive" value="Prefetch is already active"/>
+		<const name="S_PrefetchErr_Offline" value="Can't prefetch while offline"/>
+		<const name="S_PrefetchErr_Unknown" value="Unable to start prefetch"/>
+
+		<const name="S_AltEmbedRemoved" value="Embedded object disabled. Click to temporarily enable embedded objects."/>
+		<const name="S_AddToDefaultClipFolder" value="Add to Default Clippings Folder"/>
+		<const name="S_BrowseForCacheFolder" value="Choose Cache Folder"/>
+		<const name="S_BrowseForBackupCacheFolder" value="Choose Backup Folder"/>
+		<const name="S_ChangePasswordCaption" value="Change Password"/>
+		<const name="S_ReenterPasswordCaption" value="Confirm Password"/>
+		<const name="S_ReenterPasswordPrompt" value="Please re-enter the password:"/>
+		<const name="S_Share" value="Share"/>
+		<const name="S_Unshare" value="Unshare"/>
+		<const name="S_Tag" value="Tag"/>
+		<const name="S_MyTags" value="Tags"/>
+		<const name="S_NoTags" value="(no tags)"/>
+		<const name="S_NGInfoTitle" value="NewsGator News"/>
+		<const name="S_HintAutoDiscoveredFeedIcon" value="Click to subscribe to this web page"/>
+		<const name="S_ShortUrl" value="Short URL"/>		
+		<const name="S_Reply" value="Reply"/>
+		<const name="S_ReplyOnTwitter" value="Reply on Twitter"/>
+		<const name="S_Export" value="Export"/>
+		<const name="S_GoogleReader" value="Google Reader"/>
+		<const name="S_ImportPrevVersionCaption" value="Upgrading Subscriptions"/>
+		<const name="S_ImportPrevVersionNumRemain" value="(%s articles remaining)"/>
+		<const name="S_Enable" value="Enable"/>
+		<const name="S_Disable" value="Disable"/>
+		
+		<!-- recommendations -->
+		<const name="S_Preview" value="Preview"/>
+		<const name="S_Subscribe" value="Subscribe"/>
+		<const name="S_DismissRecommendation" value="Not interested"/>
+		<const name="S_RecommendedFeeds" value="Recommended Feeds"/>
+		<const name="S_RecommendedPosts" value="Recommended Articles"/>
+		<const name="S_NoFeedRecommendations" value="Sorry, there are no feed recommendations at this time."/>
+		<const name="S_NoPostRecommendations" value="Sorry, there are no article recommendations at this time."/>
+			
+		<!-- default tags are used by the "Suggested Tags" feature -->
+   	<!-- S_DefaultTags contains "general" tags like Business, Family and Sports; S_DefaultTagsEx contains tags like Apple, Microsoft and Google that
+   		 are likely to appear in feeds read by the tech-heavy FD userbase.  these have been separated so that S_DefaultTags can be used elsewhere
+  			 without being "polluted" by S_DefaultTagsEx. -->		
+		<const name="S_DefaultTags" value="business,entertainment,family,health,music,photos,politics,religion,science,sex,sports,tech,travel,video"/>
+		<const name="S_DefaultTagsEx" value="amazon,apple,facebook,google,hardware,internet,microsoft,rss,software,twitter"/>
+		
+		<const name="S_DeletedSubsPercent" value="%d%% of your subscriptions will be deleted"/>
+
+		<!-- used by fCertificateErrDlg -->
+		<const name="S_ErrCertificateHtml">
+			<![CDATA[The security certificate presented by "%s" is either not trusted, is invalid, or has expired.<br><br>This may indicate an attempt to fool you or intercept any data you send to the server.<br><br><b>It is recommended that you do not continue.</b>]]>
+		</const>
+		
+		<!-- subscription report tasks -->		
+		<const name="S_TaskHtmlWhatsNew">
+			<![CDATA[<span style="font-weight:bold;font-size:larger;">Thanks for upgrading FeedDemon!</span><br /><a href="fdaction:?action=showreleasenotes">View Changes</a> | <a href="fdaction:?action=hidewhatsnew">Dismiss</a>]]>
+		</const>
+		<const name="S_TaskHtmlCompactDB">
+			<![CDATA[<img src="$IMAGEDIR$compact.png" align="left" /><b>$APP_NAME$'s database is fragmented</b><br /><a href="fdaction:?action=compactdatabase">Compact the database</a><br />to improve performance]]>
+		</const>
+		
+		<const name="S_AttentionInfoHdr">
+			<![CDATA[Feeds I Pay Attention To]]>
+		</const>
+		<const name="S_AttentionInfo">
+			<![CDATA[The feeds you're paying attention to will be shown here after you've used $APP_NAME$ for a few days.]]>
+		</const>
+		<const name="S_NotAvailableOffline" value="Not available offline"/>
+		<const name="S_WorkingOffline" value="Working Offline"/>
+		<const name="S_MyKeywordsFolderName" value="Keyword Search Feeds"/>
+		<const name="S_ServiceUnavailable" value="Service unavailable"/>
+		<const name="S_DownloadLanguages" value="Download additional languages"/>
+		<const name="S_SharedBy" value="Shared by"/>
+		<const name="S_ThatsMe" value="That's me!"/>
+		
+		<const name="S_InfoBar_NewVersionDownload">
+			<![CDATA[A <b>new version</b> of $APP_NAME$ is available!  <a href="url:update-download">Download and install now</a> or <a href="url:update-details">visit our site for details</a>.]]>
+		</const>		
+		<const name="S_InfoBar_NewVersionReadMe">
+			<![CDATA[A <b>new version</b> of $APP_NAME$ is available!  <a href="url:update-details">Visit our site for details</a>.]]>
+		</const>		
+		<const name="S_InfoBar_FindPeople">
+			<![CDATA[Looking for people to follow?  Select Tools > Search > <B>Find People to Follow</B>.]]>
+		</const>
+		<const name="S_InfoBarFeedAutoDiscovered">
+			<![CDATA[When a web page has a feed, you can subscribe to it by clicking the <b>orange icon</b> at the far right of $APP_NAME$'s address bar.]]>
+		</const>
+		<const name="S_InfoBarUpgradeToV4">
+			<![CDATA[Because you purchased $APP_NAME$ in the past, you qualify for a discount on this version.  <a href="url:upgrade">Upgrade now</a>.]]>
+		</const>
+
+		<const name="S_PurchaseCaption" value="Purchase $APP_NAME$ Pro"/>
+		<const name="S_UpgradeCaption" value="Upgrade to $APP_NAME$ Pro"/>
+
+		<const name="S_UpdateFeed" value="&amp;Update Feed"/>
+		<const name="S_UpdateSharedItems" value="&amp;Update Shared Articles"/>
+		<const name="S_UpdateAll" value="Update All"/>
+		<!-- tabbed browsing -->
+		<const name="S_BrowserEmptyTab" value="New Tab"/>
+		<const name="S_BrowserLoadingTab" value="Loading..."/>
+		<const name="S_MnuAddToFavorites" value="Add to Favorites"/>
+		<const name="S_MnuOrganizeFavorites" value="Organize Favorites"/>
+		<const name="S_CurrentPage" value="Current Page"/>
+		<!-- day names - used by news item date grouping and newspaper date filter -->
+		<const name="S_Today" value="Today"/>
+		<const name="S_Yesterday" value="Yesterday"/>
+		<const name="S_ThisWeek" value="This Week"/>
+		<const name="S_LastWeek" value="Last Week"/>
+		<const name="S_ThisMonth" value="This Month"/>
+		<const name="S_LastMonth" value="Last Month"/>
+		<const name="S_Anytime" value="Anytime"/>
+		<const name="S_Older" value="Older"/>
+		<const name="S_Sunday" value="Sunday"/>
+		<const name="S_Monday" value="Monday"/>
+		<const name="S_Tuesday" value="Tuesday"/>
+		<const name="S_Wednesday" value="Wednesday"/>
+		<const name="S_Thursday" value="Thursday"/>
+		<const name="S_Friday" value="Friday"/>
+		<const name="S_Saturday" value="Saturday"/>
+		<const name="S_Future" value="Future"/>
+		<const name="S_AllNews" value="All Articles"/>
+		<const name="S_UnreadNews" value="Unread"/>
+		<const name="S_FlaggedNews" value="Starred"/>
+		<const name="S_UnreadOrFlaggedNews" value="Unread or Starred"/>
+		<const name="S_TodaysNews" value="Today"/>
+		<const name="S_Last12HrsNews" value="Last 12 Hours"/>
+		<const name="S_Last24HrsNews" value="Last 24 Hours"/>
+		<const name="S_Last48HrsNews" value="Last 48 Hours"/>
+		<const name="S_Last5DaysNews" value="Last 5 Days"/>
+		<const name="S_YesterdaysNews" value="Yesterday"/>
+		<const name="S_ThisWeeksNews" value="This Week"/>
+		<const name="S_LastWeeksNews" value="Last Week"/>
+		<const name="S_ThisMonthsNews" value="This Month"/>
+		<const name="S_LastMonthsNews" value="Last Month"/>
+		<!-- newspaper date/time labels - %s is the date, ex: "Received Today" -->
+		<const name="S_NewsRcvdDate" value="Received %s"/>
+		<const name="S_NewsPubDate" value="Published %s"/>
+		<const name="S_NewsGenericDate" value="%s"/>
+		<!-- time intervals when setting update frequency -->
+		<const name="S_Minutes" value="Minutes"/>
+		<const name="S_Hours" value="Hours"/>
+		<const name="S_Days" value="Days"/>
+		<!-- message dialog captions -->
+		<const name="S_Confirmation" value="Confirmation"/>
+		<const name="S_Warning" value="Warning"/>
+		<const name="S_Error" value="Error"/>
+		<const name="S_Information" value="Information"/>
+		<const name="S_Note" value="Note"/>
+		<!-- buttons -->
+		<const name="S_BtnOK" value="OK"/>
+		<const name="S_BtnCancel" value="Cancel"/>
+		<const name="S_BtnClose" value="Close"/>
+		<const name="S_BtnNext" value="&amp;Next &gt;"/>
+		<const name="S_BtnBack" value="&lt; &amp;Back"/>
+		<const name="S_BtnFinish" value="&amp;Finish"/>
+		<const name="S_BtnStop" value="Stop"/>
+		<const name="S_BtnYes" value="&amp;Yes"/>
+		<const name="S_BtnNo" value="&amp;No"/>
+		<const name="S_BtnEdit" value="&amp;Edit"/>
+		<const name="S_BtnRemove" value="&amp;Remove"/>
+		<const name="S_BtnAdd" value="&amp;Add"/>
+		<const name="S_BtnShowDetails" value="Details &gt;&gt;"/>
+		<const name="S_BtnHideDetails" value="&lt;&lt; Details"/>
+		<const name="S_BtnNewFolder" value="New Folder"/>
+		<const name="S_BtnSkip" value="Skip"/>
+		<const name="S_BtnChange" value="Change"/>
+		<const name="S_BtnIgnore" value="Ignore"/>
+		<const name="S_BtnRetry" value="Retry"/>
+		<const name="S_BtnAbort" value="Abort"/>
+		<!-- remove channel - actFeedRemove -->
+		<const name="S_RemoveFeed" value="Unsubscribe"/>
+		<const name="S_RemoveWatch" value="Delete Watch"/>
+		<const name="S_RemoveNewsBin" value="Delete Clippings Folder"/>
+		<!-- channel properties - actFeedProperties -->
+		<const name="S_PropertiesFeed" value="Feed &amp;Properties"/>
+		<const name="S_PropertiesWatch" value="Watch &amp;Properties"/>
+		<const name="S_PropertiesNewsBin" value="Clippings Folder &amp;Properties"/>
+		<!-- status bar messages -->
+		<const name="S_StatusHttpFailed" value="Failed to connect to %s"/>
+		<const name="S_StatusHttpAuthFailed" value="Failed to authenticate connection to %s"/>
+		<const name="S_StatusHttpConnect" value="Connecting..."/>
+		<const name="S_StatusHttpConnectionTestFailed" value="Connection test failed!"/>
+		<const name="S_StatusHttpConnectionTestPassed" value="Connection test passed!"/>
+		<const name="S_StatusHttpDownload" value="Downloading..."/>
+		<const name="S_StatusCancelling" value="Cancelling..."/>		
+
+		<const name="S_StatusPopupKilled" value="Popups were blocked on this page.  Press &quot;Ctrl&quot; when clicking to allow popups."/>
+		<const name="S_StatusAutoDiscoveryCount" value="%d auto-discovered feeds"/>
+		<const name="S_StatusNumItemsDisplayed" value="%d articles displayed"/>
+		<const name="S_StatusNumItemsFiltered" value="(%d articles hidden by filter)"/>
+		<const name="S_StatusFeedUpdatedPlural" value="%s has %d new articles"/>
+		<const name="S_StatusFeedUpdatedSingular" value="%s has %d new article"/>
+		<const name="S_StatusCleaningFeed" value="Cleaning %s..."/>
+		<const name="S_StatusBackupDB" value="Creating data backup..."/>
+		<const name="S_StatusProcessing" value="Thinking..."/>
+		<const name="S_StatusLoading" value="Loading..."/>
+		<const name="S_StatusLoadingPopTopics" value="Loading popular topics..."/>
+		<const name="S_StatusConvertingFeedOrFolder" value="Converting %s..."/>
+		<const name="S_StatusDeletingFeedOrFolder" value="Deleting %s..."/>
+		<const name="S_StatusSynchingFeedOrFolder" value="Synchronizing %s..."/>
+		<const name="S_StatusUnsynchingFeedOrFolder" value="Unsynchronizing %s..."/>
+		<const name="S_StatusSaving" value="Saving..."/>
+		<const name="S_StatusUpgradingFeeds" value="Upgrading subscriptions..."/>
+		<const name="S_StatusScanningFeeds" value="Checking feeds for errors..."/>
+		<const name="S_VerifyingFeedDB" value="Verifying feed database..."/>
+		<const name="S_VerifyingTagDB" value="Verifying tag database..."/>
+		<const name="S_StatusNoSubscriptions" value="You aren't subscribed to any feeds"/>
+		<const name="S_StatusSearching" value="Searching..."/>
+		<const name="S_StatusSynchronizing" value="Synchronizing..."/>
+		<const name="S_StatusReSynchronizing" value="Resynchronizing...this may take a minute..."/>
+		<const name="S_StatusUpdateNumNewItems" value="%d new articles downloaded"/>
+		<const name="S_StatusImportingSubs" value="Importing subscriptions..."/>
+		<const name="S_StatusRetrievingExternalSubs" value="Retrieving subscriptions..."/>
+		<const name="S_StatusDeletingSubs" value="Deleting subscriptions..."/>
+		<const name="S_StatusMergingSubs" value="Merging subscriptions..."/>
+		<const name="S_StatusAddingSubs" value="Adding subscriptions..."/>
+		<const name="S_StatusStep" value="Step %d of %d"/>
+		<const name="S_StatusAllFeedsInView" value="All %d feeds showing"/>
+		<const name="S_StatusNumFeedsInView" value="%d of %d feeds showing"/>		
+		<const name="S_StatusNumFeedsInKeywordView" value="%d feeds matching &quot;%s&quot;"/>
+		<const name="S_StatusItemAlreadyExistsInNewsBin" value="Article has already been clipped"/>
+		<const name="S_StatusCantClipLocalContent" value="Local content can't be added to $APP_SYNC_PLATFORM$"/>
+		<const name="S_StatusMaxSearchItems" value="Your search matched the maximum of %s articles."/>
+		<const name="S_StatusDeactivating" value="Deactivating..."/>
+		<const name="S_StatusValidatingSerialNumber" value="Validating serial number..."/>
+		<const name="S_StatusConvertingToGReader"	value="Converting to $S_GoogleReader$..."/>
+		<const name="S_StatusRetrievingRecommendations" value="Retrieving recommendations..."/>
+		<const name="S_StatusAutoPurging" value="Purging older articles..."/>
+		<const name="S_StatusErrTranslateFailed" value="Article either could not be translated or is already in your language"/>
+		<const name="S_StatusErrAlreadyTranslated" value="This article is already translated"/>
+		<const name="S_StatusErrFailed" value="Failed"/>
+		<const name="S_StatusCantClipUnlinkedPosts" value="Articles with empty links can't be added to $APP_SYNC_PLATFORM$"/>
+		<const name="S_StatusSharedPost" value="Article has been shared."/>
+		<const name="S_StatusUnsharedPost" value="Article has been unshared."/>
+		<const name="S_StatusNumMatches" value="%d matches found"/>
+		<const name="S_StatusNoMatches" value="No matches found"/>
+		<const name="S_StatusPageNum" value="Page %d of %d"/>
+		<const name="S_StatusPanicProgress" value="Scanning %s..."/>
+		<const name="S_StatusChangeCache" value="Changing cache folder..."/>
+		<const name="S_StatusBackupCache" value="Backing up cache folder..."/>
+		<const name="S_StatusCompactCache" value="Compacting database (this may take a minute)..."/>
+		<const name="S_StatusRebuildIndexes" value="Rebuilding indexes..."/>
+		<const name="S_StatusStepOf" value="Step %d of %d"/>
+		<const name="S_StatusImportSuccess" value="Import successful"/>
+		<const name="S_StatusShortUrlLookupStarted" value="Looking up long URL..."/>
+		<const name="S_StatusShortUrlLookupSuccess" value="%s"/>
+		<const name="S_StatusShortUrlLookupFailed" value="Failed to resolve short URL"/>
+		<const name="S_StatusBuildingFTS" value="Creating search database (this may take a minute)..."/>
+		<!-- used on fAddFeedDlg to show # of feeds user is adding -->
+		<const name="S_StatusNumSelected" value="%d selected"/>
+		<const name="S_StatusImportingFeedOrFolder" value="Importing %s..."/>
+		<!-- status for secure lock icon -->
+		<const name="S_StatusLockIconUnsecure" value=""/>
+		<const name="S_StatusLockIconMixed" value="Mixed Security"/>
+		<const name="S_StatusLockIconUnknownBits" value="Unknown Security"/>
+		<const name="S_StatusLockIcon40Bit" value="40 Bit Security"/>
+		<const name="S_StatusLockIcon56Bit" value="56 Bit Security"/>
+		<const name="S_StatusLockIconFortezza" value="Fortezza Security"/>
+		<const name="S_StatusLockIcon128Bit" value="128 Bit Security"/>
+		<!-- status for scheduler tasks -->
+		<const name="S_StatusTask_CheckSyncLogin" value="Checking login..."/>
+		<const name="S_StatusTask_SyncStatesGR" value="Synchronizing states..."/>
+		<const name="S_StatusTask_CheckForSubChangesGR" value="Synchronizing subscriptions..."/>
+		<const name="S_StatusTask_UpdateStarredGR" value="Synchronizing starred articles..."/>
+		<const name="S_StatusTask_UpdateSharedItemsGR" value="Synchronizing shared articles..."/>
+		<const name="S_StatusTask_UpdateFriendsSharedItemsGR" value="Synchronizing followed shared articles..."/>
+		<const name="S_StatusTask_UpdateFriendList" value="Synchronizing followers..."/>
+		<const name="S_StatusTask_GetUpdatedPostsGR" value="Synchronizing articles..."/>
+		<const name="S_StatusTask_UpdateSynchedTagsGR" value="Synchronizing tags..."/>
+		<const name="S_StatusTask_UpdateFeeds" value="Updating feeds..."/>
+		<const name="S_StatusTask_ApplyingPanicFilterGR" value="Marking feeds read..."/>
+		<!-- used by fPanicBtnDlg -->
+		<const name="S_Panic_MarkReadAll" value="all articles"/>
+		<const name="S_Panic_MarkReadBefore12Hours" value="all articles more than 12 hours old"/>
+		<const name="S_Panic_MarkReadBefore24Hours" value="all articles more than 24 hours old"/>
+		<const name="S_Panic_MarkReadBefore48Hours" value="all articles more than 48 hours old"/>
+		<const name="S_Panic_MarkReadBefore5Days" value="all articles more than 5 days old"/>
+		<const name="S_PanicCaption" value="You have %s unread articles."/>
+		<const name="S_PanicCaptionTimed" value="You have %s unread articles. That's a lot to read!"/>
+		<!-- used by fPanicBtnDlgGR -->
+		<const name="S_GRPanicCaption" value="You have over %s unread articles in $S_GoogleReader$"/>
+		<!-- used by fImportDlg -->
+		<const name="S_ImpSrcGoogleReader" value="$S_GoogleReader$"/>
+		<const name="S_ImpSrcBloglines" value="Bloglines"/>
+		<const name="S_ImpSrcRssBandit" value="RSS Bandit"/>
+		<const name="S_ImpSrcFeedAPI" value="Windows Common Feed List"/>
+		<const name="S_ImpSrcOpml" value="OPML file"/>
+		<const name="S_ImportPrivateFeedCaption" value="Private Feeds"/>
+		<const name="S_ImportPrivateFeedMessage">
+			<![CDATA[These feeds are <B>private</B> or <B>secure</B> and might be skipped during the import.  Continue importing anyway?]]>
+		</const>
+		<!-- used by fFileErrDlg-->
+		<const name="S_HtmlErrorSavingFile">
+			<![CDATA[<b><font color="clRed">Error saving file:</font></b> %s<br><br><b>File:</b> %s<br><b>Folder:</b> %s<br><br>%s]]>
+		</const>
+		<const name="S_FileErr_Unknown" value="Click Retry to try again, or Ignore to continue without saving this file."/>
+		<const name="S_FileErr_AccessDenied" value="Please verify that you have access to this folder and that the drive is still available."/>
+		<const name="S_FileErr_FileInUse" value="Please verify that this file/folder isn't locked by another application."/>
+		<const name="S_FileErr_PathNotFound" value="Please verify that this folder exists and that the drive is still available."/>
+		<const name="S_FileErr_LowDiskSpace" value="Please free up space on this drive, then click Retry."/>
+		<const name="S_FileErr_LowMemory" value="Please close any non-essential applications, then click Retry."/>		
+		<const name="S_HtmlHttpErr_NoConnectionChoice">
+			<![CDATA[<b>$APP_NAME$ was unable to connect to the Internet.</b><BR><BR>If you have an active connection, then your <B>firewall</B> may be blocking $APP_NAME$.<BR><BR>What would you like to do?<BR><UL><LI><a href="test">Test my connection (recommended)</a><LI><a href="offline">Work offline for now</a></UL>]]>
+		</const>
+		<const name="S_HtmlHttpErr_NoConnection">
+			<![CDATA[<b>$APP_NAME$ was unable to connect to the Internet.</b><BR><BR>If you have an active connection, then your <B>firewall</B> may be blocking $APP_NAME$, so verify that your firewall permits $APP_NAME$ to connect.<BR><BR>If you're connecting through a <B>proxy server</B>, make sure that $APP_NAME$ knows your <A href="opt:proxy">proxy settings</A>.]]>
+		</const>
+		<const name="S_HtmlHttpErr_ProxyAuth">
+			<![CDATA[$APP_NAME$ was unable to connect to the Internet due to a <b>proxy server</b> error, which probably means that your proxy settings are incorrect.<BR><BR><a href="opt:proxy">Click here</a> to change your proxy settings.]]>
+		</const>
+		<const name="S_HtmlHttpErr_ExpectationFailed">
+			<![CDATA[$APP_NAME$ was able to connect to the Internet, but the server failed to return the expected result.<br><br>This may indicate a problem with your <a href="opt:proxy">proxy settings</a>.]]>
+		</const>
+		<const name="S_HtmlHttpErr_ServiceUnavail">
+			<![CDATA[We're sorry, but $APP_NG_VERSION$'s <B>synchronization</B> service appears to be unavailable.  This is a problem on our end which we'll correct as soon as we can.]]>
+		</const>
+		<const name="S_HtmlHttpErr_ServerError">
+			<![CDATA[$APP_NAME$ was unable to connect to $APP_NG_VERSION$'s synchronization service.]]>
+		</const>
+		<const name="S_HtmlHttpErr_Denied">
+			<![CDATA[$APP_NAME$ was <B>unable to login</B> to $APP_NG_VERSION$.  Please <a href="opt:login">click here</a> to verify that your login is correct.]]>
+		</const>
+		<const name="S_HttpTest_ExtUrl" value="Connect to external site"/>
+		<const name="S_HttpTest_GoogleLogin" value="Check Google login"/>
+		<!-- news item states -->
+		<const name="S_Read" value="Read"/>
+		<const name="S_Unread" value="Unread"/>
+		<const name="S_Flagged" value="Starred"/>
+		<const name="S_Unflagged" value="Not Starred"/>
+		<const name="S_Enclosure" value="Enclosure"/>
+		<const name="S_NoEnclosure" value="No Enclosure"/>
+		<!-- feed hint -->
+		<const name="S_FeedHintLastPostDate" value="Last post: %s"/>
+		<!-- content filters -->
+		<const name="S_HtmlNumFeedsWithContentFilter">
+			<![CDATA[%d feed(s) use this filter (<a href="change">click to change</a>)]]>
+		</const>		
+		<const name="S_HtmlAssignContentFilterToFeeds">
+			<![CDATA[Use content filter "%s" on <B>new articles</B> received in the feeds checkmarked below.]]>
+		</const>		
+		<!-- news article list and list view columns -->
+		<const name="S_ColTitle" value="Title"/>
+		<const name="S_ColRcvdDate" value="Received"/>
+		<const name="S_ColPubDate" value="Published"/>
+		<const name="S_ColGenericDate" value="Date"/>
+		<const name="S_ColModDate" value="Modified"/>
+		<const name="S_ColDescription" value="Description"/>
+		<!-- taglist columns -->
+		<const name="S_ColTagName" value="Tag"/>
+		<const name="S_ColTagCount" value="Count"/>
+		<const name="S_ColTagPublic" value="Public"/>
+		<!-- also used on fKeyboardShortcutsDlg -->
+		<const name="S_ColLink" value="Link"/>
+		<const name="S_ColRead" value="Read"/>
+		<const name="S_ColAuthor" value="Author"/>
+		<const name="S_ColFlagged" value="Starred"/>
+		<const name="S_ColSource" value="Source"/>
+		<const name="S_ColCategory" value="Category"/>
+		<const name="S_ColEnclosure" value="Enclosure"/>
+		<const name="S_ColLastPostDt" value="Last Post"/>
+		<const name="S_ColRssFile" value="Feed"/>
+		<const name="S_ColShortcut" value="Shortcut"/>
+		<!-- filter list -->
+		<const name="S_ColFilterName" value="Filter Name"/>
+		<const name="S_ColFilterCount" value="# Feeds"/>
+		<!-- fBlogThisAppsDlg -->
+		<const name="S_ColAppName" value="Name"/>
+		<const name="S_ColAppCmdLine" value="Command Line"/>
+		<const name="S_ColAppDefault" value="Default"/>
+		<!-- fOptionsDlg (sounds) -->
+		<const name="S_SndWatchNotify" value="Article added to watch"/>
+		<const name="S_SndNewsBinNotify" value="Article shared"/>
+		<const name="S_SndAutoDiscovery" value="Feed discovered in current web page"/>
+		<const name="S_SndDesktopAlert" value="Desktop alert"/>
+		<const name="S_SndPrefetchComplete" value="Prefetch complete"/>
+		<!-- updating -->
+		<const name="S_UpdateFolder" value="Update F&amp;older"/>
+		<const name="S_CancelUpdate" value="Cancel Update"/>
+		<!-- MSXML error detail -->
+		<const name="S_XmlErrDetailLine" value="Line %d, Col %d: %s"/>
+		<!-- login dialog for secure feeds -->
+		<const name="S_SecureFeedLoginMsg">
+			<![CDATA[<b>%s</b><font size="12"><br></font>This feed requires your name and password.]]>
+		</const>
+		<const name="S_NewSecureFeedLoginMsg">
+			<![CDATA[<b>Secure Feed</b><font size="12"><br></font>This feed requires your name and password.]]>
+		</const>
+		<const name="S_SecureTwitterFeedLoginMsg">
+			<![CDATA[<b>%s</b><font size="12"><br></font>Twitter is asking for your name and password.]]>
+		</const>
+		<const name="S_NewSecureTwitterFeedLoginMsg">
+			<![CDATA[<b>Secure Feed</b><font size="12"><br></font>Twitter is asking for your name and password.]]>
+		</const>
+		<const name="S_EditSecureFeedLoginMsg">
+			<![CDATA[<b>%s</b><font size="12"><br></font>Enter this feed's user name and password.]]>
+		</const>
+		<const name="S_EditSecureFeedFailedLoginMsg">
+			<![CDATA[<b>%s</b><font size="12"><br></font>The login for this feed is incorrect.]]>
+		</const>
+		<const name="S_ServiceLoginUserNameAndPassword">
+			<![CDATA[<b>%s</b><font size="12"><br></font>Enter your %s user name and password.]]>
+		</const>
+		<const name="S_ServiceLoginUserName">
+			<![CDATA[<b>%s</b><font size="12"><br></font>Enter your %s user name.]]>
+		</const>
+		<const name="S_DomainLoginMsg">
+			<![CDATA[<b>%s</b><font size="12"><br></font>Enter your user name and password for the domain %s.]]>
+		</const>
+		<const name="S_ClearStoredItems" value="[ Clear ]"/>
+		<const name="S_Clear" value="Clear"/>
+		<const name="S_UseDefaultNewspaper" value="(use default style)"/>
+		<const name="S_KeywordSearchFor" value="Keyword Search for &quot;%s&quot;"/>
+		<!-- toolbar customization menu -->
+		<const name="S_TBar_AddRemoveButtons" value="Add/Remove Buttons"/>
+		<const name="S_TBar_MoreButtons" value="Customize"/>
+		<!-- titles for watch/news bin newspapers -->
+		<const name="S_Watches" value="Watches"/>
+		<const name="S_NewsBins" value="Clippings Folders"/>
+		<const name="S_AllNewsBins" value="All Clippings"/>
+		<const name="S_CreateNewsBin" value="Create clippings folder..."/>
+		<!-- browser zoom -->
+		<const name="S_ZoomIn" value="Zoom In"/>
+		<const name="S_ZoomOut" value="Zoom Out"/>
+		<!-- auto-browse -->
+		<const name="S_AutoBrowseNever" value="Never"/>
+		<const name="S_AutoBrowseEmptyDesc" value="When description is empty"/>
+		<const name="S_AutoBrowseAlways" value="Always"/>
+		<!-- cleanup wizard location -->
+		<const name="S_CWizWhere_Everything" value="Everything"/>
+		<const name="S_CWizWhere_AllFolders" value="All folders"/>
+		<const name="S_CWizWhere_AllWatches" value="All watches"/>
+		<const name="S_CWizWhere_AllClippings" value="All clippings"/>
+		<const name="S_CWizWhere_SelFolders" value="Selected folders"/>
+		<!-- feed stats (feed properties dialog and Report.xsl) -->
+		<const name="S_StatLastPostDate" value="Last post"/>
+		<const name="S_StatLastHttpStatus" value="Status"/>
+
+		<const name="S_StatTotalPosts" value="Total articles"/>
+		<const name="S_StatUnreadPosts" value="Unread articles"/>
+		<const name="S_StatFlaggedPosts" value="Starred articles"/>
+		<const name="S_StatFeedVisits" value="Feed visits"/>
+		<const name="S_StatFeedVisitsExplicit" value="Feed clicks"/>
+
+		<const name="S_StatPostVisits" value="Article clicks"/>
+		<const name="S_StatPostVisitsEx" value="Article link clicks"/>
+		<const name="S_StatFollowedLinks" value="Followed links"/>
+		<const name="S_StatEnclosureVisits" value="Podcast clicks"/>
+		<const name="S_StatPostsAddedToNewsBins" value="Articles added to clippings"/>
+		<const name="S_StatPostsShared" value="Articles shared"/>
+		<const name="S_StatPostsAddedToWatches" value="Articles added to watches"/>
+		<const name="S_StatPostsEverFlagged" value="Articles ever starred"/>
+		<const name="S_StatPostsEverTagged" value="Articles ever tagged"/>
+		<const name="S_StatPostsEmailed" value="Articles emailed"/>
+		<const name="S_StatPostsEverLiked" value="Articles ever liked"/>
+		<const name="S_StatAttention" value="Attention"/>
+		<const name="S_FolderStats" value="This folder contains %s feeds, %s articles, %s unread articles and %s starred articles"/>
+		<const name="S_TotalStats" value="You have a total of %s folders, %s feeds, %s articles, %s unread articles, %s starred articles and %s tagged articles"/>
+		<const name="S_WatchStats" value="This watch contains %s articles"/>
+		<const name="S_NewsBinStats" value="This clippings folder contains %s articles"/>
+		<!-- subscription tree headers -->
+		<const name="S_HdrSubscriptions" value="Subscriptions"/>
+		<const name="S_HdrWatches" value="Watches"/>
+		<const name="S_HdrNewsBins" value="Clippings"/>
+		<const name="S_HdrTags" value="$S_MyTags$"/>
+		<const name="S_HdrSharedItems" value="$S_SharedItems$"/>
+		<const name="S_HdrFilteredItems" value="Watches"/>
+		<const name="S_HdrWatches" value="Watches"/>
+		<const name="S_HdrInfoNoUnreadFeeds" value="(no unread feeds)"/>
+		<const name="S_HdrInfoNoFlaggedFeeds" value="(no starred feeds)"/>
+		<const name="S_HdrInfoNoKeywordFeeds" value="(no matches found)"/>
+		<const name="S_HdrInfoNoTags" value="$S_NoTags$"/>
+		<!-- display names for dynamic filtered feeds -->
+		<const name="S_FilterName_Unread" value="Unread Articles"/>
+		<const name="S_FilterName_Flagged" value="Starred Articles"/>
+		<const name="S_FilterName_Today" value="Today's Articles"/>
+		<const name="S_FilterName_Yesterday" value="Yesterday's Articles"/>
+		<!-- newspaper shortcuts -->
+		<const name="S_NwspKeyNextPost" value="Next article"/>
+		<const name="S_NwspKeyNextPostEx" value="Next article (automatically move to next feed)"/>
+		<const name="S_NwspKeyPrevPost" value="Previous article"/>
+		<const name="S_NwspKeyNextPage" value="Next page"/>
+		<const name="S_NwspKeyPrevPage" value="Previous page"/>
+		<const name="S_NwspKeyShowPost" value="Show article"/>
+		<const name="S_NwspKeyViewLink" value="View article link"/>
+		<const name="S_NwspKeyToggleRead" value="Toggle read"/>
+		<const name="S_NwspKeyToggleFlag" value="Toggle star"/>
+		<const name="S_NwspKeySendTo" value="Show &quot;Send To&quot; menu"/>
+		<const name="S_NwspKeyClip" value="Clip article"/>
+		<const name="S_NwspKeyShare" value="Share article"/>
+		<const name="S_NwspKeyBrowseExternal" value="Open in external browser"/>
+		<const name="S_NwspKeyBrowseNewTab" value="Open in new browser tab"/>
+		<const name="S_NwspKeyTagItem" value="Tag article"/>
+		<const name="S_NwspKeyEmailItem" value="Email article"/>
+		<const name="S_NwspKeyToggleContentSize" value="Toggle content size"/>
+		<!-- used by newspapers -->
+		<const name="S_RptTitleAllSubscriptions" value="$S_HdrSubscriptions$"/>
+		<const name="S_RptTitleAllWatches" value="Watches"/>
+		<const name="S_RptTitleAllNewsBins" value="Clippings Folders"/>
+		<const name="S_RptTitleFolder" value="%s"/>
+		<const name="S_MemeRptTitle" value="Popular Topics"/>
+		<const name="S_PopularTopics_Me" value="Popular in My Subscriptions"/>
+		<const name="S_PopularTopics_Shared" value="Popular with People I Follow"/>
+		<const name="S_PopularTopics_Everyone" value="Popular in Everyone's Subscriptions"/>
+		<const name="S_DinosaurRptTitle" value="Dinosaurs"/>
+		<const name="S_DinosaurRptPageTitle">
+			<![CDATA[Dinosaurs: Feeds that haven't updated in <a href="fdaction:?action=changedinodays">%d</a> days]]>
+		</const>
+
+		<const name="S_AboutTabsTitle" value="You've opened a new tab in $APP_NAME$"/>
+		<const name="S_AboutTabsTipsHtml">
+			<![CDATA[<h2>Tabbed Browser Tips:</h2><ul><li>Press CTRL when clicking a link to open it in a new tab</li><li>Double-click a tab to close it</li><li>Click and drag a tab to move it</li><li>Right-click a tab for more options</li></ul><h2>Tabbed Browser Shortcuts:</h2><ul><li>New tab = <code>CTRL+T</code></li><li>Close tab = <code>CTRL+W</code></li><li>Close inactive tabs = <code>CTRL+ALT+W</code></li><li>Next tab = <code>CTRL+TAB</code></li><li>Previous tab = <code>SHIFT+CTRL+TAB</code></li></ul>]]>
+		</const>
+		
+		<const name="S_TopUrlRptTitle" value="Most Visited"/>
+		<const name="S_ClosedUrlRptTitle" value="Recently Closed"/>
+		
+		<const name="S_RecommendationsRptTitle" value="Recommendations"/>
+
+		<const name="S_FeedHistoryRptPageTitle" value="History of Auto-Discovered Feeds"/>
+		<const name="S_HttpErrorRptTitle" value="Errors"/>
+		<const name="S_HttpErrorRptPageTitle" value="Feeds with Errors"/>
+		<const name="S_FeedAttentionRptTitle" value="Attention Report"/>
+		<const name="S_FeedAttentionRptPageTitle" value="Feeds Ordered by Attention"/>
+		<const name="S_MarkAllFeedsRead" value="Mark feeds read"/>
+		<const name="S_MarkAllWatchesRead" value="Mark watches read"/>
+		<const name="S_MarkAllNewsBinsRead" value="Mark clippings folders read"/>
+		<const name="S_MarkFolderRead" value="Mark folder read"/>
+
+		<const name="S_MarkFeedRead" value="Mark feed read"/>
+		<const name="S_NewsHintAddToNewsBin" value="Add to clippings folder"/>
+		<const name="S_NewsHintShare" value="Add to shared articles"/>
+		<const name="S_NewsHintUnshare" value="Remove from shared articles"/>
+		<const name="S_NewsHintShareAnnotate" value="Share with note"/>
+		<const name="S_NewsHintOpenLink" value="Open link"/>
+		<const name="S_NewsHintOpenInNewTab" value="Open link in new tab"/>
+		<const name="S_NewsHintEnclosure" value="Download enclosure"/>
+		<const name="S_NewsHintComments" value="Comments"/>
+		<const name="S_NewsHintToggleRead" value="Mark this article read"/>
+		<const name="S_NewsHintToggleFlag" value="Star this article"/>
+		<const name="S_NewsHintMarkRead" value="Mark read"/>
+		<const name="S_NewsHintMarkGroupRead" value="Mark group read"/>
+		<const name="S_NewsHintMarkUnread" value="Mark unread"/>
+		<const name="S_NewsHintFeedOptions" value="Feed options"/>
+		<const name="S_NewsHintDeletePost" value="Delete"/>
+		<const name="S_NewsHintDeleteHistory" value="Delete"/>
+		<const name="S_NewsHintEmail" value="Email this article"/>
+		<const name="S_NewsHintPostToDelicious" value="Post to del.icio.us"/>
+
+		<const name="S_NewsHintTechnoratiLinks" value="Technorati Links"/>
+		<const name="S_NewsHintGotoFeed" value="Show this feed"/>
+		<const name="S_NewsHintGotoPost" value="Show this article"/>
+		<const name="S_NewsHintGotoFeedLink" value="Feed home page"/>
+		<const name="S_NewsHintGotoPostLink" value="Open link"/>
+		<const name="S_NewsHintUnsubscribe" value="Unsubscribe"/>
+		<const name="S_NewsHintSubscribe" value="Subscribe"/>
+		<const name="S_NewsHintPreview" value="Preview"/>
+		<const name="S_NewsHintSubscribeCommentFeed" value="Subscribe to this article's comments"/>
+		<const name="S_NewsHintAlreadySubscribed" value="(Already subscribed)"/>
+		<const name="S_NewsHintSendTo" value="Send To"/>
+		<const name="S_NewsHintHideMeme" value="Hide this topic"/>
+
+		<const name="S_NewsHintProperties" value="Properties"/>
+		<const name="S_NewsHintStatistics" value="Statistics"/>
+		<const name="S_NewsHintBrowserHome" value="Browser Home"/>
+		<const name="S_NewsHintSubscriptionsHome" value="Subscriptions Home"/>
+		<const name="S_NewsLblOpenEnclosure" value="Open"/>
+
+		<const name="S_NewsLblDownloadEnclosure" value="Download"/>
+		<const name="S_NewsResetAttention" value="Reset attention rank"/>
+		<const name="S_NewsResetAttentionAll" value="Reset attention rank for all feeds"/>
+		<const name="S_NewsHdrFavoriteFeeds">
+			<![CDATA[Feeds I Pay the <a href="fdaction:?action=showleastattn" title="Change to Least Attention">Most Attention</a>]]>
+		</const>
+		<const name="S_NewsHdrLeastFavoriteFeeds">
+			<![CDATA[Feeds I Pay the <a href="fdaction:?action=showmostattn" title="Change to Most Attention">Least Attention</a>]]>
+		</const>
+		<const name="S_NewsHdrUnreadFeeds" value="Feeds With Unread Articles"/>
+		<const name="S_NewsHdrFlaggedFeeds" value="Feeds With Starred Articles"/>
+		<const name="S_NewsHdrTotal" value="Total"/>
+		<const name="S_NewsLblFeedTitle" value="Feed Title"/>
+		<const name="S_NewsHintMore" value="View entire article"/>
+		<const name="S_NewsLblExpand" value="[More]"/>
+		<const name="S_NewsLblCollapse" value="[Less]"/>
+		<const name="S_NewsHintExpand" value="Expand this article"/>
+		<const name="S_NewsHintCollapse" value="Collapse this article"/>
+		<const name="S_NewsHintPlayMedia" value="Play media"/>
+		<const name="S_NewsHintMapThis" value="Map This"/>
+		<const name="S_NewsLblCreateWatch" value="New watch..."/>
+		<const name="S_NewsLblCreateNewsBin" value="New clippings folder..."/>
+		<const name="S_NewsLblMore" value="[more]"/>
+		<const name="S_NewsLblThumbnails" value="Thumbnails"/>
+		<const name="S_NewsLblNextPage" value="Next page"/>
+		<const name="S_NewsLblPreviousPage" value="Previous page"/>
+		<const name="S_NewsLblPingFeed" value="update"/>
+		<const name="S_NewsHintNumSharedPosts" value="shared articles"/>
+		<const name="S_NewsHintSearchNewspaper" value="Search articles in this newspaper"/>
+		
+		<const name="S_NewsHintUpLevel" value="Up one level"/>
+		<const name="S_NewsLblContent" value="Content"/>
+		<const name="S_NewsLblShowFullPosts" value="Full Posts"/>
+		<const name="S_NewsLblShowExcerpts" value="Summaries"/>
+		<const name="S_NewsLblShowHeadlines" value="Headlines"/>
+		<const name="S_NewsLblFolderView" value="Folder View"/>
+		<const name="S_NewsLblFolderOverview" value="Subscriptions"/>
+		<const name="S_NewsLblFolderDetail" value="Articles"/>
+		<const name="S_NewsLblGroupBy" value="Group by"/>
+		<const name="S_NewsLblGroupByFeed" value="Feed"/>
+		<const name="S_NewsLblGroupByDate" value="Date"/>
+		<const name="S_NewsLblGroupByTitle" value="Title"/>
+		<const name="S_NewsLblGroupByNone" value="None"/>
+		<const name="S_NewsHintGroupByFeed" value="Group by Feed"/>
+		<const name="S_NewsHintGroupByDate" value="Group by Date"/>
+		<const name="S_NewsHintGroupByTitle" value="Group by Title"/>
+		<const name="S_NewsHintGroupByFolder" value="Group by Folder"/>
+		<const name="S_NewsHintGroupByNone" value="No Grouping"/>
+		<const name="S_NewsHintChooseIcons" value="Choose newspaper icons"/>
+		<const name="S_NewsHintTranslate" value="Translate"/>
+		<const name="S_NewsLblMatchingItems" value="matching articles"/>
+		<const name="S_NewsLblMarkPageRead" value="Mark page read"/>
+		<const name="S_NewsLblMarkPageReadGotoNext" value="Mark page read and goto next page"/>
+		<const name="S_NewsLblMarkAllPagesRead" value="Mark all pages read"/>
+		<const name="S_NewsLblAdvancedSearch" value="Advanced search"/>
+		<const name="S_NewsHintDateRange" value="Date Range"/>
+		<const name="S_NewsLblIncomingLinks" value="Who's linking here?"/>
+		<const name="S_NewsLblNoMemes" value="No popular topics were found in this date range.  If changing the date range doesn't show any topics, you may not be subscribed to enough feeds which link to the same articles."/>
+		<const name="S_NewsLblNoMemesShort" value="No popular topics were found.  You may not be subscribed to enough feeds which link to the same articles."/>
+		<const name="S_NewsLblFindFeeds" value="Find new feeds"/>
+		<const name="S_NewItemsRcvdNewHtml">
+			<![CDATA[<a href="fdaction:?action=newitemsrcvdreload"><img src="$IMAGEDIR$refresh.png" align="middle" border="0" style="margin-right:8px" /></a> New articles have been received which aren't shown in this newspaper (<a href="fdaction:?action=newitemsrcvdreload" title="Reload newspaper to show new articles">reload</a> or <a href="fdaction:?action=newitemsrcvdhide" title="Dismiss this message">ignore</a>).]]>
+		</const>
+		<const name="S_NewsHintMoreMenu" value="More actions"/>
+		<const name="S_NewsHintShareMenu" value="Sharing"/>
+		<const name="S_RptTitleTags" value="$S_MyTags$"/>
+		<const name="S_NewsHintEditTags" value="Edit tags"/>
+		<const name="S_NewsHintTagMenu" value="Tagging"/>
+		<const name="S_NewsHintShowTag" value="Show articles with this tag"/>
+		<const name="S_TagNewspaperTitle" value="Articles tagged &quot;%s&quot;"/>
+		<const name="S_NewsLblMyTags" value="$S_MyTags$"/>
+		<const name="S_NewsLblManageTags" value="Manage Tags"/>
+		<const name="S_NewsLblNoTags" value="You haven't tagged anything yet.  To tag an article, click the tag icon under its headline in a $APP_NAME$ newspaper."/>
+
+		<const name="S_NewsHintShowCategory" value="Show all articles in this category"/>
+		<const name="S_CategoryNewspaperTitle" value="All articles in category &quot;%s&quot;"/>
+		<const name="S_NewsLblCategories" value="Categories"/>
+		
+		<const name="S_StyleRequiresIE8" value="This newspaper style requires Internet Explorer 8 or later."/>
+		<const name="S_StyleRequiresIE9" value="This newspaper style requires Internet Explorer 9 or later."/>
+		
+		<const name="S_FindPeopleNoResults" value="No matching people were found."/>
+		<const name="S_FindPeopleRptTitle" value="Find People to Follow"/>
+		<const name="S_FollowedPeopleRptTitle" value="People I Follow"/>
+		<const name="S_FindMorePeople" value="Find More"/>
+		
+		<const name="S_UserFollow" value="Follow"/>
+		<const name="S_UserUnfollow" value="Unfollow"/>
+		<const name="S_UserPreview" value="Preview"/>
+		<const name="S_UserViewProfile" value="View Profile"/>
+		<const name="S_UserFollowHint" value="Follow this user"/>
+		<const name="S_UserUnfollowHint" value="Stop following this user"/>
+		<const name="S_UserPreviewHint" value="Preview this user's shared articles"/>
+		<const name="S_UserViewProfileHint" value="View this user's profile"/>
+		<const name="S_CurrentUserDisplayName" value="Me"/>
+		
+		<!-- "more actions" popup menu -->
+		<const name="S_MoreActions_Browse" value="Open in External Browser"/>
+		<const name="S_MoreActions_CommentHtmlUrl" value="Open Comments"/>
+		<const name="S_MoreActions_CommentXmlUrl" value="Subscribe to Comments"/>
+		<const name="S_MoreActions_Translate" value="Translate"/>
+		<const name="S_MoreActions_Like" value="Like"/>
+		<const name="S_MoreActions_Delete" value="Delete"/>
+		<const name="S_MoreActions_Clip" value="Add to Clippings"/>
+		
+		<!-- stream -->
+		<const name="S_Stream_NwspTitle" value="My Stream"/>
+		<const name="S_Stream_Options" value="Configure Stream..."/>
+		<const name="S_Stream_MarkRead" value="Mark Stream Read"/>
+		<const name="S_Stream_DockHint" value="Toggle docking"/>
+		<const name="S_Stream_NoPosts" value="Your stream is empty."/>
+		<const name="S_Stream_NoFeeds" value="No feeds have been added to your stream.  Click &quot;My Stream&quot; above and select &quot;Configure Stream&quot; to add feeds to your stream."/>
+		
+		<const name="S_WhatsNewTitle" value="Thanks for Upgrading!"/>
+</constants>
+</language>

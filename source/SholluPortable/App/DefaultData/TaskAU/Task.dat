@@ -1,0 +1,12 @@
+; Task Scheduler Format For Shollu v3.05 and Up
+; Format : Nama|Type|Freq|Time|DayOgWeek|Date|Month|Message
+; Type : 1=info 2=Error 3=Warning 4=Question 5=Command 6=Shutdown 7=Hibernate 8=MovingText 9=Multimedia
+; Freq : 1=Daily 2=Weekly 3=Monthly 4=OnlyOnce 5=onStartProgram
+; Time : HH:mm:ss ( Hour:Minutes:Second )
+; DayOfWeek : 1=Ahad(Sunday) 2=Senin(MOnday) ...etc
+
+Sample 2|1|1|22:16:17|-1|0|0|Menjelang tidur berdoa dulu Bismika Allahumma amuutu wa ahyaa
+Sample 3|3|2|10:10:10|5|0|0|Sample message with Warning icon
+Sample 4|3|2|00:23:30|3|0|0|Hari rabu pagi ..... sudah jam 00:23:30
+Sample 5|8|1|10:25:56|-1|0|0|This sample moving text ... silahkan edit melalui Pesan Tambahan
+Bismillah|9|5|00:00:00|-1|0|1|C:\Program Files\Shollu3\Basmallah.mp3

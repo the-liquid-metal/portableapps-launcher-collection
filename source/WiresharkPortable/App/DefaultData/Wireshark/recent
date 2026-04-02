@@ -1,0 +1,8 @@
+# Recent settings file for Wireshark 2.2.2.
+#
+# This file is regenerated each time Wireshark is quit
+# and when changing configuration profile.
+# So be careful, if you want to make manual changes here.
+
+# Last directory navigated to in File Open dialog.
+gui.fileopen_remembered_dir: CHANGEONFIRSTRUN

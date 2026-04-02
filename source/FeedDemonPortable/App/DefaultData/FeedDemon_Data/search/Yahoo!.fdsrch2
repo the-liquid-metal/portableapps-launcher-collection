@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?> 
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+    <ShortName>Yahoo!</ShortName> 
+    <Url type="text/html" template="http://search.yahoo.com/search?p={searchTerms}" />
+	 <!-- <Url type="application/rss+xml" template="http://api.search.yahoo.com/WebSearchService/rss/webSearch.xml?appid=yahoosearchwebrss&amp;query={searchTerms}" /> -->
+</OpenSearchDescription>

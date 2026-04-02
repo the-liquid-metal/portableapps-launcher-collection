@@ -1,0 +1,63 @@
+﻿<shortcuts version="3.0">
+  <action name="actFileNewFeed" shortcut="Ctrl+N"/>
+  <action name="actFeedHome" shortcut="Ctrl+Alt+Home"/>
+  <action name="actNewsMarkRead" shortcut="Ctrl+Q"/>
+  <action name="actViewHideReadItems" shortcut="Shift+Ctrl+H"/>
+  <action name="actFeedUpdate" shortcut="F5"/>
+  <action name="actFolderUpdate" shortcut="Shift+F5"/>
+  <action name="actFeedRemoveAllMessages" shortcut="Shift+Ctrl+Del"/>
+  <action name="actFeedMarkAsRead" shortcut="Shift+Ctrl+A"/>
+  <action name="actFolderUpdateAll" shortcut="Shift+Ctrl+F5"/>
+  <action name="actFolderMarkAllAsRead" shortcut="Ctrl+R"/>
+  <action name="actViewFeedBar" shortcut="Ctrl+F11"/>
+  <action name="actFolderMarkAllFoldersAsRead" shortcut="Shift+Ctrl+R"/>
+  <action name="actViewNextUnreadNewsItem" shortcut="Ctrl+Space"/>
+  <action name="actFileNewFolder" shortcut="Shift+Ctrl+N"/>
+  <action name="actBrowseCloseTab" shortcut="Ctrl+W"/>
+  <action name="actBrowseNextTab" shortcut="Ctrl+Tab"/>
+  <action name="actBrowsePreviousTab" shortcut="Shift+Ctrl+Tab"/>
+  <action name="actBrowseNewTab" shortcut="Ctrl+T"/>
+  <action name="actBrowseCloseInactive" shortcut="Ctrl+Alt+W"/>
+  <action name="actOptionsShowOptions" shortcut="F8"/>
+  <action name="actHelpOnline" shortcut="F1"/>
+  <action name="actNewsSendEMail" shortcut="Shift+Ctrl+E"/>
+  <action name="actViewNextFeed" shortcut="Ctrl+J"/>
+  <action name="actViewNextUnreadFeed" shortcut="Shift+Ctrl+J"/>
+  <action name="actOptionsKeyboardShortcuts" shortcut="Ctrl+K"/>
+  <action name="actNewsBlogThisDefault" shortcut="Shift+Ctrl+B"/>
+  <action name="actFocusAddressBar" shortcut="Alt+D"/>
+  <action name="actFocusBrowser" shortcut="Ctrl+B"/>
+  <action name="actBrowseShowFavorites" shortcut="Ctrl+I"/>
+  <action name="actBrowseHome" shortcut="Alt+Home"/>
+  <action name="actViewMySubscriptions" shortcut="Shift+Alt+Home"/>
+  <action name="actViewNextFolder" shortcut="Ctrl+G"/>
+  <action name="actViewPreviousFolder" shortcut="Shift+Ctrl+G"/>
+  <action name="actViewNewsItems" shortcut="F11"/>
+  <action name="actSearchSubscriptions" shortcut="Ctrl+F3"/>
+  <action name="actNewspaperMarkPageRead" shortcut="Ctrl+M"/>
+  <action name="actNewspaperMarkAllPagesRead" shortcut="Shift+Ctrl+M"/>
+  <action name="actNewspaperMarkPageReadAndGotoNext" shortcut="Ctrl+D"/>
+  <action name="actNewspaperSelectFilter" shortcut="Shift+Ctrl+F"/>
+  <action name="actNewspaperSelectStyle" shortcut="Shift+Ctrl+S"/>
+  <action name="actInlineSearchFindNext" shortcut="F3"/>
+  <action name="actInlineSearchFindPrev" shortcut="Shift+F3"/>
+  <action name="actInlineSearchOpen" shortcut="Ctrl+F"/>
+  <action name="actBrowseZoomIn" shortcut="Ctrl+=" /> 
+  <action name="actBrowseZoomOut" shortcut="Ctrl+-" />
+  <action name="actBrowseZoomNormal" shortcut="Ctrl+0" />
+  <action name="actBrowseReopenClosedTab" shortcut="Shift+Ctrl+T" />
+  <action name="actViewShowStream" shortcut="Shift+Ctrl+F11"/>
+  <newspaper>
+    <action name="nextpost" key="J"/>
+    <action name="prevpost" key="K"/>
+    <action name="viewlink" key="V"/>
+    <action name="toggleread" key="R"/>
+    <action name="toggleflag" key="F"/>
+    <action name="sendto" key="S"/>
+    <action name="browseexternal" key="X"/>
+    <action name="browsenewtab" key="N"/>
+    <action name="tagitem" key="G"/>
+    <action name="emailitem" key="E"/>
+    <action name="translateitem" key="T"/>
+  </newspaper>
+</shortcuts>

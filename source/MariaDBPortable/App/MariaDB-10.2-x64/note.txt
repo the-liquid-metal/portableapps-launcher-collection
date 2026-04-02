@@ -1,0 +1,5 @@
+download from: https://downloads.mariadb.org/interstitial/mariadb-10.2.21/winx64-packages/mariadb-10.2.21-winx64.zip/from/http%3A//nyc2.mirrors.digitalocean.com/mariadb/
+or higher version (PATCH version) if available
+
+DO NOT EDIT ANY SETTING IN THIS FOLDER.
+USE "MariaDB-10.2-x64-setting" INSTEAD.

@@ -1,0 +1,4 @@
+download from: https://downloads.php.net/~windows/releases/archives/php-7.1.33-Win32-VC14-x64.zip
+
+DO NOT EDIT ANY SETTING IN THIS FOLDER.
+USE "php-7.1-x64-setting" INSTEAD.

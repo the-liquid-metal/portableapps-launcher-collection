@@ -1,0 +1,14 @@
+Feb 27, 2012 7:02:55 PM com.leclercb.taskunifier.gui.api.plugins.PluginsUtils loadPluginsFromXML
+WARNING: Cannot load plugin database
+com.leclercb.taskunifier.gui.api.plugins.exc.PluginException: Cannot load plugin database
+	at com.leclercb.taskunifier.gui.api.plugins.PluginsUtils.loadPluginsFromXML(PluginsUtils.java:445)
+	at com.leclercb.taskunifier.gui.api.plugins.PluginsUtils.loadAndUpdatePluginsFromXML(PluginsUtils.java:627)
+	at com.leclercb.taskunifier.gui.threads.checkpluginversion.CheckPluginVersionRunnable.run(CheckPluginVersionRunnable.java:82)
+	at java.lang.Thread.run(Unknown Source)
+Feb 27, 2012 7:03:13 PM com.leclercb.taskunifier.gui.api.plugins.PluginsUtils loadPluginsFromXML
+WARNING: Cannot load plugin database
+com.leclercb.taskunifier.gui.api.plugins.exc.PluginException: Cannot load plugin database
+	at com.leclercb.taskunifier.gui.api.plugins.PluginsUtils.loadPluginsFromXML(PluginsUtils.java:445)
+	at com.leclercb.taskunifier.gui.api.plugins.PluginsUtils.loadAndUpdatePluginsFromXML(PluginsUtils.java:627)
+	at com.leclercb.taskunifier.gui.threads.checkpluginversion.CheckPluginVersionRunnable.run(CheckPluginVersionRunnable.java:82)
+	at java.lang.Thread.run(Unknown Source)

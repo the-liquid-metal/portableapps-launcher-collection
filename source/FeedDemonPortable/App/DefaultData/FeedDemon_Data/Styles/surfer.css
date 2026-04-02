@@ -1,0 +1,159 @@
+/********************/
+/* start surfer.css */
+/********************/
+
+body {
+	font-size: $FONT-SIZE-NEWSPAPER$;
+	font-family: "$FONT-NAME-NEWSPAPER$", "Segoe UI", "Trebuchet MS", Tahoma, Verdana, sans-serif;	
+	line-height: 1.4em;		
+	margin: 0;
+	background-color: $COLOR-SIDEBAR$;
+}
+
+#pagehead {
+	position: fixed;
+	top: 0;
+	left: 0;
+	z-index: 2;
+	width: 100%;
+	color: $COLOR-PAGEHEAD-FONT$;
+	background-color: $COLOR-PAGEHEAD-DARK$;
+	padding: 0px 12px;
+	padding-top: 6px; 
+	height: 32px;
+	/*background-image: url("$IMAGETHEMEDIR$pagehead.png");
+	background-repeat: repeat-x;
+	background-position: top left;*/
+}
+#container {
+	position: relative;
+	top: 38px;
+	background-color: white;
+	height: 100%;
+}
+
+h1, h2, h3, h4, h5, h6 { font-weight: bold; }
+h1 { font-size: 135%; }
+h2 { font-size: 115%; }
+h3 { font-size: 105% }
+h4, h5, h6 { font-size: 100%; }
+
+kbd, code, pre {
+	font-size: 100%;
+	line-height: 1.1em;
+}
+
+a {
+	color: $COLOR-HYPERLINK$;
+	text-decoration: none;
+}
+a:hover {
+	color: $COLOR-HYPERLINK-HOVER$;
+	text-decoration: underline;
+}
+
+a.notcached {
+	cursor:no-drop ! important;
+	text-decoration: none !important;
+	border-bottom: 1px dotted red ! important;
+}
+
+.groupheader {
+	color: $COLOR-GROUP-HEADER-FONT$;
+	background-color: $COLOR-GROUP-HEADER$;
+	height: 19px;
+	font-size: 11px;
+	padding-left: 14px;
+	padding-right: 3px;
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+	border-bottom: 1px solid $COLOR-GROUP-HEADER-BORDER$;
+}
+
+/* th.feedreport is used by FeedReport.xsl */
+.groupheader, th.feedreport {
+	background-image: url("$IMAGETHEMEDIR$groupheader.png");
+	background-position: top left;
+	background-repeat: repeat-x;
+}
+
+.groupheader a { color: $COLOR-GROUP-HEADER-FONT$; }
+.groupcaption { margin-right: 6px; }
+.groupcaption .icon { margin-left: 4px; }
+
+div#newspapertitle {
+	font-size: 16px;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	padding-right: 6px; /* space between title and page icons */
+}
+
+#newspapertitle img { margin-right: 10px; }
+#newspapertitle, #newspapertitle a { color: white;  }
+
+img { border: none; }
+img.button { margin-left: 5px; margin-right: 8px; margin-top: 2px; }
+img.uplevel { margin-left: 6px; }
+img.favicon {
+	width: 12px;
+	height: 12px;
+	margin-right: 2px;
+	/*filter: progid:DXImageTransform.Microsoft.dropshadow(OffX=2,OffY=2,Color=$COLOR-GROUP-HEADER$) 
+			  progid:DXImageTransform.Microsoft.Alpha(opacity=75);*/
+}
+
+div#newspapertitle img.icon { margin-left: 8px; margin-right: 0; }
+
+div.spacer { margin-bottom: 10px; }
+.groupitems.collapsed { display: none; }
+.expanded {  }		
+img.button { cursor: pointer; }
+
+.none { color: #708090; }
+.hidden { display: none; }
+sup.count { margin-right: 4px; font-weight: bold; color: black; }
+
+ul.actionlink { float: right; margin: 0; }
+li.actionlink { display: inline; margin-right: 6px; }
+li.actionlink a { color: blue; text-decoration: underline; }
+#pagehead li.actionlink a { color: white; }
+
+.unread { color: $COLOR-UNREAD$; font-weight: bold; }
+.flagged { color: $COLOR-FLAGGED$ !important; }
+.normal { color: black; font-weight: normal; }
+
+img.fdpostimg {
+	height: 70px;
+	max-width: 100px;
+	float: right;	
+	margin-left: 8px;
+	margin-right: 4px;
+	margin-top: 4px;
+}
+
+/* search form */
+form#searchform {
+	display: inline;
+	margin-left: 30px;
+	margin-right: -8px;
+	vertical-align: middle;
+	font-size: 11px;
+}
+input#searchinput {
+	background-image: url("$IMAGEDIR$search-tiny.png");
+	background-position-x: 116px;
+	background-position-y: center;
+	background-repeat: no-repeat;
+	border: 2px solid transparent;
+	height: 17px;
+	width: 130px;
+	padding-left: 4px;
+}
+input#searchinput:hover { border-color: $COLOR-HYPERLINK-HOVER$; }
+
+
+/*******************/
+/* end surfer.css  */
+/*******************/

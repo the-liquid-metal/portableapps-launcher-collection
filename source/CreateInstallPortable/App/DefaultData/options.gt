@@ -1,0 +1,32 @@
+<preferences >
+   <language >english</>
+   <deffont >1</>
+   <fontsize >12</>
+   <fontbold >0</>
+</>
+<main >
+   <WindowState >0</>
+   <Left >50</>
+   <Top >50</>
+   <Width >1253</>
+   <Height >730</>
+   <splScripts >333</>
+   <splCmds >129</>
+   <splCard >204</>
+   <project_splScripts >255</>
+   <project_splCmds >129</>
+   <project_splCard >252</>
+   <install_splScripts >526</>
+   <install_splCmds >244</>
+   <install_splCard >204</>
+   <uninstall_splScripts >517</>
+   <uninstall_splCmds >250</>
+   <uninstall_splCard >204</>
+   <noshowbefore >0</>
+   <Tab0_index >0</>
+   <update_splScripts >503</>
+   <update_splCmds >254</>
+   <update_splCard >231</>
+   <initdir ></>
+</>
+<history ></>

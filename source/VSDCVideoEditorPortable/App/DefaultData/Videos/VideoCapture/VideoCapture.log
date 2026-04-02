@@ -1,0 +1,5 @@
+(12/27/16 14:47:52): init logging system: done
+(12/27/16 14:47:52): create product mutex: done
+(12/27/16 14:47:52): create languages support: done
+(12/27/16 14:48:03): destroy languages support: done
+(12/27/16 14:48:03): destroy product mutex: done

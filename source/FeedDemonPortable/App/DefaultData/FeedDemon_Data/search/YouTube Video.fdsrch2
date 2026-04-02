@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?> 
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+    <ShortName>YouTube Video</ShortName> 
+    <Url type="application/rss+xml" template="http://www.youtube.com/rss/tag/{searchTerms}.rss "/>
+</OpenSearchDescription>

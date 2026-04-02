@@ -1,0 +1,43 @@
+<?xml version="1.0" ?>
+<SettingConfigXml>
+    <RecentFilesType>Save</RecentFilesType>
+    <StayontopType>Never</StayontopType>
+    <UpdateType>Never</UpdateType>
+    <TrayType>Exit</TrayType>
+    <ProxyChecked>false</ProxyChecked>
+    <SortLocalAudioName>Default</SortLocalAudioName>
+    <SortLocalAudioType>Default</SortLocalAudioType>
+    <ScreenShotPath>INITSCREENSHOTPATH</ScreenShotPath>
+    <DownloadVideoPath>INITDOWNLOADVIDEOPATH</DownloadVideoPath>
+    <ConvertAudioPath>INITCONVERTAUDIOPATH</ConvertAudioPath>
+    <MirrorVideosPath>INITMIRRORVIDEOSPATH</MirrorVideosPath>
+    <ProxyAddress />
+    <LastAutoUpdateDate />
+    <LastAutoCheckDate>2017-01-04T17:43:11.6919094+07:00</LastAutoCheckDate>
+    <UserUpdateDate>0001-01-01T00:00:00</UserUpdateDate>
+    <RecentFileList />
+    <LanguageIndex>0</LanguageIndex>
+    <ListDisplayType>List</ListDisplayType>
+    <NewPlaylistCycleType>0</NewPlaylistCycleType>
+    <AirplayitServiceOpen>true</AirplayitServiceOpen>
+    <ScreenMirroringHeight>720</ScreenMirroringHeight>
+    <SettingVersion>3</SettingVersion>
+    <PreferredVideoFormatValue>MP4</PreferredVideoFormatValue>
+    <PreferredVideoResolutionValue>720P</PreferredVideoResolutionValue>
+    <RegisterLicense />
+    <LicenseVersion />
+    <LicenseSkipVersion />
+    <LastRegisterDate>2017-01-04T17:43:05.4246444+07:00</LastRegisterDate>
+    <VlcCodepage>0</VlcCodepage>
+    <VlcFontSize>1</VlcFontSize>
+    <VlcFontAutoDetectFuzzy>3</VlcFontAutoDetectFuzzy>
+    <VlcFontFreeTypeOpacity>255</VlcFontFreeTypeOpacity>
+    <VlcFontBackgroundOpacity>0</VlcFontBackgroundOpacity>
+    <VlcFontFreeTypeColor>#FFFFFFFF</VlcFontFreeTypeColor>
+    <VlcFontFreeBackgroundColor>#FF000000</VlcFontFreeBackgroundColor>
+    <OpenVideoDir />
+    <OpenMusicDir />
+    <OpenSubtitleDir />
+    <OpenTsDir />
+    <VlcFontFamily>Lucida Sans Unicode</VlcFontFamily>
+</SettingConfigXml>

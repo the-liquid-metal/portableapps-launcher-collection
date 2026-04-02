@@ -1,0 +1,7 @@
+It is recommended not to change port number in "httpd.conf", in order to prevent
+conflict between PHP versions. Default port number for this version is "8164".
+You can still add port "80" to this versions. make sure that other versions does
+not use port "80".
+
+If you need another setting files which is not exist in this folder, copy those
+files from original source into this folder, then modify its.

@@ -1,0 +1,28 @@
+<?xml version="1.0" standalone="yes"?>
+<autoDiscovery>
+	<exclude domain="cbs.marketwatch.com">rss.asp</exclude>
+	<exclude domain="marketwatch.com">rss.asp</exclude>
+	<exclude domain="mcpmag.com">rss.asp?</exclude>
+	<exclude domain="msdn.microsoft.com">/aboutmsdn/rss.asp</exclude>
+	<exclude domain="pcworld.no">rss.cfm?</exclude>
+	<exclude domain="add.my.yahoo.com">rss</exclude>
+	<exclude domain="feeds.baltimoresun.com">?m=</exclude>
+
+	<include domain="newsgator.com">FORUM/RssFeed</include>
+	<include domain="services.newsgator.com">ClippingsRSS.aspx</include>
+	<include domain="groups-beta.google.com">/feed/msgs.xml</include>
+	<include domain="groups-beta.google.com">/feed/topics.xml</include>
+	<include domain="groups.google.com">/feed/msgs.xml</include>
+	<include domain="groups.google.com">/feed/topics.xml</include>
+	<include domain="microsite.reuters.com">/rss/</include>
+	<include domain="news.com.com">.xml</include>
+	<include domain="partners.userland.com">.xml</include>
+	<include domain="rss.groups.yahoo.com">/rss</include>
+	<include domain="rss.news.yahoo.com">/rss/</include>
+	<include domain="rssnewsapps.ziffdavis.com">.xml</include>
+	<include domain="sports.espn.go.com">/espn/rss/</include>
+	<include domain="wired.com">news/feeds/rss</include>
+	<include domain="feeds.technorati.com">search/</include>
+	<include domain="api.flickr.com">services/feeds/</include>
+	<include domain="services.newsgator.com">ClippingsRSS.aspx</include>
+</autoDiscovery>

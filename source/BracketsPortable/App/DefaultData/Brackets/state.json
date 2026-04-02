@@ -1,0 +1,128 @@
+{
+    "problems-panel": {
+        "visible": false
+    },
+    "welcomeProjects": [
+        "INITAPPDATA/Brackets/samples/root/Getting Started"
+    ],
+    "projectPath": "INITAPPDATA/Brackets/samples/root/Getting Started/",
+    "project": {
+        "INITAPPDATA/Brackets/samples/root/Getting Started/": {
+            "encoding": {},
+            "code-folding.folds": {
+                "INITAPPDATA/Brackets/samples/root/Getting Started/index.html": {}
+            },
+            "openFiles": [
+                {
+                    "file": "INITAPPDATA/Brackets/samples/root/Getting Started/index.html",
+                    "paneId": "first-pane",
+                    "cursor": {
+                        "line": 0,
+                        "ch": 0,
+                        "sticky": null
+                    }
+                },
+                {
+                    "file": "INITAPPDATA/Brackets/samples/root/Getting Started/main.css",
+                    "paneId": "first-pane",
+                    "cursor": {
+                        "line": 0,
+                        "ch": 0,
+                        "sticky": null
+                    }
+                }
+            ],
+            "mainView.state": {
+                "orientation": null,
+                "activePaneId": "first-pane",
+                "splitPercentage": 1,
+                "panes": {
+                    "first-pane": [
+                        {
+                            "file": "INITAPPDATA/Brackets/samples/root/Getting Started/index.html",
+                            "active": true,
+                            "viewState": {
+                                "selections": [
+                                    {
+                                        "start": {
+                                            "line": 0,
+                                            "ch": 0,
+                                            "sticky": null
+                                        },
+                                        "end": {
+                                            "line": 0,
+                                            "ch": 0,
+                                            "sticky": null
+                                        },
+                                        "reversed": false,
+                                        "primary": true
+                                    }
+                                ],
+                                "scrollPos": {
+                                    "x": 0,
+                                    "y": 3690
+                                }
+                            }
+                        },
+                        {
+                            "file": "INITAPPDATA/Brackets/samples/root/Getting Started/main.css",
+                            "active": false,
+                            "viewState": {
+                                "selections": [
+                                    {
+                                        "start": {
+                                            "line": 0,
+                                            "ch": 0,
+                                            "sticky": null
+                                        },
+                                        "end": {
+                                            "line": 0,
+                                            "ch": 0,
+                                            "sticky": null
+                                        },
+                                        "reversed": false,
+                                        "primary": true
+                                    }
+                                ],
+                                "scrollPos": {
+                                    "x": 0,
+                                    "y": 510
+                                }
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    },
+    "afterFirstLaunch": "true",
+    "HealthData.Logs": {
+        "fileStats": {
+            "openedFileExt": {
+                "html": 3,
+                "css": 3
+            },
+            "workingSetFileExt": {
+                "html": 2,
+                "css": 1
+            },
+            "openedFileEncoding": {
+                "UTF-8": 6
+            }
+        },
+        "ProjectDetails": {
+            "prj929492837": {
+                "numFiles": 2,
+                "cacheSize": 12299
+            }
+        }
+    },
+    "sidebar": {
+        "visible": true
+    },
+    "nextHealthDataSendTime": 1548744723283,
+    "workingSetSortMethod": "cmd.sortWorkingSetByAdded",
+    "healthDataNotificationShown": true,
+    "livedev.afterFirstLaunch": "true",
+    "auto-install-extensions": {}
+}

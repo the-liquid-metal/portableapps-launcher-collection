@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" standalone="yes"?>
+<fdtheme name="silver">
+	<colors>
+		<color name="base" value="#c0c0c0" />
+		<color name="background" value="#e4e4e4" />
+		<color name="feedbar" value="#ededed" />
+		<color name="progress" value="#a9a9a9"/>
+		<color name="pageHeadDark" value="#707070" />
+		<color name="pageHeadLight" value="#d2d2d2" />		
+	</colors>
+</fdtheme>

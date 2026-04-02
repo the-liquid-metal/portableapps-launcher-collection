@@ -1,0 +1,4 @@
+It is recommended not to change port number in "my-medium.ini", in order to prevent
+conflict between MariaDB versions. Default port number for this version is "65632".
+You can still add port "3306" to this versions. make sure that other versions does
+not use port "3306".

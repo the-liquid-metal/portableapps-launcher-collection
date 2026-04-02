@@ -1,0 +1,5 @@
+download from: https://downloads.mariadb.org/interstitial/mariadb-10.0.37/win32-packages/mariadb-10.0.37-win32.zip/from/http%3A//nyc2.mirrors.digitalocean.com/mariadb/
+or higher version (PATCH version) if available
+
+DO NOT EDIT ANY SETTING IN THIS FOLDER.
+USE "MariaDB-10.0-setting" INSTEAD.

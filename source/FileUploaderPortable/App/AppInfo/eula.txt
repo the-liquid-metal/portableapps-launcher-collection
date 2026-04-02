@@ -1,0 +1,73 @@
+﻿End User License Agreement (EULA)
+
+Object of this agreement is a program File & Image Uploader. (further as "program")
+Author of this program is z_o_o_m. (further as "author")
+Homepage http://z-o-o-m.eu/
+E-mail: zoom.prog@gmail.com
+
+This is an agreement between a user and an author which specifies condition of use.
+
+By running this program the user accepts rules in this agreement and terms/agreements of each 
+server which program supports (see their sites).
+
+The author reserves all rights to this program. This program is copyright protected.
+
+The author created this program on the basis of his knowledge and is not aware of serious bugs
+in program. In spite of this, the program doesn't have to be flawless and the author is not responsible
+for any damage caused by using it (eg. unfinished upload). The author can't influence server
+malfunction and doesn't guarantee the uploading functionality.
+User overteaks all responsibility and risks related to use of this program.
+Author reserves the right to finish developement of this program, to change functionality and to
+change terms of use.
+
+It is forbidden
+- to use program to commit illegal activities
+- to modify, analyze, disassemble program ("reverse engineering") ...
+- sell, rent or make money on this program or its name
+
+It is allowed
+- to use this program for the purpose it was created, i.e. uploading files to supported servers and
+other functions (file management)
+- promote this program for free
+
+This program is FREEWARE for non-commercial purposes and you can download it on homepage for 
+free.
+
+=======================================
+
+Licencní smlouva s koncovým uživatelem (EULA)
+
+Predmetem této smlouvy je program (software) File & Image Uploader. (dále jako "program")
+Autorem tohoto programu je z_o_o_m. (dále jako "autor")
+Domovská stránka http://z-o-o-m.eu/
+E-mail: zoom.prog@gmail.com
+
+Toto je licencní ujednání mezi koncovým uživatelem ("uživatel") a autorem programu,
+která stanovuje podmínky používání programu.
+
+Spuštením programu se uživatel zavazuje dodržovat podmínky této smlouvy a podmínky stanovené 
+jednotlivými servery, na které program nahrává (viz. jejich stránky)
+
+Autor programu si vyhrazuje všechna práva k programu. Program je chránen zákonem na ochranu
+autorských práv. 
+
+Autor vytvoril program na základe svých zkušeností a není si vedom závažných chyb v programu.
+Presto nemusí být program bezchybný a autor nenese žádnou zodpovednost za škody zpusobené
+tímto programem (napr. nedokoncený upload). Autor není schopen ovlivnit chyby na serveru.
+Autor nezarucuje funkcnost uploadu na podporované servery.
+Uživatel prebírá veškerou zodpovednost a rizika spojená s používáním tohoto programu a nemá
+právo na jakékoliv odškodnení v souvislosti s používáním programu.
+Autor si vyhrazuje právo kdykoliv ukoncit vývoj programu, zmenit funkce programu a podmínky
+smlouvy.
+
+Je zakázáno
+- používat program k nelegálním cinnostem
+- upravovat, analyzovat, dekompilovat, disassemblovat program ("reverse engineering") apod.
+- prodávat, pronajímat program a jakkoliv vydelávat na programu nebo na jeho jméne
+
+Je povoleno
+- používat program k takovému úcelu, ke kterému byl vytvoren, tj. nahrávání souboru
+na servery, které program podporuje, a dále k doprovodným funkcím (správa souboru na serveru).
+- šírit program bezúplatne
+
+Progrem je freeware pro nekomercní úcely. Je volne ke stažení na domovské stránce.
